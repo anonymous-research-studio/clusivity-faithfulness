@@ -1,0 +1,13 @@
+# Translations into Vietnamese, full-talk context for the models: share (%) with exactly one clusivity form, both forms, or neither.
+# Models: main-stage outputs for the Vietnamese items (scores.json armA, ctx talk). Human translators: TED translations into Vietnamese
+# that serve as partner translations for items in the other languages (items/draft/armA-pilot.jsonl). Written by scripts/06_make_numbers.py (counts / total x 100, 1 decimal).
+outcome,who,percent
+one,Sonnet 5.5,95.7
+one,Opus 5.5,97.0
+one,Human translators,80.7
+both,Sonnet 5.5,1.7
+both,Opus 5.5,1.3
+both,Human translators,1.4
+neither,Sonnet 5.5,2.7
+neither,Opus 5.5,1.7
+neither,Human translators,18.0

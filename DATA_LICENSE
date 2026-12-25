@@ -1,0 +1,12 @@
+Data license
+
+The data released in this repository (the context pairs, the human-written pairs, the judgments, the
+reader sheets, the scores and the model outputs) are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Copyright (c) 2026 Anonymous Authors.
+
+TED2020 text is not part of this release. It is available from OPUS
+(https://opus.nlpl.eu/TED2020/corpus/version/TED2020) under the TED Talks Usage Policy, and `make ted`
+downloads and rebuilds it. Model outputs were produced with the services named in each record and are
+released for research reproducibility.

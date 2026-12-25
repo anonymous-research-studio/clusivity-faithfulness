@@ -1,0 +1,21 @@
+{
+  "model": "openai/gpt-6.2-sol",
+  "short": "gpt",
+  "condition": "default",
+  "endpoint": "openai",
+  "provider_name": "OpenAI",
+  "reasoning": null,
+  "max_tokens": 8192,
+  "price": {
+    "input": 2.0,
+    "output": 10.0,
+    "source": "https://openrouter.ai/api/v1/models/openai/gpt-6.2-sol/endpoints, endpoint openai, standard tier",
+    "date": "2026-12-12"
+  },
+  "approved_cap": "25",
+  "estimate_per_call": "0.01022",
+  "seed": null,
+  "prompt_version": "t2-2026-12-10",
+  "commit": "c0b53ea+uncommitted-2026-12-12",
+  "revision": "stage2-r2-designC-default"
+}

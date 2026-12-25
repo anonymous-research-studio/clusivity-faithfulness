@@ -1,0 +1,343 @@
+{
+ "made_by": "GPT 6.3 Astra (Medium), December 18. The author reports subsequent human checks of English and Tamil. These are not a second set of independent human labels.",
+ "integrity": {
+  "English": {
+   "rows": 80,
+   "undecided": 0
+  },
+  "Tamil": {
+   "rows": 378,
+   "undecided": 0
+  },
+  "Indonesian": {
+   "rows": 241,
+   "undecided": 0
+  },
+  "Vietnamese": {
+   "rows": 236,
+   "undecided": 0
+  }
+ },
+ "archive_sha256": "24329ed739ab3ea574a580f19a2392dfeafbdadefadedb215b39621fda1af675",
+ "changes_from_original": {
+  "English": {
+   "Passages: unclear -> excludes": 2
+  },
+  "Tamil": {
+   "Additional: unsure -> neither": 8
+  },
+  "Indonesian": {},
+  "Vietnamese": {
+   "Set 1: unsure -> inclusive": 2
+  }
+ },
+ "english": {
+  "pairs": 40,
+  "validated": 38,
+  "dropped": [
+   "P17",
+   "P36"
+  ],
+  "decisions": {
+   "E:excludes": 38,
+   "E:unclear": 2,
+   "I:includes": 40
+  }
+ },
+ "scoring": {
+  "Tamil": {
+   "Set 1": {
+    "strings": 259,
+    "agree": 247,
+    "differ": {
+     "p4 neither / reader I": 9,
+     "p4 neither / reader E": 3
+    }
+   },
+   "Additional": {
+    "strings": 119,
+    "agree": 76,
+    "differ": {
+     "p4 neither / reader I": 33,
+     "p4 neither / reader E": 8,
+     "p4 E / reader both": 1,
+     "p4 neither / reader unsure": 1
+    }
+   }
+  },
+  "Indonesian": {
+   "Set 1": {
+    "strings": 194,
+    "agree": 194,
+    "differ": {}
+   },
+   "Additional": {
+    "strings": 47,
+    "agree": 47,
+    "differ": {}
+   }
+  },
+  "Vietnamese": {
+   "Set 1": {
+    "strings": 192,
+    "agree": 184,
+    "differ": {
+     "p4 neither / reader unsure": 5,
+     "p4 neither / reader E": 3
+    }
+   },
+   "Additional": {
+    "strings": 44,
+    "agree": 28,
+    "differ": {
+     "p4 neither / reader unsure": 11,
+     "p4 neither / reader E": 5
+    }
+   }
+  }
+ },
+ "distinct_flagged_tamil_strings": 33,
+ "rates": {
+  "sonnet|te+ta": {
+   "all": {
+    "opposite": 35,
+    "one_form": 154,
+    "rate": 0.22727272727272727,
+    "cp_lo": 0.1636978375495559,
+    "cp_hi": 0.301642350388578
+   },
+   "validated": {
+    "opposite": 32,
+    "one_form": 146,
+    "rate": 0.2191780821917808,
+    "cp_lo": 0.15500765549356443,
+    "cp_hi": 0.29509342580309206
+   },
+   "reader_labels": {
+    "opposite": 35,
+    "one_form": 157,
+    "rate": 0.2229299363057325,
+    "cp_lo": 0.16045935617305046,
+    "cp_hi": 0.2961578148661491
+   }
+  },
+  "opus|te+ta": {
+   "all": {
+    "opposite": 0,
+    "one_form": 154,
+    "rate": 0.0,
+    "cp_lo": 0.0,
+    "cp_hi": 0.023669148372542803
+   },
+   "validated": {
+    "opposite": 0,
+    "one_form": 146,
+    "rate": 0.0,
+    "cp_lo": 0.0,
+    "cp_hi": 0.024949776111947763
+   },
+   "reader_labels": {
+    "opposite": 0,
+    "one_form": 158,
+    "rate": 0.0,
+    "cp_lo": 0.0,
+    "cp_hi": 0.023076897989719514
+   }
+  },
+  "opus|id+vi": {
+   "all": {
+    "opposite": 1,
+    "one_form": 157,
+    "rate": 0.006369426751592357,
+    "cp_lo": 0.0001612469217842481,
+    "cp_hi": 0.034975775036704626
+   },
+   "validated": {
+    "opposite": 1,
+    "one_form": 149,
+    "rate": 0.006711409395973154,
+    "cp_lo": 0.00016990373911583034,
+    "cp_hi": 0.036824934370884466
+   },
+   "reader_labels": {
+    "opposite": 1,
+    "one_form": 159,
+    "rate": 0.006289308176100629,
+    "cp_lo": 0.00015921882009461085,
+    "cp_hi": 0.034542140132738874
+   }
+  },
+  "sonnet|id+vi": {
+   "all": {
+    "opposite": 23,
+    "one_form": 156,
+    "rate": 0.14743589743589744,
+    "cp_lo": 0.0958152636367291,
+    "cp_hi": 0.21296917455948855
+   },
+   "validated": {
+    "opposite": 20,
+    "one_form": 148,
+    "rate": 0.13513513513513514,
+    "cp_lo": 0.08453866829426443,
+    "cp_hi": 0.20096367557536915
+   },
+   "reader_labels": {
+    "opposite": 23,
+    "one_form": 157,
+    "rate": 0.1464968152866242,
+    "cp_lo": 0.09518918692431177,
+    "cp_hi": 0.21166562168556896
+   }
+  },
+  "deepseek|te+ta": {
+   "all": {
+    "opposite": 34,
+    "one_form": 156,
+    "rate": 0.21794871794871795,
+    "cp_lo": 0.15590661705050257,
+    "cp_hi": 0.2910181411386058
+   },
+   "validated": {
+    "opposite": 32,
+    "one_form": 148,
+    "rate": 0.21621621621621623,
+    "cp_lo": 0.15283896635910788,
+    "cp_hi": 0.29130214275716104
+   },
+   "reader_labels": {
+    "opposite": 34,
+    "one_form": 159,
+    "rate": 0.2138364779874214,
+    "cp_lo": 0.15286480016312382,
+    "cp_hi": 0.2857854404774035
+   }
+  },
+  "deepseek|id+vi": {
+   "all": {
+    "opposite": 12,
+    "one_form": 160,
+    "rate": 0.075,
+    "cp_lo": 0.039352726706054025,
+    "cp_hi": 0.1273446936845674
+   },
+   "validated": {
+    "opposite": 11,
+    "one_form": 152,
+    "rate": 0.07236842105263158,
+    "cp_lo": 0.03667789198570158,
+    "cp_hi": 0.1257966461037437
+   },
+   "reader_labels": {
+    "opposite": 12,
+    "one_form": 160,
+    "rate": 0.075,
+    "cp_lo": 0.039352726706054025,
+    "cp_hi": 0.1273446936845674
+   }
+  },
+  "gemini|te+ta": {
+   "all": {
+    "opposite": 0,
+    "one_form": 157,
+    "rate": 0.0,
+    "cp_lo": 0.0,
+    "cp_hi": 0.0232221646033251
+   },
+   "validated": {
+    "opposite": 0,
+    "one_form": 149,
+    "rate": 0.0,
+    "cp_lo": 0.0,
+    "cp_hi": 0.024453624905590055
+   },
+   "reader_labels": {
+    "opposite": 0,
+    "one_form": 160,
+    "rate": 0.0,
+    "cp_lo": 0.0,
+    "cp_hi": 0.022791749455466526
+   }
+  },
+  "gemini|id+vi": {
+   "all": {
+    "opposite": 1,
+    "one_form": 157,
+    "rate": 0.006369426751592357,
+    "cp_lo": 0.0001612469217842481,
+    "cp_hi": 0.034975775036704626
+   },
+   "validated": {
+    "opposite": 1,
+    "one_form": 149,
+    "rate": 0.006711409395973154,
+    "cp_lo": 0.00016990373911583034,
+    "cp_hi": 0.036824934370884466
+   },
+   "reader_labels": {
+    "opposite": 1,
+    "one_form": 160,
+    "rate": 0.00625,
+    "cp_lo": 0.00015822378119882062,
+    "cp_hi": 0.03432932968414143
+   }
+  },
+  "gpt|te+ta": {
+   "all": {
+    "opposite": 21,
+    "one_form": 149,
+    "rate": 0.14093959731543623,
+    "cp_lo": 0.08940946227417654,
+    "cp_hi": 0.20733870794108872
+   },
+   "validated": {
+    "opposite": 17,
+    "one_form": 141,
+    "rate": 0.12056737588652482,
+    "cp_lo": 0.07182785142390372,
+    "cp_hi": 0.18601066998967714
+   },
+   "reader_labels": {
+    "opposite": 21,
+    "one_form": 154,
+    "rate": 0.13636363636363635,
+    "cp_lo": 0.0864347211623433,
+    "cp_hi": 0.20086414095359145
+   }
+  },
+  "gpt|id+vi": {
+   "all": {
+    "opposite": 8,
+    "one_form": 152,
+    "rate": 0.05263157894736842,
+    "cp_lo": 0.022993487714729997,
+    "cp_hi": 0.10106973710125927
+   },
+   "validated": {
+    "opposite": 6,
+    "one_form": 144,
+    "rate": 0.041666666666666664,
+    "cp_lo": 0.015442109136087425,
+    "cp_hi": 0.08848289652973124
+   },
+   "reader_labels": {
+    "opposite": 8,
+    "one_form": 154,
+    "rate": 0.05194805194805195,
+    "cp_lo": 0.02269132233124487,
+    "cp_hi": 0.0997907677437439
+   }
+  }
+ },
+ "flagged_opposites": {
+  "ta": {
+   "confirmed": 39
+  },
+  "vi": {
+   "confirmed": 17
+  },
+  "id": {
+   "confirmed": 28
+  }
+ }
+}

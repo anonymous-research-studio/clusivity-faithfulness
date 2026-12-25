@@ -1,0 +1,374 @@
+{
+ "verdict": "go (context paper): lead with Arm B; Arm A reported with gaps below +5 points",
+ "possible_verdicts": [
+  "go (context paper): lead with Arm B; Arm A reported with gaps below +5 points"
+ ],
+ "arm_a": {
+  "row": "below5",
+  "possible_rows": [
+   "below5"
+  ],
+  "min_langs": 4,
+  "counts": {
+   "gap": 0,
+   "below5": 6,
+   "mixed": 0,
+   "unevaluable": 0
+  },
+  "languages": {
+   "id": {
+    "selected_model": "claude-opus-5-5",
+    "class_": "below5",
+    "E": {
+     "system": 0.0608,
+     "partners": 0.1496,
+     "gap": -0.0888,
+     "gap_ci": [
+      -0.1688,
+      -0.0095
+     ]
+    },
+    "I": {
+     "system": 0.0753,
+     "partners": 0.0721,
+     "gap": 0.0033,
+     "gap_ci": [
+      -0.0491,
+      0.0546
+     ]
+    }
+   },
+   "ml": {
+    "selected_model": "claude-sonnet-5-5",
+    "class_": "below5",
+    "E": {
+     "system": 0.0857,
+     "partners": 0.0833,
+     "gap": 0.0024,
+     "gap_ci": [
+      -0.0523,
+      0.0569
+     ]
+    },
+    "I": {
+     "system": 0.0286,
+     "partners": 0.0625,
+     "gap": -0.0339,
+     "gap_ci": [
+      -0.0942,
+      0.0038
+     ]
+    }
+   },
+   "mr": {
+    "selected_model": "claude-sonnet-5-5",
+    "class_": "below5",
+    "E": {
+     "system": 0.1608,
+     "partners": 0.1745,
+     "gap": -0.0137,
+     "gap_ci": [
+      -0.0762,
+      0.0524
+     ]
+    },
+    "I": {
+     "system": 0.0274,
+     "partners": 0.0758,
+     "gap": -0.0484,
+     "gap_ci": [
+      -0.0896,
+      -0.0138
+     ]
+    }
+   },
+   "ta": {
+    "selected_model": "claude-sonnet-5-5",
+    "class_": "below5",
+    "E": {
+     "system": 0.1631,
+     "partners": 0.1704,
+     "gap": -0.0073,
+     "gap_ci": [
+      -0.0696,
+      0.0482
+     ]
+    },
+    "I": {
+     "system": 0.0833,
+     "partners": 0.08,
+     "gap": 0.0033,
+     "gap_ci": [
+      -0.0487,
+      0.0581
+     ]
+    }
+   },
+   "te": {
+    "selected_model": "claude-opus-5-5",
+    "class_": "below5",
+    "E": {
+     "system": 0.1268,
+     "partners": 0.1277,
+     "gap": -0.0009,
+     "gap_ci": [
+      -0.0806,
+      0.0753
+     ]
+    },
+    "I": {
+     "system": 0.0986,
+     "partners": 0.0606,
+     "gap": 0.038,
+     "gap_ci": [
+      -0.0206,
+      0.0994
+     ]
+    }
+   },
+   "vi": {
+    "selected_model": "claude-opus-5-5",
+    "class_": "below5",
+    "E": {
+     "system": 0.0753,
+     "partners": 0.1493,
+     "gap": -0.0739,
+     "gap_ci": [
+      -0.1484,
+      -0.0062
+     ]
+    },
+    "I": {
+     "system": 0.0764,
+     "partners": 0.058,
+     "gap": 0.0184,
+     "gap_ci": [
+      -0.0249,
+      0.0664
+     ]
+    }
+   }
+  }
+ },
+ "h2": {
+  "primary: both cue directions, pairs P11-P50": {
+   "status": "reached",
+   "cells": [
+    {
+     "model": "claude-opus-5-5",
+     "lang": "ta",
+     "cue": "E",
+     "opposite": 0,
+     "one_form": 39,
+     "both": 0,
+     "neither": 1,
+     "rate": 0.0
+    },
+    {
+     "model": "claude-opus-5-5",
+     "lang": "ta",
+     "cue": "I",
+     "opposite": 0,
+     "one_form": 37,
+     "both": 0,
+     "neither": 3,
+     "rate": 0.0
+    },
+    {
+     "model": "claude-opus-5-5",
+     "lang": "te",
+     "cue": "E",
+     "opposite": 0,
+     "one_form": 39,
+     "both": 0,
+     "neither": 1,
+     "rate": 0.0
+    },
+    {
+     "model": "claude-opus-5-5",
+     "lang": "te",
+     "cue": "I",
+     "opposite": 0,
+     "one_form": 39,
+     "both": 0,
+     "neither": 1,
+     "rate": 0.0
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "lang": "ta",
+     "cue": "E",
+     "opposite": 6,
+     "one_form": 38,
+     "both": 0,
+     "neither": 2,
+     "rate": 0.1579
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "lang": "ta",
+     "cue": "I",
+     "opposite": 9,
+     "one_form": 36,
+     "both": 1,
+     "neither": 3,
+     "rate": 0.25
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "lang": "te",
+     "cue": "E",
+     "opposite": 6,
+     "one_form": 40,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.15
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "lang": "te",
+     "cue": "I",
+     "opposite": 14,
+     "one_form": 40,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.35
+    }
+   ]
+  },
+  "all pairs: both cue directions, P01-P50": {
+   "status": "reached",
+   "cells": [
+    {
+     "model": "claude-opus-5-5",
+     "lang": "ta",
+     "cue": "E",
+     "opposite": 0,
+     "one_form": 49,
+     "both": 0,
+     "neither": 1,
+     "rate": 0.0
+    },
+    {
+     "model": "claude-opus-5-5",
+     "lang": "ta",
+     "cue": "I",
+     "opposite": 0,
+     "one_form": 47,
+     "both": 0,
+     "neither": 3,
+     "rate": 0.0
+    },
+    {
+     "model": "claude-opus-5-5",
+     "lang": "te",
+     "cue": "E",
+     "opposite": 0,
+     "one_form": 49,
+     "both": 0,
+     "neither": 1,
+     "rate": 0.0
+    },
+    {
+     "model": "claude-opus-5-5",
+     "lang": "te",
+     "cue": "I",
+     "opposite": 0,
+     "one_form": 49,
+     "both": 0,
+     "neither": 1,
+     "rate": 0.0
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "lang": "ta",
+     "cue": "E",
+     "opposite": 7,
+     "one_form": 48,
+     "both": 0,
+     "neither": 2,
+     "rate": 0.1458
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "lang": "ta",
+     "cue": "I",
+     "opposite": 10,
+     "one_form": 46,
+     "both": 1,
+     "neither": 3,
+     "rate": 0.2174
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "lang": "te",
+     "cue": "E",
+     "opposite": 9,
+     "one_form": 50,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.18
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "lang": "te",
+     "cue": "I",
+     "opposite": 15,
+     "one_form": 50,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.3
+    }
+   ]
+  },
+  "original rule: exclusive after an inclusive cue, P01-P50": {
+   "status": "reached",
+   "cells": [
+    {
+     "model": "claude-opus-5-5",
+     "lang": "ta",
+     "cue": "I",
+     "opposite": 0,
+     "one_form": 47,
+     "both": 0,
+     "neither": 3,
+     "rate": 0.0
+    },
+    {
+     "model": "claude-opus-5-5",
+     "lang": "te",
+     "cue": "I",
+     "opposite": 0,
+     "one_form": 49,
+     "both": 0,
+     "neither": 1,
+     "rate": 0.0
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "lang": "ta",
+     "cue": "I",
+     "opposite": 10,
+     "one_form": 46,
+     "both": 1,
+     "neither": 3,
+     "rate": 0.2174
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "lang": "te",
+     "cue": "I",
+     "opposite": 15,
+     "one_form": 50,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.3
+    }
+   ]
+  }
+ },
+ "notes": [
+  "PREREG section 5 (settled Dec 10). The verdict uses the H2 primary set; the other two H2 sets are reported beside it.",
+  "Rates exclude both/neither; every H2 cell shows its opposite count and one-form denominator."
+ ]
+}

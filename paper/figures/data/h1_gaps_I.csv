@@ -1,0 +1,16 @@
+# Arm A, full-talk context: gap = model opposite-form rate minus partner translators' rate on the same items, in percentage points,
+# with the paired 95% percentile interval from 2,000 talk-clustered bootstrap resamples (scripts/03_score.py).
+# Source: results/main/scores.json (armA, ctx talk); written by scripts/06_make_numbers.py (proportions x 100, 2 decimals).
+direction,language,model,gap,lo,hi
+I,Indonesian,Sonnet 5.5,0.33,-4.92,5.88
+I,Indonesian,Opus 5.5,0.33,-4.91,5.46
+I,Vietnamese,Sonnet 5.5,4.06,-0.27,8.99
+I,Vietnamese,Opus 5.5,1.84,-2.49,6.64
+I,Marathi,Sonnet 5.5,-4.84,-8.96,-1.38
+I,Marathi,Opus 5.5,-3.45,-7.28,0.07
+I,Tamil,Sonnet 5.5,0.33,-4.87,5.81
+I,Tamil,Opus 5.5,2.07,-2.55,6.52
+I,Telugu,Sonnet 5.5,2.89,-2.76,8.15
+I,Telugu,Opus 5.5,3.80,-2.06,9.94
+I,Malayalam,Sonnet 5.5,-3.39,-9.42,0.38
+I,Malayalam,Opus 5.5,-0.77,-4.72,3.30

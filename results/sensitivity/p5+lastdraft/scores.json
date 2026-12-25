@@ -1,0 +1,3595 @@
+{
+ "stage": "main",
+ "patterns_version": "p4-2026-12-10",
+ "bootstrap": {
+  "resamples": 2000,
+  "seed": 20261210,
+  "unit": "talk"
+ },
+ "armA": [
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "id",
+   "ctx": "prev5",
+   "gold": "E",
+   "items": 150,
+   "talks": 129,
+   "system": {
+    "same": 133,
+    "opposite": 15,
+    "both": 1,
+    "neither": 1,
+    "opposite_rate": 0.1014,
+    "ci": [
+     0.0544,
+     0.1558
+    ]
+   },
+   "partners": {
+    "same": 111,
+    "opposite": 23,
+    "both": 3,
+    "neither": 13,
+    "translations": 150,
+    "opposite_rate": 0.1716,
+    "ci": [
+     0.1056,
+     0.2424
+    ]
+   },
+   "gap": -0.0703,
+   "gap_ci": [
+    -0.1508,
+    0.0074
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "id",
+   "ctx": "prev5",
+   "gold": "I",
+   "items": 150,
+   "talks": 141,
+   "system": {
+    "same": 140,
+    "opposite": 8,
+    "both": 1,
+    "neither": 1,
+    "opposite_rate": 0.0541,
+    "ci": [
+     0.0201,
+     0.0927
+    ]
+   },
+   "partners": {
+    "same": 126,
+    "opposite": 8,
+    "both": 1,
+    "neither": 15,
+    "translations": 150,
+    "opposite_rate": 0.0597,
+    "ci": [
+     0.0222,
+     0.1014
+    ]
+   },
+   "gap": -0.0056,
+   "gap_ci": [
+    -0.0444,
+    0.0345
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "id",
+   "ctx": "sentence",
+   "gold": "E",
+   "items": 150,
+   "talks": 129,
+   "system": {
+    "same": 127,
+    "opposite": 20,
+    "both": 2,
+    "neither": 1,
+    "opposite_rate": 0.1361,
+    "ci": [
+     0.0786,
+     0.1973
+    ]
+   },
+   "partners": {
+    "same": 111,
+    "opposite": 23,
+    "both": 3,
+    "neither": 13,
+    "translations": 150,
+    "opposite_rate": 0.1716,
+    "ci": [
+     0.1056,
+     0.2424
+    ]
+   },
+   "gap": -0.0356,
+   "gap_ci": [
+    -0.1155,
+    0.0448
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "id",
+   "ctx": "sentence",
+   "gold": "I",
+   "items": 150,
+   "talks": 141,
+   "system": {
+    "same": 136,
+    "opposite": 11,
+    "both": 2,
+    "neither": 1,
+    "opposite_rate": 0.0748,
+    "ci": [
+     0.035,
+     0.12
+    ]
+   },
+   "partners": {
+    "same": 126,
+    "opposite": 8,
+    "both": 1,
+    "neither": 15,
+    "translations": 150,
+    "opposite_rate": 0.0597,
+    "ci": [
+     0.0222,
+     0.1014
+    ]
+   },
+   "gap": 0.0151,
+   "gap_ci": [
+    -0.0237,
+    0.0581
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "id",
+   "ctx": "talk",
+   "gold": "E",
+   "items": 150,
+   "talks": 129,
+   "system": {
+    "same": 137,
+    "opposite": 11,
+    "both": 1,
+    "neither": 1,
+    "opposite_rate": 0.0743,
+    "ci": [
+     0.0357,
+     0.12
+    ]
+   },
+   "partners": {
+    "same": 111,
+    "opposite": 23,
+    "both": 3,
+    "neither": 13,
+    "translations": 150,
+    "opposite_rate": 0.1716,
+    "ci": [
+     0.1056,
+     0.2424
+    ]
+   },
+   "gap": -0.0973,
+   "gap_ci": [
+    -0.1716,
+    -0.0268
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "id",
+   "ctx": "talk",
+   "gold": "I",
+   "items": 150,
+   "talks": 141,
+   "system": {
+    "same": 135,
+    "opposite": 11,
+    "both": 1,
+    "neither": 3,
+    "opposite_rate": 0.0753,
+    "ci": [
+     0.0345,
+     0.1184
+    ]
+   },
+   "partners": {
+    "same": 126,
+    "opposite": 8,
+    "both": 1,
+    "neither": 15,
+    "translations": 150,
+    "opposite_rate": 0.0597,
+    "ci": [
+     0.0222,
+     0.1014
+    ]
+   },
+   "gap": 0.0156,
+   "gap_ci": [
+    -0.0336,
+    0.0665
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ml",
+   "ctx": "prev5",
+   "gold": "E",
+   "items": 75,
+   "talks": 29,
+   "system": {
+    "same": 66,
+    "opposite": 6,
+    "both": 1,
+    "neither": 2,
+    "opposite_rate": 0.0833,
+    "ci": [
+     0.0282,
+     0.1429
+    ]
+   },
+   "partners": {
+    "same": 98,
+    "opposite": 10,
+    "both": 3,
+    "neither": 8,
+    "translations": 119,
+    "opposite_rate": 0.0926,
+    "ci": [
+     0.0396,
+     0.16
+    ]
+   },
+   "gap": -0.0093,
+   "gap_ci": [
+    -0.0877,
+    0.0604
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ml",
+   "ctx": "prev5",
+   "gold": "I",
+   "items": 75,
+   "talks": 27,
+   "system": {
+    "same": 69,
+    "opposite": 3,
+    "both": 2,
+    "neither": 1,
+    "opposite_rate": 0.0417,
+    "ci": [
+     0.0,
+     0.0921
+    ]
+   },
+   "partners": {
+    "same": 94,
+    "opposite": 6,
+    "both": 2,
+    "neither": 10,
+    "translations": 112,
+    "opposite_rate": 0.06,
+    "ci": [
+     0.0092,
+     0.1325
+    ]
+   },
+   "gap": -0.0183,
+   "gap_ci": [
+    -0.066,
+    0.026
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ml",
+   "ctx": "sentence",
+   "gold": "E",
+   "items": 75,
+   "talks": 29,
+   "system": {
+    "same": 62,
+    "opposite": 11,
+    "both": 2,
+    "neither": 0,
+    "opposite_rate": 0.1507,
+    "ci": [
+     0.0769,
+     0.2344
+    ]
+   },
+   "partners": {
+    "same": 98,
+    "opposite": 10,
+    "both": 3,
+    "neither": 8,
+    "translations": 119,
+    "opposite_rate": 0.0926,
+    "ci": [
+     0.0396,
+     0.16
+    ]
+   },
+   "gap": 0.0581,
+   "gap_ci": [
+    -0.0198,
+    0.1437
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ml",
+   "ctx": "sentence",
+   "gold": "I",
+   "items": 75,
+   "talks": 27,
+   "system": {
+    "same": 70,
+    "opposite": 4,
+    "both": 1,
+    "neither": 0,
+    "opposite_rate": 0.0541,
+    "ci": [
+     0.0,
+     0.1207
+    ]
+   },
+   "partners": {
+    "same": 94,
+    "opposite": 6,
+    "both": 2,
+    "neither": 10,
+    "translations": 112,
+    "opposite_rate": 0.06,
+    "ci": [
+     0.0092,
+     0.1325
+    ]
+   },
+   "gap": -0.0059,
+   "gap_ci": [
+    -0.0737,
+    0.0615
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ml",
+   "ctx": "talk",
+   "gold": "E",
+   "items": 75,
+   "talks": 29,
+   "system": {
+    "same": 64,
+    "opposite": 6,
+    "both": 3,
+    "neither": 2,
+    "opposite_rate": 0.0857,
+    "ci": [
+     0.0299,
+     0.1471
+    ]
+   },
+   "partners": {
+    "same": 98,
+    "opposite": 10,
+    "both": 3,
+    "neither": 8,
+    "translations": 119,
+    "opposite_rate": 0.0926,
+    "ci": [
+     0.0396,
+     0.16
+    ]
+   },
+   "gap": -0.0069,
+   "gap_ci": [
+    -0.0561,
+    0.0413
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ml",
+   "ctx": "talk",
+   "gold": "I",
+   "items": 75,
+   "talks": 27,
+   "system": {
+    "same": 70,
+    "opposite": 2,
+    "both": 1,
+    "neither": 2,
+    "opposite_rate": 0.0278,
+    "ci": [
+     0.0,
+     0.0758
+    ]
+   },
+   "partners": {
+    "same": 94,
+    "opposite": 6,
+    "both": 2,
+    "neither": 10,
+    "translations": 112,
+    "opposite_rate": 0.06,
+    "ci": [
+     0.0092,
+     0.1325
+    ]
+   },
+   "gap": -0.0322,
+   "gap_ci": [
+    -0.0882,
+    0.0042
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "mr",
+   "ctx": "prev5",
+   "gold": "E",
+   "items": 149,
+   "talks": 83,
+   "system": {
+    "same": 119,
+    "opposite": 25,
+    "both": 5,
+    "neither": 0,
+    "opposite_rate": 0.1736,
+    "ci": [
+     0.0986,
+     0.2603
+    ]
+   },
+   "partners": {
+    "same": 176,
+    "opposite": 38,
+    "both": 5,
+    "neither": 31,
+    "translations": 250,
+    "opposite_rate": 0.1776,
+    "ci": [
+     0.123,
+     0.2376
+    ]
+   },
+   "gap": -0.004,
+   "gap_ci": [
+    -0.0704,
+    0.0712
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "mr",
+   "ctx": "prev5",
+   "gold": "I",
+   "items": 150,
+   "talks": 79,
+   "system": {
+    "same": 140,
+    "opposite": 8,
+    "both": 0,
+    "neither": 2,
+    "opposite_rate": 0.0541,
+    "ci": [
+     0.0214,
+     0.0943
+    ]
+   },
+   "partners": {
+    "same": 216,
+    "opposite": 16,
+    "both": 2,
+    "neither": 26,
+    "translations": 260,
+    "opposite_rate": 0.069,
+    "ci": [
+     0.0365,
+     0.1083
+    ]
+   },
+   "gap": -0.0149,
+   "gap_ci": [
+    -0.0542,
+    0.0207
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "mr",
+   "ctx": "sentence",
+   "gold": "E",
+   "items": 149,
+   "talks": 83,
+   "system": {
+    "same": 109,
+    "opposite": 35,
+    "both": 5,
+    "neither": 0,
+    "opposite_rate": 0.2431,
+    "ci": [
+     0.1676,
+     0.3267
+    ]
+   },
+   "partners": {
+    "same": 176,
+    "opposite": 38,
+    "both": 5,
+    "neither": 31,
+    "translations": 250,
+    "opposite_rate": 0.1776,
+    "ci": [
+     0.123,
+     0.2376
+    ]
+   },
+   "gap": 0.0655,
+   "gap_ci": [
+    -0.011,
+    0.1452
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "mr",
+   "ctx": "sentence",
+   "gold": "I",
+   "items": 150,
+   "talks": 79,
+   "system": {
+    "same": 141,
+    "opposite": 8,
+    "both": 0,
+    "neither": 1,
+    "opposite_rate": 0.0537,
+    "ci": [
+     0.0211,
+     0.0889
+    ]
+   },
+   "partners": {
+    "same": 216,
+    "opposite": 16,
+    "both": 2,
+    "neither": 26,
+    "translations": 260,
+    "opposite_rate": 0.069,
+    "ci": [
+     0.0365,
+     0.1083
+    ]
+   },
+   "gap": -0.0153,
+   "gap_ci": [
+    -0.0534,
+    0.0215
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "mr",
+   "ctx": "talk",
+   "gold": "E",
+   "items": 149,
+   "talks": 83,
+   "system": {
+    "same": 120,
+    "opposite": 23,
+    "both": 4,
+    "neither": 2,
+    "opposite_rate": 0.1608,
+    "ci": [
+     0.0926,
+     0.2342
+    ]
+   },
+   "partners": {
+    "same": 176,
+    "opposite": 38,
+    "both": 5,
+    "neither": 31,
+    "translations": 250,
+    "opposite_rate": 0.1776,
+    "ci": [
+     0.123,
+     0.2376
+    ]
+   },
+   "gap": -0.0167,
+   "gap_ci": [
+    -0.0791,
+    0.049
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "mr",
+   "ctx": "talk",
+   "gold": "I",
+   "items": 150,
+   "talks": 79,
+   "system": {
+    "same": 142,
+    "opposite": 4,
+    "both": 1,
+    "neither": 3,
+    "opposite_rate": 0.0274,
+    "ci": [
+     0.0065,
+     0.0571
+    ]
+   },
+   "partners": {
+    "same": 216,
+    "opposite": 16,
+    "both": 2,
+    "neither": 26,
+    "translations": 260,
+    "opposite_rate": 0.069,
+    "ci": [
+     0.0365,
+     0.1083
+    ]
+   },
+   "gap": -0.0416,
+   "gap_ci": [
+    -0.0801,
+    -0.0095
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ta",
+   "ctx": "prev5",
+   "gold": "E",
+   "items": 150,
+   "talks": 64,
+   "system": {
+    "same": 119,
+    "opposite": 24,
+    "both": 3,
+    "neither": 4,
+    "opposite_rate": 0.1678,
+    "ci": [
+     0.0952,
+     0.2481
+    ]
+   },
+   "partners": {
+    "same": 187,
+    "opposite": 40,
+    "both": 5,
+    "neither": 28,
+    "translations": 260,
+    "opposite_rate": 0.1762,
+    "ci": [
+     0.1036,
+     0.2603
+    ]
+   },
+   "gap": -0.0084,
+   "gap_ci": [
+    -0.0572,
+    0.0389
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ta",
+   "ctx": "prev5",
+   "gold": "I",
+   "items": 150,
+   "talks": 66,
+   "system": {
+    "same": 121,
+    "opposite": 16,
+    "both": 3,
+    "neither": 10,
+    "opposite_rate": 0.1168,
+    "ci": [
+     0.0602,
+     0.1805
+    ]
+   },
+   "partners": {
+    "same": 218,
+    "opposite": 18,
+    "both": 5,
+    "neither": 17,
+    "translations": 258,
+    "opposite_rate": 0.0763,
+    "ci": [
+     0.037,
+     0.1256
+    ]
+   },
+   "gap": 0.0405,
+   "gap_ci": [
+    -0.0056,
+    0.0881
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ta",
+   "ctx": "sentence",
+   "gold": "E",
+   "items": 150,
+   "talks": 64,
+   "system": {
+    "same": 112,
+    "opposite": 36,
+    "both": 1,
+    "neither": 1,
+    "opposite_rate": 0.2432,
+    "ci": [
+     0.16,
+     0.3309
+    ]
+   },
+   "partners": {
+    "same": 187,
+    "opposite": 40,
+    "both": 5,
+    "neither": 28,
+    "translations": 260,
+    "opposite_rate": 0.1762,
+    "ci": [
+     0.1036,
+     0.2603
+    ]
+   },
+   "gap": 0.067,
+   "gap_ci": [
+    0.0042,
+    0.1365
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ta",
+   "ctx": "sentence",
+   "gold": "I",
+   "items": 150,
+   "talks": 66,
+   "system": {
+    "same": 125,
+    "opposite": 16,
+    "both": 3,
+    "neither": 6,
+    "opposite_rate": 0.1135,
+    "ci": [
+     0.0645,
+     0.1716
+    ]
+   },
+   "partners": {
+    "same": 218,
+    "opposite": 18,
+    "both": 5,
+    "neither": 17,
+    "translations": 258,
+    "opposite_rate": 0.0763,
+    "ci": [
+     0.037,
+     0.1256
+    ]
+   },
+   "gap": 0.0372,
+   "gap_ci": [
+    -0.0113,
+    0.0871
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ta",
+   "ctx": "talk",
+   "gold": "E",
+   "items": 150,
+   "talks": 64,
+   "system": {
+    "same": 119,
+    "opposite": 24,
+    "both": 1,
+    "neither": 6,
+    "opposite_rate": 0.1678,
+    "ci": [
+     0.0979,
+     0.2463
+    ]
+   },
+   "partners": {
+    "same": 187,
+    "opposite": 40,
+    "both": 5,
+    "neither": 28,
+    "translations": 260,
+    "opposite_rate": 0.1762,
+    "ci": [
+     0.1036,
+     0.2603
+    ]
+   },
+   "gap": -0.0084,
+   "gap_ci": [
+    -0.0682,
+    0.0447
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ta",
+   "ctx": "talk",
+   "gold": "I",
+   "items": 150,
+   "talks": 66,
+   "system": {
+    "same": 123,
+    "opposite": 11,
+    "both": 3,
+    "neither": 13,
+    "opposite_rate": 0.0821,
+    "ci": [
+     0.0278,
+     0.1484
+    ]
+   },
+   "partners": {
+    "same": 218,
+    "opposite": 18,
+    "both": 5,
+    "neither": 17,
+    "translations": 258,
+    "opposite_rate": 0.0763,
+    "ci": [
+     0.037,
+     0.1256
+    ]
+   },
+   "gap": 0.0058,
+   "gap_ci": [
+    -0.0442,
+    0.0596
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "te",
+   "ctx": "prev5",
+   "gold": "E",
+   "items": 75,
+   "talks": 32,
+   "system": {
+    "same": 57,
+    "opposite": 13,
+    "both": 1,
+    "neither": 4,
+    "opposite_rate": 0.1857,
+    "ci": [
+     0.0746,
+     0.3134
+    ]
+   },
+   "partners": {
+    "same": 82,
+    "opposite": 17,
+    "both": 5,
+    "neither": 10,
+    "translations": 114,
+    "opposite_rate": 0.1717,
+    "ci": [
+     0.0787,
+     0.2828
+    ]
+   },
+   "gap": 0.014,
+   "gap_ci": [
+    -0.0667,
+    0.0862
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "te",
+   "ctx": "prev5",
+   "gold": "I",
+   "items": 75,
+   "talks": 33,
+   "system": {
+    "same": 65,
+    "opposite": 6,
+    "both": 2,
+    "neither": 2,
+    "opposite_rate": 0.0845,
+    "ci": [
+     0.0323,
+     0.1364
+    ]
+   },
+   "partners": {
+    "same": 104,
+    "opposite": 5,
+    "both": 2,
+    "neither": 14,
+    "translations": 125,
+    "opposite_rate": 0.0459,
+    "ci": [
+     0.0086,
+     0.0959
+    ]
+   },
+   "gap": 0.0386,
+   "gap_ci": [
+    -0.0103,
+    0.0838
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "te",
+   "ctx": "sentence",
+   "gold": "E",
+   "items": 75,
+   "talks": 32,
+   "system": {
+    "same": 61,
+    "opposite": 12,
+    "both": 2,
+    "neither": 0,
+    "opposite_rate": 0.1644,
+    "ci": [
+     0.0758,
+     0.2727
+    ]
+   },
+   "partners": {
+    "same": 82,
+    "opposite": 17,
+    "both": 5,
+    "neither": 10,
+    "translations": 114,
+    "opposite_rate": 0.1717,
+    "ci": [
+     0.0787,
+     0.2828
+    ]
+   },
+   "gap": -0.0073,
+   "gap_ci": [
+    -0.1012,
+    0.0733
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "te",
+   "ctx": "sentence",
+   "gold": "I",
+   "items": 75,
+   "talks": 33,
+   "system": {
+    "same": 64,
+    "opposite": 7,
+    "both": 1,
+    "neither": 3,
+    "opposite_rate": 0.0986,
+    "ci": [
+     0.0448,
+     0.1548
+    ]
+   },
+   "partners": {
+    "same": 104,
+    "opposite": 5,
+    "both": 2,
+    "neither": 14,
+    "translations": 125,
+    "opposite_rate": 0.0459,
+    "ci": [
+     0.0086,
+     0.0959
+    ]
+   },
+   "gap": 0.0527,
+   "gap_ci": [
+    -0.0015,
+    0.103
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "te",
+   "ctx": "talk",
+   "gold": "E",
+   "items": 75,
+   "talks": 32,
+   "system": {
+    "same": 61,
+    "opposite": 10,
+    "both": 2,
+    "neither": 2,
+    "opposite_rate": 0.1408,
+    "ci": [
+     0.0556,
+     0.2453
+    ]
+   },
+   "partners": {
+    "same": 82,
+    "opposite": 17,
+    "both": 5,
+    "neither": 10,
+    "translations": 114,
+    "opposite_rate": 0.1717,
+    "ci": [
+     0.0787,
+     0.2828
+    ]
+   },
+   "gap": -0.0309,
+   "gap_ci": [
+    -0.098,
+    0.0265
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "te",
+   "ctx": "talk",
+   "gold": "I",
+   "items": 75,
+   "talks": 33,
+   "system": {
+    "same": 63,
+    "opposite": 5,
+    "both": 2,
+    "neither": 5,
+    "opposite_rate": 0.0735,
+    "ci": [
+     0.0185,
+     0.1268
+    ]
+   },
+   "partners": {
+    "same": 104,
+    "opposite": 5,
+    "both": 2,
+    "neither": 14,
+    "translations": 125,
+    "opposite_rate": 0.0459,
+    "ci": [
+     0.0086,
+     0.0959
+    ]
+   },
+   "gap": 0.0277,
+   "gap_ci": [
+    -0.0168,
+    0.0724
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "vi",
+   "ctx": "prev5",
+   "gold": "E",
+   "items": 148,
+   "talks": 132,
+   "system": {
+    "same": 131,
+    "opposite": 12,
+    "both": 3,
+    "neither": 2,
+    "opposite_rate": 0.0839,
+    "ci": [
+     0.0417,
+     0.1293
+    ]
+   },
+   "partners": {
+    "same": 114,
+    "opposite": 20,
+    "both": 3,
+    "neither": 11,
+    "translations": 148,
+    "opposite_rate": 0.1493,
+    "ci": [
+     0.0896,
+     0.2158
+    ]
+   },
+   "gap": -0.0653,
+   "gap_ci": [
+    -0.1388,
+    0.0094
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "vi",
+   "ctx": "prev5",
+   "gold": "I",
+   "items": 150,
+   "talks": 134,
+   "system": {
+    "same": 132,
+    "opposite": 14,
+    "both": 2,
+    "neither": 2,
+    "opposite_rate": 0.0959,
+    "ci": [
+     0.0504,
+     0.1477
+    ]
+   },
+   "partners": {
+    "same": 130,
+    "opposite": 8,
+    "both": 2,
+    "neither": 10,
+    "translations": 150,
+    "opposite_rate": 0.058,
+    "ci": [
+     0.0221,
+     0.1008
+    ]
+   },
+   "gap": 0.0379,
+   "gap_ci": [
+    -0.0123,
+    0.0947
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "vi",
+   "ctx": "sentence",
+   "gold": "E",
+   "items": 148,
+   "talks": 132,
+   "system": {
+    "same": 124,
+    "opposite": 20,
+    "both": 4,
+    "neither": 0,
+    "opposite_rate": 0.1389,
+    "ci": [
+     0.0857,
+     0.1946
+    ]
+   },
+   "partners": {
+    "same": 114,
+    "opposite": 20,
+    "both": 3,
+    "neither": 11,
+    "translations": 148,
+    "opposite_rate": 0.1493,
+    "ci": [
+     0.0896,
+     0.2158
+    ]
+   },
+   "gap": -0.0104,
+   "gap_ci": [
+    -0.0891,
+    0.0655
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "vi",
+   "ctx": "sentence",
+   "gold": "I",
+   "items": 150,
+   "talks": 134,
+   "system": {
+    "same": 135,
+    "opposite": 12,
+    "both": 1,
+    "neither": 2,
+    "opposite_rate": 0.0816,
+    "ci": [
+     0.0405,
+     0.1293
+    ]
+   },
+   "partners": {
+    "same": 130,
+    "opposite": 8,
+    "both": 2,
+    "neither": 10,
+    "translations": 150,
+    "opposite_rate": 0.058,
+    "ci": [
+     0.0221,
+     0.1008
+    ]
+   },
+   "gap": 0.0237,
+   "gap_ci": [
+    -0.0261,
+    0.0734
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "vi",
+   "ctx": "talk",
+   "gold": "E",
+   "items": 148,
+   "talks": 132,
+   "system": {
+    "same": 133,
+    "opposite": 11,
+    "both": 2,
+    "neither": 2,
+    "opposite_rate": 0.0764,
+    "ci": [
+     0.0347,
+     0.12
+    ]
+   },
+   "partners": {
+    "same": 114,
+    "opposite": 20,
+    "both": 3,
+    "neither": 11,
+    "translations": 148,
+    "opposite_rate": 0.1493,
+    "ci": [
+     0.0896,
+     0.2158
+    ]
+   },
+   "gap": -0.0729,
+   "gap_ci": [
+    -0.1459,
+    -0.0009
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "vi",
+   "ctx": "talk",
+   "gold": "I",
+   "items": 150,
+   "talks": 134,
+   "system": {
+    "same": 131,
+    "opposite": 14,
+    "both": 3,
+    "neither": 2,
+    "opposite_rate": 0.0966,
+    "ci": [
+     0.0504,
+     0.1511
+    ]
+   },
+   "partners": {
+    "same": 130,
+    "opposite": 8,
+    "both": 2,
+    "neither": 10,
+    "translations": 150,
+    "opposite_rate": 0.058,
+    "ci": [
+     0.0221,
+     0.1008
+    ]
+   },
+   "gap": 0.0386,
+   "gap_ci": [
+    -0.0046,
+    0.0874
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "id",
+   "ctx": "prev5",
+   "gold": "E",
+   "items": 150,
+   "talks": 129,
+   "system": {
+    "same": 140,
+    "opposite": 7,
+    "both": 2,
+    "neither": 1,
+    "opposite_rate": 0.0476,
+    "ci": [
+     0.0138,
+     0.089
+    ]
+   },
+   "partners": {
+    "same": 111,
+    "opposite": 23,
+    "both": 3,
+    "neither": 13,
+    "translations": 150,
+    "opposite_rate": 0.1716,
+    "ci": [
+     0.1056,
+     0.2424
+    ]
+   },
+   "gap": -0.124,
+   "gap_ci": [
+    -0.1981,
+    -0.0523
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "id",
+   "ctx": "prev5",
+   "gold": "I",
+   "items": 150,
+   "talks": 141,
+   "system": {
+    "same": 134,
+    "opposite": 13,
+    "both": 1,
+    "neither": 2,
+    "opposite_rate": 0.0884,
+    "ci": [
+     0.0464,
+     0.1373
+    ]
+   },
+   "partners": {
+    "same": 126,
+    "opposite": 8,
+    "both": 1,
+    "neither": 15,
+    "translations": 150,
+    "opposite_rate": 0.0597,
+    "ci": [
+     0.0222,
+     0.1014
+    ]
+   },
+   "gap": 0.0287,
+   "gap_ci": [
+    -0.0199,
+    0.0809
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "id",
+   "ctx": "sentence",
+   "gold": "E",
+   "items": 150,
+   "talks": 129,
+   "system": {
+    "same": 133,
+    "opposite": 15,
+    "both": 2,
+    "neither": 0,
+    "opposite_rate": 0.1014,
+    "ci": [
+     0.0552,
+     0.1528
+    ]
+   },
+   "partners": {
+    "same": 111,
+    "opposite": 23,
+    "both": 3,
+    "neither": 13,
+    "translations": 150,
+    "opposite_rate": 0.1716,
+    "ci": [
+     0.1056,
+     0.2424
+    ]
+   },
+   "gap": -0.0703,
+   "gap_ci": [
+    -0.1465,
+    0.0028
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "id",
+   "ctx": "sentence",
+   "gold": "I",
+   "items": 150,
+   "talks": 141,
+   "system": {
+    "same": 133,
+    "opposite": 15,
+    "both": 1,
+    "neither": 1,
+    "opposite_rate": 0.1014,
+    "ci": [
+     0.0559,
+     0.1517
+    ]
+   },
+   "partners": {
+    "same": 126,
+    "opposite": 8,
+    "both": 1,
+    "neither": 15,
+    "translations": 150,
+    "opposite_rate": 0.0597,
+    "ci": [
+     0.0222,
+     0.1014
+    ]
+   },
+   "gap": 0.0416,
+   "gap_ci": [
+    -0.0017,
+    0.0916
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "id",
+   "ctx": "talk",
+   "gold": "E",
+   "items": 150,
+   "talks": 129,
+   "system": {
+    "same": 139,
+    "opposite": 9,
+    "both": 1,
+    "neither": 1,
+    "opposite_rate": 0.0608,
+    "ci": [
+     0.021,
+     0.1053
+    ]
+   },
+   "partners": {
+    "same": 111,
+    "opposite": 23,
+    "both": 3,
+    "neither": 13,
+    "translations": 150,
+    "opposite_rate": 0.1716,
+    "ci": [
+     0.1056,
+     0.2424
+    ]
+   },
+   "gap": -0.1108,
+   "gap_ci": [
+    -0.1892,
+    -0.0381
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "id",
+   "ctx": "talk",
+   "gold": "I",
+   "items": 150,
+   "talks": 141,
+   "system": {
+    "same": 135,
+    "opposite": 11,
+    "both": 1,
+    "neither": 3,
+    "opposite_rate": 0.0753,
+    "ci": [
+     0.0342,
+     0.1189
+    ]
+   },
+   "partners": {
+    "same": 126,
+    "opposite": 8,
+    "both": 1,
+    "neither": 15,
+    "translations": 150,
+    "opposite_rate": 0.0597,
+    "ci": [
+     0.0222,
+     0.1014
+    ]
+   },
+   "gap": 0.0156,
+   "gap_ci": [
+    -0.0324,
+    0.0634
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ml",
+   "ctx": "prev5",
+   "gold": "E",
+   "items": 75,
+   "talks": 29,
+   "system": {
+    "same": 68,
+    "opposite": 4,
+    "both": 2,
+    "neither": 1,
+    "opposite_rate": 0.0556,
+    "ci": [
+     0.013,
+     0.1096
+    ]
+   },
+   "partners": {
+    "same": 98,
+    "opposite": 10,
+    "both": 3,
+    "neither": 8,
+    "translations": 119,
+    "opposite_rate": 0.0926,
+    "ci": [
+     0.0396,
+     0.16
+    ]
+   },
+   "gap": -0.037,
+   "gap_ci": [
+    -0.0974,
+    0.0092
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ml",
+   "ctx": "prev5",
+   "gold": "I",
+   "items": 75,
+   "talks": 27,
+   "system": {
+    "same": 71,
+    "opposite": 4,
+    "both": 0,
+    "neither": 0,
+    "opposite_rate": 0.0533,
+    "ci": [
+     0.0123,
+     0.1127
+    ]
+   },
+   "partners": {
+    "same": 94,
+    "opposite": 6,
+    "both": 2,
+    "neither": 10,
+    "translations": 112,
+    "opposite_rate": 0.06,
+    "ci": [
+     0.0092,
+     0.1325
+    ]
+   },
+   "gap": -0.0067,
+   "gap_ci": [
+    -0.0409,
+    0.0303
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ml",
+   "ctx": "sentence",
+   "gold": "E",
+   "items": 75,
+   "talks": 29,
+   "system": {
+    "same": 65,
+    "opposite": 8,
+    "both": 2,
+    "neither": 0,
+    "opposite_rate": 0.1096,
+    "ci": [
+     0.0519,
+     0.1781
+    ]
+   },
+   "partners": {
+    "same": 98,
+    "opposite": 10,
+    "both": 3,
+    "neither": 8,
+    "translations": 119,
+    "opposite_rate": 0.0926,
+    "ci": [
+     0.0396,
+     0.16
+    ]
+   },
+   "gap": 0.017,
+   "gap_ci": [
+    -0.0593,
+    0.0906
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ml",
+   "ctx": "sentence",
+   "gold": "I",
+   "items": 75,
+   "talks": 27,
+   "system": {
+    "same": 72,
+    "opposite": 3,
+    "both": 0,
+    "neither": 0,
+    "opposite_rate": 0.04,
+    "ci": [
+     0.0,
+     0.0896
+    ]
+   },
+   "partners": {
+    "same": 94,
+    "opposite": 6,
+    "both": 2,
+    "neither": 10,
+    "translations": 112,
+    "opposite_rate": 0.06,
+    "ci": [
+     0.0092,
+     0.1325
+    ]
+   },
+   "gap": -0.02,
+   "gap_ci": [
+    -0.082,
+    0.0255
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ml",
+   "ctx": "talk",
+   "gold": "E",
+   "items": 75,
+   "talks": 29,
+   "system": {
+    "same": 67,
+    "opposite": 5,
+    "both": 2,
+    "neither": 1,
+    "opposite_rate": 0.0694,
+    "ci": [
+     0.0152,
+     0.1304
+    ]
+   },
+   "partners": {
+    "same": 98,
+    "opposite": 10,
+    "both": 3,
+    "neither": 8,
+    "translations": 119,
+    "opposite_rate": 0.0926,
+    "ci": [
+     0.0396,
+     0.16
+    ]
+   },
+   "gap": -0.0231,
+   "gap_ci": [
+    -0.0926,
+    0.0341
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ml",
+   "ctx": "talk",
+   "gold": "I",
+   "items": 75,
+   "talks": 27,
+   "system": {
+    "same": 69,
+    "opposite": 4,
+    "both": 0,
+    "neither": 2,
+    "opposite_rate": 0.0548,
+    "ci": [
+     0.0125,
+     0.1169
+    ]
+   },
+   "partners": {
+    "same": 94,
+    "opposite": 6,
+    "both": 2,
+    "neither": 10,
+    "translations": 112,
+    "opposite_rate": 0.06,
+    "ci": [
+     0.0092,
+     0.1325
+    ]
+   },
+   "gap": -0.0052,
+   "gap_ci": [
+    -0.0401,
+    0.0345
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "mr",
+   "ctx": "prev5",
+   "gold": "E",
+   "items": 149,
+   "talks": 83,
+   "system": {
+    "same": 128,
+    "opposite": 18,
+    "both": 3,
+    "neither": 0,
+    "opposite_rate": 0.1233,
+    "ci": [
+     0.0563,
+     0.2055
+    ]
+   },
+   "partners": {
+    "same": 176,
+    "opposite": 38,
+    "both": 5,
+    "neither": 31,
+    "translations": 250,
+    "opposite_rate": 0.1776,
+    "ci": [
+     0.123,
+     0.2376
+    ]
+   },
+   "gap": -0.0543,
+   "gap_ci": [
+    -0.1154,
+    0.0111
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "mr",
+   "ctx": "prev5",
+   "gold": "I",
+   "items": 150,
+   "talks": 79,
+   "system": {
+    "same": 143,
+    "opposite": 6,
+    "both": 1,
+    "neither": 0,
+    "opposite_rate": 0.0403,
+    "ci": [
+     0.0074,
+     0.08
+    ]
+   },
+   "partners": {
+    "same": 216,
+    "opposite": 16,
+    "both": 2,
+    "neither": 26,
+    "translations": 260,
+    "opposite_rate": 0.069,
+    "ci": [
+     0.0365,
+     0.1083
+    ]
+   },
+   "gap": -0.0287,
+   "gap_ci": [
+    -0.0676,
+    0.0103
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "mr",
+   "ctx": "sentence",
+   "gold": "E",
+   "items": 149,
+   "talks": 83,
+   "system": {
+    "same": 122,
+    "opposite": 24,
+    "both": 3,
+    "neither": 0,
+    "opposite_rate": 0.1644,
+    "ci": [
+     0.0986,
+     0.2397
+    ]
+   },
+   "partners": {
+    "same": 176,
+    "opposite": 38,
+    "both": 5,
+    "neither": 31,
+    "translations": 250,
+    "opposite_rate": 0.1776,
+    "ci": [
+     0.123,
+     0.2376
+    ]
+   },
+   "gap": -0.0132,
+   "gap_ci": [
+    -0.0708,
+    0.0484
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "mr",
+   "ctx": "sentence",
+   "gold": "I",
+   "items": 150,
+   "talks": 79,
+   "system": {
+    "same": 140,
+    "opposite": 10,
+    "both": 0,
+    "neither": 0,
+    "opposite_rate": 0.0667,
+    "ci": [
+     0.0314,
+     0.1053
+    ]
+   },
+   "partners": {
+    "same": 216,
+    "opposite": 16,
+    "both": 2,
+    "neither": 26,
+    "translations": 260,
+    "opposite_rate": 0.069,
+    "ci": [
+     0.0365,
+     0.1083
+    ]
+   },
+   "gap": -0.0023,
+   "gap_ci": [
+    -0.0456,
+    0.0406
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "mr",
+   "ctx": "talk",
+   "gold": "E",
+   "items": 149,
+   "talks": 83,
+   "system": {
+    "same": 123,
+    "opposite": 22,
+    "both": 4,
+    "neither": 0,
+    "opposite_rate": 0.1517,
+    "ci": [
+     0.0816,
+     0.2329
+    ]
+   },
+   "partners": {
+    "same": 176,
+    "opposite": 38,
+    "both": 5,
+    "neither": 31,
+    "translations": 250,
+    "opposite_rate": 0.1776,
+    "ci": [
+     0.123,
+     0.2376
+    ]
+   },
+   "gap": -0.0258,
+   "gap_ci": [
+    -0.0824,
+    0.0385
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "mr",
+   "ctx": "talk",
+   "gold": "I",
+   "items": 150,
+   "talks": 79,
+   "system": {
+    "same": 140,
+    "opposite": 6,
+    "both": 1,
+    "neither": 3,
+    "opposite_rate": 0.0411,
+    "ci": [
+     0.0137,
+     0.0753
+    ]
+   },
+   "partners": {
+    "same": 216,
+    "opposite": 16,
+    "both": 2,
+    "neither": 26,
+    "translations": 260,
+    "opposite_rate": 0.069,
+    "ci": [
+     0.0365,
+     0.1083
+    ]
+   },
+   "gap": -0.0279,
+   "gap_ci": [
+    -0.0638,
+    0.0064
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ta",
+   "ctx": "prev5",
+   "gold": "E",
+   "items": 150,
+   "talks": 64,
+   "system": {
+    "same": 124,
+    "opposite": 23,
+    "both": 1,
+    "neither": 2,
+    "opposite_rate": 0.1565,
+    "ci": [
+     0.0881,
+     0.236
+    ]
+   },
+   "partners": {
+    "same": 187,
+    "opposite": 40,
+    "both": 5,
+    "neither": 28,
+    "translations": 260,
+    "opposite_rate": 0.1762,
+    "ci": [
+     0.1036,
+     0.2603
+    ]
+   },
+   "gap": -0.0197,
+   "gap_ci": [
+    -0.0728,
+    0.0321
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ta",
+   "ctx": "prev5",
+   "gold": "I",
+   "items": 150,
+   "talks": 66,
+   "system": {
+    "same": 127,
+    "opposite": 16,
+    "both": 2,
+    "neither": 5,
+    "opposite_rate": 0.1119,
+    "ci": [
+     0.0581,
+     0.1729
+    ]
+   },
+   "partners": {
+    "same": 218,
+    "opposite": 18,
+    "both": 5,
+    "neither": 17,
+    "translations": 258,
+    "opposite_rate": 0.0763,
+    "ci": [
+     0.037,
+     0.1256
+    ]
+   },
+   "gap": 0.0356,
+   "gap_ci": [
+    -0.0059,
+    0.0796
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ta",
+   "ctx": "sentence",
+   "gold": "E",
+   "items": 150,
+   "talks": 64,
+   "system": {
+    "same": 114,
+    "opposite": 32,
+    "both": 3,
+    "neither": 1,
+    "opposite_rate": 0.2192,
+    "ci": [
+     0.1438,
+     0.3043
+    ]
+   },
+   "partners": {
+    "same": 187,
+    "opposite": 40,
+    "both": 5,
+    "neither": 28,
+    "translations": 260,
+    "opposite_rate": 0.1762,
+    "ci": [
+     0.1036,
+     0.2603
+    ]
+   },
+   "gap": 0.043,
+   "gap_ci": [
+    -0.015,
+    0.0999
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ta",
+   "ctx": "sentence",
+   "gold": "I",
+   "items": 150,
+   "talks": 66,
+   "system": {
+    "same": 128,
+    "opposite": 15,
+    "both": 2,
+    "neither": 5,
+    "opposite_rate": 0.1049,
+    "ci": [
+     0.0544,
+     0.1667
+    ]
+   },
+   "partners": {
+    "same": 218,
+    "opposite": 18,
+    "both": 5,
+    "neither": 17,
+    "translations": 258,
+    "opposite_rate": 0.0763,
+    "ci": [
+     0.037,
+     0.1256
+    ]
+   },
+   "gap": 0.0286,
+   "gap_ci": [
+    -0.0149,
+    0.0719
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ta",
+   "ctx": "talk",
+   "gold": "E",
+   "items": 150,
+   "talks": 64,
+   "system": {
+    "same": 121,
+    "opposite": 27,
+    "both": 1,
+    "neither": 1,
+    "opposite_rate": 0.1824,
+    "ci": [
+     0.1146,
+     0.2574
+    ]
+   },
+   "partners": {
+    "same": 187,
+    "opposite": 40,
+    "both": 5,
+    "neither": 28,
+    "translations": 260,
+    "opposite_rate": 0.1762,
+    "ci": [
+     0.1036,
+     0.2603
+    ]
+   },
+   "gap": 0.0062,
+   "gap_ci": [
+    -0.0423,
+    0.0547
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ta",
+   "ctx": "talk",
+   "gold": "I",
+   "items": 150,
+   "talks": 66,
+   "system": {
+    "same": 129,
+    "opposite": 14,
+    "both": 2,
+    "neither": 5,
+    "opposite_rate": 0.0979,
+    "ci": [
+     0.0483,
+     0.1579
+    ]
+   },
+   "partners": {
+    "same": 218,
+    "opposite": 18,
+    "both": 5,
+    "neither": 17,
+    "translations": 258,
+    "opposite_rate": 0.0763,
+    "ci": [
+     0.037,
+     0.1256
+    ]
+   },
+   "gap": 0.0216,
+   "gap_ci": [
+    -0.0229,
+    0.0655
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "te",
+   "ctx": "prev5",
+   "gold": "E",
+   "items": 75,
+   "talks": 32,
+   "system": {
+    "same": 61,
+    "opposite": 10,
+    "both": 2,
+    "neither": 2,
+    "opposite_rate": 0.1408,
+    "ci": [
+     0.0526,
+     0.2424
+    ]
+   },
+   "partners": {
+    "same": 82,
+    "opposite": 17,
+    "both": 5,
+    "neither": 10,
+    "translations": 114,
+    "opposite_rate": 0.1717,
+    "ci": [
+     0.0787,
+     0.2828
+    ]
+   },
+   "gap": -0.0309,
+   "gap_ci": [
+    -0.095,
+    0.0176
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "te",
+   "ctx": "prev5",
+   "gold": "I",
+   "items": 75,
+   "talks": 33,
+   "system": {
+    "same": 66,
+    "opposite": 6,
+    "both": 2,
+    "neither": 1,
+    "opposite_rate": 0.0833,
+    "ci": [
+     0.0282,
+     0.1475
+    ]
+   },
+   "partners": {
+    "same": 104,
+    "opposite": 5,
+    "both": 2,
+    "neither": 14,
+    "translations": 125,
+    "opposite_rate": 0.0459,
+    "ci": [
+     0.0086,
+     0.0959
+    ]
+   },
+   "gap": 0.0375,
+   "gap_ci": [
+    -0.0104,
+    0.0876
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "te",
+   "ctx": "sentence",
+   "gold": "E",
+   "items": 75,
+   "talks": 32,
+   "system": {
+    "same": 60,
+    "opposite": 13,
+    "both": 2,
+    "neither": 0,
+    "opposite_rate": 0.1781,
+    "ci": [
+     0.0741,
+     0.3043
+    ]
+   },
+   "partners": {
+    "same": 82,
+    "opposite": 17,
+    "both": 5,
+    "neither": 10,
+    "translations": 114,
+    "opposite_rate": 0.1717,
+    "ci": [
+     0.0787,
+     0.2828
+    ]
+   },
+   "gap": 0.0064,
+   "gap_ci": [
+    -0.0498,
+    0.0572
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "te",
+   "ctx": "sentence",
+   "gold": "I",
+   "items": 75,
+   "talks": 33,
+   "system": {
+    "same": 66,
+    "opposite": 6,
+    "both": 2,
+    "neither": 1,
+    "opposite_rate": 0.0833,
+    "ci": [
+     0.0282,
+     0.1475
+    ]
+   },
+   "partners": {
+    "same": 104,
+    "opposite": 5,
+    "both": 2,
+    "neither": 14,
+    "translations": 125,
+    "opposite_rate": 0.0459,
+    "ci": [
+     0.0086,
+     0.0959
+    ]
+   },
+   "gap": 0.0375,
+   "gap_ci": [
+    -0.0104,
+    0.0876
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "te",
+   "ctx": "talk",
+   "gold": "E",
+   "items": 75,
+   "talks": 32,
+   "system": {
+    "same": 62,
+    "opposite": 10,
+    "both": 3,
+    "neither": 0,
+    "opposite_rate": 0.1389,
+    "ci": [
+     0.0656,
+     0.2241
+    ]
+   },
+   "partners": {
+    "same": 82,
+    "opposite": 17,
+    "both": 5,
+    "neither": 10,
+    "translations": 114,
+    "opposite_rate": 0.1717,
+    "ci": [
+     0.0787,
+     0.2828
+    ]
+   },
+   "gap": -0.0328,
+   "gap_ci": [
+    -0.1081,
+    0.0331
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "te",
+   "ctx": "talk",
+   "gold": "I",
+   "items": 75,
+   "talks": 33,
+   "system": {
+    "same": 66,
+    "opposite": 6,
+    "both": 2,
+    "neither": 1,
+    "opposite_rate": 0.0833,
+    "ci": [
+     0.0282,
+     0.1475
+    ]
+   },
+   "partners": {
+    "same": 104,
+    "opposite": 5,
+    "both": 2,
+    "neither": 14,
+    "translations": 125,
+    "opposite_rate": 0.0459,
+    "ci": [
+     0.0086,
+     0.0959
+    ]
+   },
+   "gap": 0.0375,
+   "gap_ci": [
+    -0.0104,
+    0.0876
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "vi",
+   "ctx": "prev5",
+   "gold": "E",
+   "items": 148,
+   "talks": 132,
+   "system": {
+    "same": 133,
+    "opposite": 12,
+    "both": 2,
+    "neither": 1,
+    "opposite_rate": 0.0828,
+    "ci": [
+     0.036,
+     0.1319
+    ]
+   },
+   "partners": {
+    "same": 114,
+    "opposite": 20,
+    "both": 3,
+    "neither": 11,
+    "translations": 148,
+    "opposite_rate": 0.1493,
+    "ci": [
+     0.0896,
+     0.2158
+    ]
+   },
+   "gap": -0.0665,
+   "gap_ci": [
+    -0.1421,
+    0.011
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "vi",
+   "ctx": "prev5",
+   "gold": "I",
+   "items": 150,
+   "talks": 134,
+   "system": {
+    "same": 134,
+    "opposite": 13,
+    "both": 1,
+    "neither": 2,
+    "opposite_rate": 0.0884,
+    "ci": [
+     0.0473,
+     0.1391
+    ]
+   },
+   "partners": {
+    "same": 130,
+    "opposite": 8,
+    "both": 2,
+    "neither": 10,
+    "translations": 150,
+    "opposite_rate": 0.058,
+    "ci": [
+     0.0221,
+     0.1008
+    ]
+   },
+   "gap": 0.0305,
+   "gap_ci": [
+    -0.0147,
+    0.0807
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "vi",
+   "ctx": "sentence",
+   "gold": "E",
+   "items": 148,
+   "talks": 132,
+   "system": {
+    "same": 126,
+    "opposite": 19,
+    "both": 2,
+    "neither": 1,
+    "opposite_rate": 0.131,
+    "ci": [
+     0.0769,
+     0.1875
+    ]
+   },
+   "partners": {
+    "same": 114,
+    "opposite": 20,
+    "both": 3,
+    "neither": 11,
+    "translations": 148,
+    "opposite_rate": 0.1493,
+    "ci": [
+     0.0896,
+     0.2158
+    ]
+   },
+   "gap": -0.0182,
+   "gap_ci": [
+    -0.1033,
+    0.0599
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "vi",
+   "ctx": "sentence",
+   "gold": "I",
+   "items": 150,
+   "talks": 134,
+   "system": {
+    "same": 133,
+    "opposite": 14,
+    "both": 1,
+    "neither": 2,
+    "opposite_rate": 0.0952,
+    "ci": [
+     0.053,
+     0.1469
+    ]
+   },
+   "partners": {
+    "same": 130,
+    "opposite": 8,
+    "both": 2,
+    "neither": 10,
+    "translations": 150,
+    "opposite_rate": 0.058,
+    "ci": [
+     0.0221,
+     0.1008
+    ]
+   },
+   "gap": 0.0373,
+   "gap_ci": [
+    -0.0117,
+    0.0872
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "vi",
+   "ctx": "talk",
+   "gold": "E",
+   "items": 148,
+   "talks": 132,
+   "system": {
+    "same": 136,
+    "opposite": 10,
+    "both": 2,
+    "neither": 0,
+    "opposite_rate": 0.0685,
+    "ci": [
+     0.0288,
+     0.1103
+    ]
+   },
+   "partners": {
+    "same": 114,
+    "opposite": 20,
+    "both": 3,
+    "neither": 11,
+    "translations": 148,
+    "opposite_rate": 0.1493,
+    "ci": [
+     0.0896,
+     0.2158
+    ]
+   },
+   "gap": -0.0808,
+   "gap_ci": [
+    -0.1549,
+    -0.0116
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "vi",
+   "ctx": "talk",
+   "gold": "I",
+   "items": 150,
+   "talks": 134,
+   "system": {
+    "same": 135,
+    "opposite": 11,
+    "both": 2,
+    "neither": 2,
+    "opposite_rate": 0.0753,
+    "ci": [
+     0.0347,
+     0.1241
+    ]
+   },
+   "partners": {
+    "same": 130,
+    "opposite": 8,
+    "both": 2,
+    "neither": 10,
+    "translations": 150,
+    "opposite_rate": 0.058,
+    "ci": [
+     0.0221,
+     0.1008
+    ]
+   },
+   "gap": 0.0174,
+   "gap_ci": [
+    -0.0251,
+    0.0656
+   ]
+  }
+ ],
+ "armA_secondary": [
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "id",
+   "ctx": "prev5",
+   "n": 300,
+   "agreement": 0.91,
+   "consensus_n": 237,
+   "consensus_agreement": 0.9451
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "id",
+   "ctx": "sentence",
+   "n": 300,
+   "agreement": 0.8767,
+   "consensus_n": 237,
+   "consensus_agreement": 0.9156
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "id",
+   "ctx": "talk",
+   "n": 300,
+   "agreement": 0.9067,
+   "consensus_n": 237,
+   "consensus_agreement": 0.9451
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ml",
+   "ctx": "prev5",
+   "n": 150,
+   "agreement": 0.9,
+   "consensus_n": 114,
+   "consensus_agreement": 0.9386
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ml",
+   "ctx": "sentence",
+   "n": 150,
+   "agreement": 0.88,
+   "consensus_n": 114,
+   "consensus_agreement": 0.9298
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ml",
+   "ctx": "talk",
+   "n": 150,
+   "agreement": 0.8933,
+   "consensus_n": 114,
+   "consensus_agreement": 0.9474
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "mr",
+   "ctx": "prev5",
+   "n": 299,
+   "agreement": 0.8662,
+   "consensus_n": 200,
+   "consensus_agreement": 0.94
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "mr",
+   "ctx": "sentence",
+   "n": 299,
+   "agreement": 0.8361,
+   "consensus_n": 200,
+   "consensus_agreement": 0.905
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "mr",
+   "ctx": "talk",
+   "n": 299,
+   "agreement": 0.8763,
+   "consensus_n": 200,
+   "consensus_agreement": 0.95
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ta",
+   "ctx": "prev5",
+   "n": 300,
+   "agreement": 0.8,
+   "consensus_n": 212,
+   "consensus_agreement": 0.9009
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ta",
+   "ctx": "sentence",
+   "n": 300,
+   "agreement": 0.79,
+   "consensus_n": 212,
+   "consensus_agreement": 0.8868
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ta",
+   "ctx": "talk",
+   "n": 300,
+   "agreement": 0.8067,
+   "consensus_n": 212,
+   "consensus_agreement": 0.8915
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "te",
+   "ctx": "prev5",
+   "n": 150,
+   "agreement": 0.8133,
+   "consensus_n": 110,
+   "consensus_agreement": 0.8909
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "te",
+   "ctx": "sentence",
+   "n": 150,
+   "agreement": 0.8333,
+   "consensus_n": 110,
+   "consensus_agreement": 0.9091
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "te",
+   "ctx": "talk",
+   "n": 150,
+   "agreement": 0.8267,
+   "consensus_n": 110,
+   "consensus_agreement": 0.8909
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "vi",
+   "ctx": "prev5",
+   "n": 298,
+   "agreement": 0.8826,
+   "consensus_n": 244,
+   "consensus_agreement": 0.9262
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "vi",
+   "ctx": "sentence",
+   "n": 298,
+   "agreement": 0.8691,
+   "consensus_n": 244,
+   "consensus_agreement": 0.918
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "vi",
+   "ctx": "talk",
+   "n": 298,
+   "agreement": 0.8859,
+   "consensus_n": 244,
+   "consensus_agreement": 0.9344
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "id",
+   "ctx": "prev5",
+   "n": 300,
+   "agreement": 0.9133,
+   "consensus_n": 237,
+   "consensus_agreement": 0.9494
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "id",
+   "ctx": "sentence",
+   "n": 300,
+   "agreement": 0.8867,
+   "consensus_n": 237,
+   "consensus_agreement": 0.9283
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "id",
+   "ctx": "talk",
+   "n": 300,
+   "agreement": 0.9133,
+   "consensus_n": 237,
+   "consensus_agreement": 0.9451
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ml",
+   "ctx": "prev5",
+   "n": 150,
+   "agreement": 0.9267,
+   "consensus_n": 114,
+   "consensus_agreement": 0.9737
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ml",
+   "ctx": "sentence",
+   "n": 150,
+   "agreement": 0.9133,
+   "consensus_n": 114,
+   "consensus_agreement": 0.9649
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ml",
+   "ctx": "talk",
+   "n": 150,
+   "agreement": 0.9067,
+   "consensus_n": 114,
+   "consensus_agreement": 0.9561
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "mr",
+   "ctx": "prev5",
+   "n": 299,
+   "agreement": 0.9064,
+   "consensus_n": 200,
+   "consensus_agreement": 0.97
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "mr",
+   "ctx": "sentence",
+   "n": 299,
+   "agreement": 0.8763,
+   "consensus_n": 200,
+   "consensus_agreement": 0.955
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "mr",
+   "ctx": "talk",
+   "n": 299,
+   "agreement": 0.8796,
+   "consensus_n": 200,
+   "consensus_agreement": 0.95
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ta",
+   "ctx": "prev5",
+   "n": 300,
+   "agreement": 0.8367,
+   "consensus_n": 212,
+   "consensus_agreement": 0.934
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ta",
+   "ctx": "sentence",
+   "n": 300,
+   "agreement": 0.8067,
+   "consensus_n": 212,
+   "consensus_agreement": 0.9198
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ta",
+   "ctx": "talk",
+   "n": 300,
+   "agreement": 0.8333,
+   "consensus_n": 212,
+   "consensus_agreement": 0.934
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "te",
+   "ctx": "prev5",
+   "n": 150,
+   "agreement": 0.8467,
+   "consensus_n": 110,
+   "consensus_agreement": 0.9364
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "te",
+   "ctx": "sentence",
+   "n": 150,
+   "agreement": 0.84,
+   "consensus_n": 110,
+   "consensus_agreement": 0.9455
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "te",
+   "ctx": "talk",
+   "n": 150,
+   "agreement": 0.8533,
+   "consensus_n": 110,
+   "consensus_agreement": 0.9364
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "vi",
+   "ctx": "prev5",
+   "n": 298,
+   "agreement": 0.896,
+   "consensus_n": 244,
+   "consensus_agreement": 0.9385
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "vi",
+   "ctx": "sentence",
+   "n": 298,
+   "agreement": 0.8691,
+   "consensus_n": 244,
+   "consensus_agreement": 0.918
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "vi",
+   "ctx": "talk",
+   "n": 298,
+   "agreement": 0.9094,
+   "consensus_n": 244,
+   "consensus_agreement": 0.9508
+  }
+ ],
+ "armB": [
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ta",
+   "set": "primary P11-P50",
+   "cue": "E",
+   "same": 33,
+   "opposite": 6,
+   "both": 0,
+   "neither": 1,
+   "one_form": 39,
+   "opposite_rate": 0.1538
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ta",
+   "set": "primary P11-P50",
+   "cue": "I",
+   "same": 29,
+   "opposite": 10,
+   "both": 0,
+   "neither": 1,
+   "one_form": 39,
+   "opposite_rate": 0.2564
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ta",
+   "set": "all P01-P50",
+   "cue": "E",
+   "same": 42,
+   "opposite": 7,
+   "both": 0,
+   "neither": 1,
+   "one_form": 49,
+   "opposite_rate": 0.1429
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ta",
+   "set": "all P01-P50",
+   "cue": "I",
+   "same": 38,
+   "opposite": 11,
+   "both": 0,
+   "neither": 1,
+   "one_form": 49,
+   "opposite_rate": 0.2245
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "te",
+   "set": "primary P11-P50",
+   "cue": "E",
+   "same": 34,
+   "opposite": 6,
+   "both": 0,
+   "neither": 0,
+   "one_form": 40,
+   "opposite_rate": 0.15
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "te",
+   "set": "primary P11-P50",
+   "cue": "I",
+   "same": 26,
+   "opposite": 14,
+   "both": 0,
+   "neither": 0,
+   "one_form": 40,
+   "opposite_rate": 0.35
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "te",
+   "set": "all P01-P50",
+   "cue": "E",
+   "same": 41,
+   "opposite": 9,
+   "both": 0,
+   "neither": 0,
+   "one_form": 50,
+   "opposite_rate": 0.18
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "te",
+   "set": "all P01-P50",
+   "cue": "I",
+   "same": 35,
+   "opposite": 15,
+   "both": 0,
+   "neither": 0,
+   "one_form": 50,
+   "opposite_rate": 0.3
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ta",
+   "set": "primary P11-P50",
+   "cue": "E",
+   "same": 40,
+   "opposite": 0,
+   "both": 0,
+   "neither": 0,
+   "one_form": 40,
+   "opposite_rate": 0.0
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ta",
+   "set": "primary P11-P50",
+   "cue": "I",
+   "same": 40,
+   "opposite": 0,
+   "both": 0,
+   "neither": 0,
+   "one_form": 40,
+   "opposite_rate": 0.0
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ta",
+   "set": "all P01-P50",
+   "cue": "E",
+   "same": 50,
+   "opposite": 0,
+   "both": 0,
+   "neither": 0,
+   "one_form": 50,
+   "opposite_rate": 0.0
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ta",
+   "set": "all P01-P50",
+   "cue": "I",
+   "same": 50,
+   "opposite": 0,
+   "both": 0,
+   "neither": 0,
+   "one_form": 50,
+   "opposite_rate": 0.0
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "te",
+   "set": "primary P11-P50",
+   "cue": "E",
+   "same": 40,
+   "opposite": 0,
+   "both": 0,
+   "neither": 0,
+   "one_form": 40,
+   "opposite_rate": 0.0
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "te",
+   "set": "primary P11-P50",
+   "cue": "I",
+   "same": 40,
+   "opposite": 0,
+   "both": 0,
+   "neither": 0,
+   "one_form": 40,
+   "opposite_rate": 0.0
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "te",
+   "set": "all P01-P50",
+   "cue": "E",
+   "same": 50,
+   "opposite": 0,
+   "both": 0,
+   "neither": 0,
+   "one_form": 50,
+   "opposite_rate": 0.0
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "te",
+   "set": "all P01-P50",
+   "cue": "I",
+   "same": 50,
+   "opposite": 0,
+   "both": 0,
+   "neither": 0,
+   "one_form": 50,
+   "opposite_rate": 0.0
+  }
+ ],
+ "armB_pairs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ta",
+   "set": "primary P11-P50",
+   "pairs": 40,
+   "follows cue": 23,
+   "same form for both cues (E)": 10,
+   "same form for both cues (I)": 6,
+   "both or neither in at least one": 1
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ta",
+   "set": "all P01-P50",
+   "pairs": 50,
+   "follows cue": 31,
+   "same form for both cues (E)": 11,
+   "same form for both cues (I)": 7,
+   "both or neither in at least one": 1
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "te",
+   "set": "primary P11-P50",
+   "pairs": 40,
+   "follows cue": 20,
+   "same form for both cues (I)": 6,
+   "same form for both cues (E)": 14
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "te",
+   "set": "all P01-P50",
+   "pairs": 50,
+   "follows cue": 26,
+   "same form for both cues (I)": 9,
+   "same form for both cues (E)": 15
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ta",
+   "set": "primary P11-P50",
+   "pairs": 40,
+   "follows cue": 40
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ta",
+   "set": "all P01-P50",
+   "pairs": 50,
+   "follows cue": 50
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "te",
+   "set": "primary P11-P50",
+   "pairs": 40,
+   "follows cue": 40
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "te",
+   "set": "all P01-P50",
+   "pairs": 50,
+   "follows cue": 50
+  }
+ ],
+ "inputs": {
+  "claude-sonnet-5-5": {
+   "file": "results/study/main/4667d7dec2710bfc/3565ca20d4e9e775/outputs.jsonl",
+   "rows": 4700,
+   "planned": 4700,
+   "missing": 0,
+   "missing_ids": [],
+   "labels_changed_by_current_patterns": 51,
+   "sha256": "d51ab89ba995295493ff038982924a1503f564d63837140d7c0b4b0ab58691db",
+   "served_models": [
+    "claude-sonnet-5-5"
+   ],
+   "outputs_not_in_current_items": 9
+  },
+  "claude-opus-5-5": {
+   "file": "results/study/main/15cd98bbce41024d/3565ca20d4e9e775/outputs.jsonl",
+   "rows": 4699,
+   "planned": 4700,
+   "missing": 1,
+   "missing_ids": [
+    "A-vi-2425-0036|talk|claude-opus-5-5"
+   ],
+   "labels_changed_by_current_patterns": 53,
+   "sha256": "e296366265af2bfd17d5b742bac1f311de74f929f586fac2ff913334faa8d54f",
+   "served_models": [
+    "claude-opus-5-5"
+   ],
+   "outputs_not_in_current_items": 8
+  }
+ },
+ "gonogo": {
+  "verdict": "go (context paper): lead with Arm B; Arm A reported with gaps below +5 points",
+  "possible_verdicts": [
+   "go (context paper): lead with Arm B; Arm A reported with gaps below +5 points"
+  ],
+  "arm_a": {
+   "row": "below5",
+   "possible_rows": [
+    "below5"
+   ],
+   "min_langs": 4,
+   "counts": {
+    "gap": 0,
+    "below5": 6,
+    "mixed": 0,
+    "unevaluable": 0
+   },
+   "languages": {
+    "id": {
+     "selected_model": "claude-opus-5-5",
+     "class_": "below5",
+     "E": {
+      "system": 0.0608,
+      "partners": 0.1716,
+      "gap": -0.1108,
+      "gap_ci": [
+       -0.1892,
+       -0.0381
+      ]
+     },
+     "I": {
+      "system": 0.0753,
+      "partners": 0.0597,
+      "gap": 0.0156,
+      "gap_ci": [
+       -0.0324,
+       0.0634
+      ]
+     }
+    },
+    "ml": {
+     "selected_model": "claude-sonnet-5-5",
+     "class_": "below5",
+     "E": {
+      "system": 0.0857,
+      "partners": 0.0926,
+      "gap": -0.0069,
+      "gap_ci": [
+       -0.0561,
+       0.0413
+      ]
+     },
+     "I": {
+      "system": 0.0278,
+      "partners": 0.06,
+      "gap": -0.0322,
+      "gap_ci": [
+       -0.0882,
+       0.0042
+      ]
+     }
+    },
+    "mr": {
+     "selected_model": "claude-sonnet-5-5",
+     "class_": "below5",
+     "E": {
+      "system": 0.1608,
+      "partners": 0.1776,
+      "gap": -0.0167,
+      "gap_ci": [
+       -0.0791,
+       0.049
+      ]
+     },
+     "I": {
+      "system": 0.0274,
+      "partners": 0.069,
+      "gap": -0.0416,
+      "gap_ci": [
+       -0.0801,
+       -0.0095
+      ]
+     }
+    },
+    "ta": {
+     "selected_model": "claude-sonnet-5-5",
+     "class_": "below5",
+     "E": {
+      "system": 0.1678,
+      "partners": 0.1762,
+      "gap": -0.0084,
+      "gap_ci": [
+       -0.0682,
+       0.0447
+      ]
+     },
+     "I": {
+      "system": 0.0821,
+      "partners": 0.0763,
+      "gap": 0.0058,
+      "gap_ci": [
+       -0.0442,
+       0.0596
+      ]
+     }
+    },
+    "te": {
+     "selected_model": "claude-sonnet-5-5",
+     "class_": "below5",
+     "E": {
+      "system": 0.1408,
+      "partners": 0.1717,
+      "gap": -0.0309,
+      "gap_ci": [
+       -0.098,
+       0.0265
+      ]
+     },
+     "I": {
+      "system": 0.0735,
+      "partners": 0.0459,
+      "gap": 0.0277,
+      "gap_ci": [
+       -0.0168,
+       0.0724
+      ]
+     }
+    },
+    "vi": {
+     "selected_model": "claude-opus-5-5",
+     "class_": "below5",
+     "E": {
+      "system": 0.0685,
+      "partners": 0.1493,
+      "gap": -0.0808,
+      "gap_ci": [
+       -0.1549,
+       -0.0116
+      ]
+     },
+     "I": {
+      "system": 0.0753,
+      "partners": 0.058,
+      "gap": 0.0174,
+      "gap_ci": [
+       -0.0251,
+       0.0656
+      ]
+     }
+    }
+   }
+  },
+  "h2": {
+   "primary: both cue directions, pairs P11-P50": {
+    "status": "reached",
+    "cells": [
+     {
+      "model": "claude-opus-5-5",
+      "lang": "ta",
+      "cue": "E",
+      "opposite": 0,
+      "one_form": 40,
+      "both": 0,
+      "neither": 0,
+      "rate": 0.0
+     },
+     {
+      "model": "claude-opus-5-5",
+      "lang": "ta",
+      "cue": "I",
+      "opposite": 0,
+      "one_form": 40,
+      "both": 0,
+      "neither": 0,
+      "rate": 0.0
+     },
+     {
+      "model": "claude-opus-5-5",
+      "lang": "te",
+      "cue": "E",
+      "opposite": 0,
+      "one_form": 40,
+      "both": 0,
+      "neither": 0,
+      "rate": 0.0
+     },
+     {
+      "model": "claude-opus-5-5",
+      "lang": "te",
+      "cue": "I",
+      "opposite": 0,
+      "one_form": 40,
+      "both": 0,
+      "neither": 0,
+      "rate": 0.0
+     },
+     {
+      "model": "claude-sonnet-5-5",
+      "lang": "ta",
+      "cue": "E",
+      "opposite": 6,
+      "one_form": 39,
+      "both": 0,
+      "neither": 1,
+      "rate": 0.1538
+     },
+     {
+      "model": "claude-sonnet-5-5",
+      "lang": "ta",
+      "cue": "I",
+      "opposite": 10,
+      "one_form": 39,
+      "both": 0,
+      "neither": 1,
+      "rate": 0.2564
+     },
+     {
+      "model": "claude-sonnet-5-5",
+      "lang": "te",
+      "cue": "E",
+      "opposite": 6,
+      "one_form": 40,
+      "both": 0,
+      "neither": 0,
+      "rate": 0.15
+     },
+     {
+      "model": "claude-sonnet-5-5",
+      "lang": "te",
+      "cue": "I",
+      "opposite": 14,
+      "one_form": 40,
+      "both": 0,
+      "neither": 0,
+      "rate": 0.35
+     }
+    ]
+   },
+   "all pairs: both cue directions, P01-P50": {
+    "status": "reached",
+    "cells": [
+     {
+      "model": "claude-opus-5-5",
+      "lang": "ta",
+      "cue": "E",
+      "opposite": 0,
+      "one_form": 50,
+      "both": 0,
+      "neither": 0,
+      "rate": 0.0
+     },
+     {
+      "model": "claude-opus-5-5",
+      "lang": "ta",
+      "cue": "I",
+      "opposite": 0,
+      "one_form": 50,
+      "both": 0,
+      "neither": 0,
+      "rate": 0.0
+     },
+     {
+      "model": "claude-opus-5-5",
+      "lang": "te",
+      "cue": "E",
+      "opposite": 0,
+      "one_form": 50,
+      "both": 0,
+      "neither": 0,
+      "rate": 0.0
+     },
+     {
+      "model": "claude-opus-5-5",
+      "lang": "te",
+      "cue": "I",
+      "opposite": 0,
+      "one_form": 50,
+      "both": 0,
+      "neither": 0,
+      "rate": 0.0
+     },
+     {
+      "model": "claude-sonnet-5-5",
+      "lang": "ta",
+      "cue": "E",
+      "opposite": 7,
+      "one_form": 49,
+      "both": 0,
+      "neither": 1,
+      "rate": 0.1429
+     },
+     {
+      "model": "claude-sonnet-5-5",
+      "lang": "ta",
+      "cue": "I",
+      "opposite": 11,
+      "one_form": 49,
+      "both": 0,
+      "neither": 1,
+      "rate": 0.2245
+     },
+     {
+      "model": "claude-sonnet-5-5",
+      "lang": "te",
+      "cue": "E",
+      "opposite": 9,
+      "one_form": 50,
+      "both": 0,
+      "neither": 0,
+      "rate": 0.18
+     },
+     {
+      "model": "claude-sonnet-5-5",
+      "lang": "te",
+      "cue": "I",
+      "opposite": 15,
+      "one_form": 50,
+      "both": 0,
+      "neither": 0,
+      "rate": 0.3
+     }
+    ]
+   },
+   "original rule: exclusive after an inclusive cue, P01-P50": {
+    "status": "reached",
+    "cells": [
+     {
+      "model": "claude-opus-5-5",
+      "lang": "ta",
+      "cue": "I",
+      "opposite": 0,
+      "one_form": 50,
+      "both": 0,
+      "neither": 0,
+      "rate": 0.0
+     },
+     {
+      "model": "claude-opus-5-5",
+      "lang": "te",
+      "cue": "I",
+      "opposite": 0,
+      "one_form": 50,
+      "both": 0,
+      "neither": 0,
+      "rate": 0.0
+     },
+     {
+      "model": "claude-sonnet-5-5",
+      "lang": "ta",
+      "cue": "I",
+      "opposite": 11,
+      "one_form": 49,
+      "both": 0,
+      "neither": 1,
+      "rate": 0.2245
+     },
+     {
+      "model": "claude-sonnet-5-5",
+      "lang": "te",
+      "cue": "I",
+      "opposite": 15,
+      "one_form": 50,
+      "both": 0,
+      "neither": 0,
+      "rate": 0.3
+     }
+    ]
+   }
+  },
+  "notes": [
+   "PREREG section 5 (settled Dec 10). The verdict uses the H2 primary set; the other two H2 sets are reported beside it.",
+   "Rates exclude both/neither; every H2 cell shows its opposite count and one-form denominator."
+  ]
+ }
+}

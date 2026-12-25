@@ -1,0 +1,29 @@
+{
+  "model": "claude-opus-5-5",
+  "approved_cap": "31",
+  "estimate_per_call": "0.003",
+  "seed": null,
+  "prompt_version": "t2-2026-12-10",
+  "commit": "e9d13e4+uncommitted-2026-12-10",
+  "price": {
+    "input": 4,
+    "output": 20,
+    "cache_write": null,
+    "cache_read": null,
+    "source": "Anthropic published pricing",
+    "date": "2026-12-10",
+    "max_input_tokens": 100000
+  },
+  "revision": "x1-opus-low",
+  "batch_price": {
+    "input": 2,
+    "output": 10,
+    "cache_write": null,
+    "cache_read": null,
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing.md, Batch processing table (50% of standard input and output), read 2026-12-10",
+    "date": "2026-12-10",
+    "max_input_tokens": 100000
+  },
+  "effort": "low",
+  "max_tokens": 8192
+}

@@ -1,0 +1,4 @@
+model,setting,more_low,tied,more_high,status
+DeepSeek V4.1 Flash,Off,44,5,1,holds
+GPT-6.2 Sol,Low,15,34,1,not tested: manipulation check failed
+Gemini 4 Hydrogen,Low,7,43,0,uninformative: fewer than 8 non-zero pairs

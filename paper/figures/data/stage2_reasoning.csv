@@ -1,0 +1,10 @@
+# Stage 2, all 50 pairs x 2 cues x Telugu, Tamil, Indonesian, Vietnamese: opposite-form rate (% of one-form outputs) with less
+# reasoning (DeepSeek: reasoning off; GPT, Gemini: low effort) and at high effort, with 95% Clopper-Pearson intervals (%).
+# Source: results/stage2/scores.json (scripts/09_stage2_score.py), models.*.rates_by_condition; written by scripts/06_make_numbers.py (x 100, 1 decimal).
+model,setting,rate,lo,hi
+DeepSeek V4.1 Flash,Less reasoning,37.1,32.3,42.1
+DeepSeek V4.1 Flash,High effort,14.1,10.8,17.9
+GPT-6.2 Sol,Less reasoning,11.3,8.3,14.9
+GPT-6.2 Sol,High effort,5.7,3.6,8.6
+Gemini 4 Hydrogen,Less reasoning,3.0,1.6,5.3
+Gemini 4 Hydrogen,High effort,0.3,0.0,1.4

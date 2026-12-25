@@ -1,0 +1,16 @@
+# Arm A: change in the opposite-form rate from sentence-only to full-talk context (talk - sentence), percentage points, same items,
+# with the paired 95% percentile interval from 2,000 talk-clustered bootstrap resamples (scripts/07_secondary.py, H4).
+# Source: results/main/secondary.json; written by scripts/06_make_numbers.py (proportions x 100, sign flipped to talk - sentence, 2 decimals).
+language,model,change,lo,hi
+Indonesian,Sonnet 5.5,0.05,-4.79,4.73
+Indonesian,Opus 5.5,-2.60,-7.02,1.49
+Vietnamese,Sonnet 5.5,1.70,-2.44,6.09
+Vietnamese,Opus 5.5,-2.02,-5.63,1.46
+Marathi,Sonnet 5.5,-2.67,-6.41,0.76
+Marathi,Opus 5.5,-2.53,-5.56,0.25
+Tamil,Sonnet 5.5,-3.43,-8.20,1.23
+Tamil,Opus 5.5,-0.64,-3.96,2.41
+Telugu,Sonnet 5.5,-2.47,-6.75,0.68
+Telugu,Opus 5.5,0.00,0.00,0.00
+Malayalam,Sonnet 5.5,-2.55,-8.08,0.40
+Malayalam,Opus 5.5,1.48,-2.76,6.98

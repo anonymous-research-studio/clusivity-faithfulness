@@ -1,0 +1,14 @@
+# Arm B, Sonnet 5.5 at high effort: number of the 50 pairs by how many of their 4 translations (2 cues x Telugu, Tamil)
+# used the form opposite to the cue (outputs with both or neither forms count as not opposite).
+# Source: main-stage and reasoning-test outputs, labelled with patterns p4; written by scripts/06_make_numbers.py (counts).
+errors,run,pairs
+0,Main run,23
+1,Main run,13
+2,Main run,14
+3,Main run,0
+4,Main run,0
+0,Repeat,21
+1,Repeat,13
+2,Repeat,16
+3,Repeat,0
+4,Repeat,0

@@ -1,0 +1,17 @@
+# TED2020 text and files derived from it (TED Talks Usage Policy); rebuilt by `make ted`
+data/raw/
+data/ted/
+data/derived/
+items/draft/pool.*.jsonl
+items/draft/armA-pilot.jsonl
+items/requests/claude-opus-5-5/
+items/requests/claude-sonnet-5-5/
+runs/
+# API keys
+.env
+.env.*
+# Python
+__pycache__/
+.pytest_cache/
+# written by scripts/01_build_items.py during `make ted`
+items/draft/build-report.md

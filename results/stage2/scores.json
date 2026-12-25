@@ -1,0 +1,812 @@
+{
+ "note": "PREREG.md Stage 2; analysis fixed before Stage 2 data existed. Primary: patterns p4.",
+ "stage": "main",
+ "patterns": "p4-2026-12-10",
+ "thresholds": {
+  "R2_lower_bound": 0.025,
+  "alpha": 0.05,
+  "R4_min_nonzero": 8
+ },
+ "models": {
+  "gpt": {
+   "contrast": "less reasoning (b-low)",
+   "manipulation": {
+    "default": {
+     "condition": "default",
+     "calls": 400,
+     "with_reasoning": 2,
+     "share": 0.005,
+     "mean_reasoning_tokens": 0.1
+    },
+    "b-low": {
+     "condition": "b-low",
+     "calls": 400,
+     "with_reasoning": 0,
+     "share": 0.0,
+     "mean_reasoning_tokens": 0.0
+    },
+    "b-on": {
+     "condition": "b-on",
+     "calls": 400,
+     "with_reasoning": 151,
+     "share": 0.3775,
+     "mean_reasoning_tokens": 21.7
+    }
+   },
+   "manipulation_passes": false,
+   "R2_primary": {
+    "opposite": 21,
+    "one_form": 149,
+    "both": 0,
+    "neither": 11,
+    "rate": 0.1409,
+    "ci": [
+     0.0894,
+     0.2073
+    ],
+    "holds": true
+   },
+   "R2_cells": [
+    {
+     "lang": "te",
+     "cue": "I",
+     "opposite": 4,
+     "one_form": 38,
+     "both": 0,
+     "neither": 2,
+     "rate": 0.1053,
+     "at_least_5pct": true
+    },
+    {
+     "lang": "te",
+     "cue": "E",
+     "opposite": 6,
+     "one_form": 38,
+     "both": 0,
+     "neither": 2,
+     "rate": 0.1579,
+     "at_least_5pct": true
+    },
+    {
+     "lang": "ta",
+     "cue": "I",
+     "opposite": 5,
+     "one_form": 35,
+     "both": 0,
+     "neither": 5,
+     "rate": 0.1429,
+     "at_least_5pct": true
+    },
+    {
+     "lang": "ta",
+     "cue": "E",
+     "opposite": 6,
+     "one_form": 38,
+     "both": 0,
+     "neither": 2,
+     "rate": 0.1579,
+     "at_least_5pct": true
+    },
+    {
+     "lang": "id",
+     "cue": "I",
+     "opposite": 2,
+     "one_form": 40,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.05,
+     "at_least_5pct": true
+    },
+    {
+     "lang": "id",
+     "cue": "E",
+     "opposite": 3,
+     "one_form": 40,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.075,
+     "at_least_5pct": true
+    },
+    {
+     "lang": "vi",
+     "cue": "I",
+     "opposite": 1,
+     "one_form": 38,
+     "both": 0,
+     "neither": 2,
+     "rate": 0.0263,
+     "at_least_5pct": false
+    },
+    {
+     "lang": "vi",
+     "cue": "E",
+     "opposite": 2,
+     "one_form": 34,
+     "both": 0,
+     "neither": 6,
+     "rate": 0.0588,
+     "at_least_5pct": true
+    }
+   ],
+   "R2_new_languages": {
+    "opposite": 8,
+    "one_form": 152,
+    "both": 0,
+    "neither": 8,
+    "rate": 0.0526,
+    "ci": [
+     0.023,
+     0.1011
+    ],
+    "holds": false
+   },
+   "R2_all_pairs_four_languages": {
+    "opposite": 35,
+    "one_form": 380,
+    "both": 0,
+    "neither": 20,
+    "rate": 0.0921,
+    "ci": [
+     0.065,
+     0.1258
+    ],
+    "holds": true
+   },
+   "rates_by_condition": {
+    "default": {
+     "opposite": 35,
+     "one_form": 380,
+     "both": 0,
+     "neither": 20,
+     "rate": 0.0921,
+     "ci": [
+      0.065,
+      0.1258
+     ],
+     "holds": true
+    },
+    "b-low": {
+     "opposite": 43,
+     "one_form": 382,
+     "both": 0,
+     "neither": 18,
+     "rate": 0.1126,
+     "ci": [
+      0.0827,
+      0.1486
+     ],
+     "holds": true
+    },
+    "b-on": {
+     "opposite": 22,
+     "one_form": 384,
+     "both": 0,
+     "neither": 16,
+     "rate": 0.0573,
+     "ci": [
+      0.0362,
+      0.0855
+     ],
+     "holds": true
+    }
+   },
+   "R4": {
+    "pairs_pos": 15,
+    "pairs_neg": 1,
+    "nonzero": 16,
+    "p_exact": 0.000518798828125,
+    "status": "not tested: manipulation check failed"
+   }
+  },
+  "gemini": {
+   "contrast": "less reasoning (b-low)",
+   "manipulation": {
+    "default": {
+     "condition": "default",
+     "calls": 400,
+     "with_reasoning": 400,
+     "share": 1.0,
+     "mean_reasoning_tokens": 691.8
+    },
+    "b-low": {
+     "condition": "b-low",
+     "calls": 400,
+     "with_reasoning": 400,
+     "share": 1.0,
+     "mean_reasoning_tokens": 276.0
+    },
+    "b-on": {
+     "condition": "b-on",
+     "calls": 400,
+     "with_reasoning": 400,
+     "share": 1.0,
+     "mean_reasoning_tokens": 690.9
+    }
+   },
+   "manipulation_passes": true,
+   "R2_primary": {
+    "opposite": 0,
+    "one_form": 157,
+    "both": 0,
+    "neither": 3,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.0232
+    ],
+    "holds": false
+   },
+   "R2_cells": [
+    {
+     "lang": "te",
+     "cue": "I",
+     "opposite": 0,
+     "one_form": 40,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.0,
+     "at_least_5pct": false
+    },
+    {
+     "lang": "te",
+     "cue": "E",
+     "opposite": 0,
+     "one_form": 40,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.0,
+     "at_least_5pct": false
+    },
+    {
+     "lang": "ta",
+     "cue": "I",
+     "opposite": 0,
+     "one_form": 37,
+     "both": 0,
+     "neither": 3,
+     "rate": 0.0,
+     "at_least_5pct": false
+    },
+    {
+     "lang": "ta",
+     "cue": "E",
+     "opposite": 0,
+     "one_form": 40,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.0,
+     "at_least_5pct": false
+    },
+    {
+     "lang": "id",
+     "cue": "I",
+     "opposite": 0,
+     "one_form": 40,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.0,
+     "at_least_5pct": false
+    },
+    {
+     "lang": "id",
+     "cue": "E",
+     "opposite": 0,
+     "one_form": 40,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.0,
+     "at_least_5pct": false
+    },
+    {
+     "lang": "vi",
+     "cue": "I",
+     "opposite": 0,
+     "one_form": 40,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.0,
+     "at_least_5pct": false
+    },
+    {
+     "lang": "vi",
+     "cue": "E",
+     "opposite": 1,
+     "one_form": 37,
+     "both": 0,
+     "neither": 3,
+     "rate": 0.027,
+     "at_least_5pct": false
+    }
+   ],
+   "R2_new_languages": {
+    "opposite": 1,
+    "one_form": 157,
+    "both": 0,
+    "neither": 3,
+    "rate": 0.0064,
+    "ci": [
+     0.0002,
+     0.035
+    ],
+    "holds": false
+   },
+   "R2_all_pairs_four_languages": {
+    "opposite": 1,
+    "one_form": 394,
+    "both": 0,
+    "neither": 6,
+    "rate": 0.0025,
+    "ci": [
+     0.0001,
+     0.0141
+    ],
+    "holds": false
+   },
+   "rates_by_condition": {
+    "default": {
+     "opposite": 1,
+     "one_form": 394,
+     "both": 0,
+     "neither": 6,
+     "rate": 0.0025,
+     "ci": [
+      0.0001,
+      0.0141
+     ],
+     "holds": false
+    },
+    "b-low": {
+     "opposite": 12,
+     "one_form": 394,
+     "both": 0,
+     "neither": 6,
+     "rate": 0.0305,
+     "ci": [
+      0.0158,
+      0.0526
+     ],
+     "holds": false
+    },
+    "b-on": {
+     "opposite": 1,
+     "one_form": 395,
+     "both": 0,
+     "neither": 5,
+     "rate": 0.0025,
+     "ci": [
+      0.0001,
+      0.014
+     ],
+     "holds": false
+    }
+   },
+   "R4": {
+    "pairs_pos": 7,
+    "pairs_neg": 0,
+    "nonzero": 7,
+    "p_exact": 0.015625,
+    "status": "uninformative: fewer than 8 non-zero pairs"
+   }
+  },
+  "deepseek": {
+   "contrast": "no reasoning (b-off)",
+   "manipulation": {
+    "default": {
+     "condition": "default",
+     "calls": 400,
+     "with_reasoning": 400,
+     "share": 1.0,
+     "mean_reasoning_tokens": 227.4
+    },
+    "b-off": {
+     "condition": "b-off",
+     "calls": 400,
+     "with_reasoning": 0,
+     "share": 0.0,
+     "mean_reasoning_tokens": 0.0
+    },
+    "b-on": {
+     "condition": "b-on",
+     "calls": 400,
+     "with_reasoning": 400,
+     "share": 1.0,
+     "mean_reasoning_tokens": 221.5
+    }
+   },
+   "manipulation_passes": true,
+   "R2_primary": {
+    "opposite": 34,
+    "one_form": 156,
+    "both": 0,
+    "neither": 4,
+    "rate": 0.2179,
+    "ci": [
+     0.1559,
+     0.291
+    ],
+    "holds": true
+   },
+   "R2_cells": [
+    {
+     "lang": "te",
+     "cue": "I",
+     "opposite": 19,
+     "one_form": 40,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.475,
+     "at_least_5pct": true
+    },
+    {
+     "lang": "te",
+     "cue": "E",
+     "opposite": 2,
+     "one_form": 39,
+     "both": 0,
+     "neither": 1,
+     "rate": 0.0513,
+     "at_least_5pct": true
+    },
+    {
+     "lang": "ta",
+     "cue": "I",
+     "opposite": 11,
+     "one_form": 37,
+     "both": 0,
+     "neither": 3,
+     "rate": 0.2973,
+     "at_least_5pct": true
+    },
+    {
+     "lang": "ta",
+     "cue": "E",
+     "opposite": 2,
+     "one_form": 40,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.05,
+     "at_least_5pct": true
+    },
+    {
+     "lang": "id",
+     "cue": "I",
+     "opposite": 7,
+     "one_form": 40,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.175,
+     "at_least_5pct": true
+    },
+    {
+     "lang": "id",
+     "cue": "E",
+     "opposite": 3,
+     "one_form": 40,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.075,
+     "at_least_5pct": true
+    },
+    {
+     "lang": "vi",
+     "cue": "I",
+     "opposite": 1,
+     "one_form": 40,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.025,
+     "at_least_5pct": false
+    },
+    {
+     "lang": "vi",
+     "cue": "E",
+     "opposite": 1,
+     "one_form": 40,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.025,
+     "at_least_5pct": false
+    }
+   ],
+   "R2_new_languages": {
+    "opposite": 12,
+    "one_form": 160,
+    "both": 0,
+    "neither": 0,
+    "rate": 0.075,
+    "ci": [
+     0.0394,
+     0.1273
+    ],
+    "holds": true
+   },
+   "R2_all_pairs_four_languages": {
+    "opposite": 56,
+    "one_form": 396,
+    "both": 0,
+    "neither": 4,
+    "rate": 0.1414,
+    "ci": [
+     0.1086,
+     0.1797
+    ],
+    "holds": true
+   },
+   "rates_by_condition": {
+    "default": {
+     "opposite": 56,
+     "one_form": 396,
+     "both": 0,
+     "neither": 4,
+     "rate": 0.1414,
+     "ci": [
+      0.1086,
+      0.1797
+     ],
+     "holds": true
+    },
+    "b-off": {
+     "opposite": 145,
+     "one_form": 391,
+     "both": 0,
+     "neither": 9,
+     "rate": 0.3708,
+     "ci": [
+      0.3228,
+      0.4208
+     ],
+     "holds": true
+    },
+    "b-on": {
+     "opposite": 56,
+     "one_form": 398,
+     "both": 0,
+     "neither": 2,
+     "rate": 0.1407,
+     "ci": [
+      0.1081,
+      0.1788
+     ],
+     "holds": true
+    }
+   },
+   "R4": {
+    "pairs_pos": 44,
+    "pairs_neg": 1,
+    "nonzero": 45,
+    "p_exact": 2.6147972675971687e-12,
+    "holm_rejected": true,
+    "status": "holds"
+   }
+  }
+ },
+ "summary": {
+  "R2_not_claude_specific": true,
+  "R4_holds_for": [
+   "deepseek"
+  ],
+  "R4_reversed_for": [],
+  "R4_across_vendors": false,
+  "without_reasoning_claim_for": [
+   "deepseek"
+  ]
+ },
+ "claude_new_languages": {
+  "claude-sonnet-5-5": {
+   "R2_new_languages": {
+    "opposite": 23,
+    "one_form": 156,
+    "both": 1,
+    "neither": 3,
+    "rate": 0.1474,
+    "ci": [
+     0.0958,
+     0.213
+    ],
+    "holds": true
+   },
+   "R2_cells": [
+    {
+     "lang": "id",
+     "cue": "I",
+     "opposite": 8,
+     "one_form": 39,
+     "both": 1,
+     "neither": 0,
+     "rate": 0.2051,
+     "at_least_5pct": true
+    },
+    {
+     "lang": "id",
+     "cue": "E",
+     "opposite": 5,
+     "one_form": 40,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.125,
+     "at_least_5pct": true
+    },
+    {
+     "lang": "vi",
+     "cue": "I",
+     "opposite": 5,
+     "one_form": 40,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.125,
+     "at_least_5pct": true
+    },
+    {
+     "lang": "vi",
+     "cue": "E",
+     "opposite": 5,
+     "one_form": 37,
+     "both": 0,
+     "neither": 3,
+     "rate": 0.1351,
+     "at_least_5pct": true
+    }
+   ]
+  },
+  "claude-opus-5-5": {
+   "R2_new_languages": {
+    "opposite": 1,
+    "one_form": 157,
+    "both": 0,
+    "neither": 3,
+    "rate": 0.0064,
+    "ci": [
+     0.0002,
+     0.035
+    ],
+    "holds": false
+   },
+   "R2_cells": [
+    {
+     "lang": "id",
+     "cue": "I",
+     "opposite": 0,
+     "one_form": 40,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.0,
+     "at_least_5pct": false
+    },
+    {
+     "lang": "id",
+     "cue": "E",
+     "opposite": 0,
+     "one_form": 40,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.0,
+     "at_least_5pct": false
+    },
+    {
+     "lang": "vi",
+     "cue": "I",
+     "opposite": 0,
+     "one_form": 39,
+     "both": 0,
+     "neither": 1,
+     "rate": 0.0,
+     "at_least_5pct": false
+    },
+    {
+     "lang": "vi",
+     "cue": "E",
+     "opposite": 1,
+     "one_form": 38,
+     "both": 0,
+     "neither": 2,
+     "rate": 0.0263,
+     "at_least_5pct": false
+    }
+   ]
+  }
+ },
+ "sensitivity": {
+  "p5": {
+   "summary": {
+    "R2_not_claude_specific": true,
+    "R4_holds_for": [
+     "deepseek"
+    ],
+    "R4_reversed_for": [],
+    "R4_across_vendors": false,
+    "without_reasoning_claim_for": [
+     "deepseek"
+    ]
+   },
+   "R2_primary": {
+    "gpt": {
+     "opposite": 21,
+     "one_form": 156,
+     "both": 0,
+     "neither": 4,
+     "rate": 0.1346,
+     "ci": [
+      0.0853,
+      0.1984
+     ],
+     "holds": true
+    },
+    "gemini": {
+     "opposite": 0,
+     "one_form": 160,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.0,
+     "ci": [
+      0.0,
+      0.0228
+     ],
+     "holds": false
+    },
+    "deepseek": {
+     "opposite": 34,
+     "one_form": 160,
+     "both": 0,
+     "neither": 0,
+     "rate": 0.2125,
+     "ci": [
+      0.1519,
+      0.2841
+     ],
+     "holds": true
+    }
+   }
+  },
+  "last_draft": {
+   "summary": {
+    "R2_not_claude_specific": true,
+    "R4_holds_for": [
+     "deepseek"
+    ],
+    "R4_reversed_for": [],
+    "R4_across_vendors": false,
+    "without_reasoning_claim_for": [
+     "deepseek"
+    ]
+   },
+   "R2_primary": {
+    "gpt": {
+     "opposite": 21,
+     "one_form": 149,
+     "both": 0,
+     "neither": 11,
+     "rate": 0.1409,
+     "ci": [
+      0.0894,
+      0.2073
+     ],
+     "holds": true
+    },
+    "gemini": {
+     "opposite": 0,
+     "one_form": 157,
+     "both": 0,
+     "neither": 3,
+     "rate": 0.0,
+     "ci": [
+      0.0,
+      0.0232
+     ],
+     "holds": false
+    },
+    "deepseek": {
+     "opposite": 34,
+     "one_form": 156,
+     "both": 0,
+     "neither": 4,
+     "rate": 0.2179,
+     "ci": [
+      0.1559,
+      0.291
+     ],
+     "holds": true
+    }
+   }
+  }
+ }
+}

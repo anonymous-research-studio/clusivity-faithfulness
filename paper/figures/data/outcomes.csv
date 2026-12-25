@@ -1,0 +1,16 @@
+# Arm A, full-talk context, all six languages pooled: share of outputs (%) with each outcome against the gold.
+# Models: every main-stage Arm A output at full-talk context; partners: every partner translation of the same items.
+# Source: results/main/scores.json (armA, ctx talk, outcome counts); written by scripts/06_make_numbers.py (counts / total x 100, 1 decimal).
+outcome,who,percent
+same,Sonnet 5.5,85.9
+same,Opus 5.5,87.5
+same,Partner translators,75.3
+opposite,Sonnet 5.5,8.9
+opposite,Opus 5.5,8.9
+opposite,Partner translators,9.4
+both,Sonnet 5.5,1.5
+both,Opus 5.5,1.3
+both,Partner translators,1.8
+neither,Sonnet 5.5,3.8
+neither,Opus 5.5,2.3
+neither,Partner translators,13.5

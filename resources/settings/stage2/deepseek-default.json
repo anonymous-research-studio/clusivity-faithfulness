@@ -1,0 +1,21 @@
+{
+  "model": "deepseek/deepseek-v4.1-flash",
+  "short": "deepseek",
+  "condition": "default",
+  "endpoint": "deepinfra/fp8",
+  "provider_name": "DeepInfra",
+  "reasoning": null,
+  "max_tokens": 8192,
+  "price": {
+    "input": 0.14,
+    "output": 0.42,
+    "source": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash/endpoints, endpoint deepinfra/fp8, standard tier",
+    "date": "2026-12-12"
+  },
+  "approved_cap": "25",
+  "estimate_per_call": "0.000435",
+  "seed": null,
+  "prompt_version": "t2-2026-12-10",
+  "commit": "c0b53ea+uncommitted-2026-12-12",
+  "revision": "stage2-r2-designC-default"
+}

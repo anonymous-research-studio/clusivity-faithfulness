@@ -1,0 +1,52 @@
+{
+  "checks": [
+    {
+      "id": "te-armA-patterns",
+      "what": "Telugu matching patterns on 30 human translations",
+      "who": "an author (native Telugu speaker)",
+      "status": "done",
+      "date": "2026-12-10",
+      "result": "30 of 30 E/I labels correct (patterns p1). Flags: row 19 has the inclusive form మనలో, which the patterns missed (label I still correct; one మన there renders English 'your'); row 23's translation adds a clause with a second మేము (label E still correct). Forms named as missing: మాది (E), మనది (I), మనమంతా (I). Applied in patterns p3-2026-12-10: those four forms added (మాది and మనది only as whole words, so మాదిరి 'like' does not match), and the Telugu digit zero after a letter read as the anusvara (5 of 924 pool items used it). Effect: Telugu pool 924 -> 945, no existing label changed; other languages unchanged."
+    },
+    {
+      "id": "mr-armA-patterns",
+      "what": "Marathi matching patterns (आपण is also honorific 'you' and reflexive)",
+      "who": "a native speaker",
+      "status": "done",
+      "date": "2026-12-10",
+      "result": "30 rows. 28 ok as read. Rows 22 (आपणास) and 24 (आपल्याकडे): checker notes the Marathi alone could also be polite 'you'; the English source says 'we' in both ('everything we know', 'We have a split wing'), so label I was kept and records this as a known limitation of आपण-forms. Row 6: second hit आपले means 'their own' (reflexive); label I still correct from आपण. Row 2: the hortative 'घेऊ या' (let's) is also inclusive; not a pattern. No pattern change."
+    },
+    {
+      "id": "te-armB-scoring",
+      "what": "Telugu scoring of shakedown translations of the context pairs",
+      "who": "an author (native Telugu speaker)",
+      "status": "done",
+      "date": "2026-12-10",
+      "result": "40 of 40 outcomes correct (r2 shakedown, patterns p2): 36 same, 4 opposite (all Sonnet 5.5), 0 both, 0 neither. No pattern change needed for Arm B."
+    },
+    {
+      "id": "ta-armB-scoring",
+      "what": "Tamil scoring of shakedown translations of the context pairs",
+      "who": "a native speaker",
+      "status": "done",
+      "date": "2026-12-10",
+      "result": "39 of 40 correct. Row B-P04-E (Opus) was 'no form found' but has எங்களால் ('by us', exclusive): fixed by p4, now E."
+    },
+    {
+      "id": "ta-armA-patterns",
+      "what": "Tamil matching patterns on human translations (Arm A, added Dec 10)",
+      "who": "a native speaker",
+      "status": "done",
+      "date": "2026-12-10",
+      "result": "30 of 30 labels correct. Missed exclusive forms: யாம் (literary), எங்களிடம் ('with us'). Applied in patterns p4: every எங்கள- form and யாம் as exclusive. Tamil pool 1,539 -> 1,566, no existing label changed; seeded Tamil draw redrawn (228 of 300 differ)."
+    },
+    {
+      "id": "ml-armA-patterns",
+      "what": "Malayalam matching patterns on human translations (Arm A, added Dec 10)",
+      "who": "a native speaker",
+      "status": "done",
+      "date": "2026-12-10",
+      "result": "30 of 30 labels correct. Notes only on the sheet's display (a long word shown cut short; repeated words listed once). No pattern change."
+    }
+  ]
+}

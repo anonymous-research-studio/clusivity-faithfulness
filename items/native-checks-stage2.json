@@ -1,0 +1,15 @@
+{
+  "checks": [
+    {
+      "id": "te-stage2-contradictions",
+      "what": "Telugu Stage 2 default-condition translations (GPT-6.2 Sol, DeepSeek V4.1 Flash; P11-P50) that p4 scored as opposite form (31) or neither (5); model names hidden",
+      "who": "an author (native Telugu speaker; not independent), blinded to model; no AI tool read the rows",
+      "status": "done",
+      "date": "2026-12-13",
+      "result": "Part A 31/31 opposite form confirmed. Part B: 3/5 contain cue-consistent emphatic forms missed by p4 (మేమే x2, మనమే x1); 2/5 no clusivity marking (row 5: verb తప్పిపోయాం alone does not mark clusivity). Exploratory; primary scoring stays p4.",
+      "sheet": "checks/te-stage2-contradictions.md",
+      "key": "checks/te-stage2-contradictions.key.json",
+      "record": "checks/te-stage2-contradictions.filled.md"
+    }
+  ]
+}

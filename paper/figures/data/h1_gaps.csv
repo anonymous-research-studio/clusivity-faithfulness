@@ -1,0 +1,28 @@
+# Arm A, full-talk context: gap = model opposite-form rate minus partner translators' rate on the same items, in percentage points,
+# with the paired 95% percentile interval from 2,000 talk-clustered bootstrap resamples (scripts/03_score.py).
+# Source: results/main/scores.json (armA, ctx talk); written by scripts/06_make_numbers.py (proportions x 100, 2 decimals).
+direction,language,model,gap,lo,hi
+E,Indonesian,Sonnet 5.5,-7.53,-15.60,0.07
+E,Indonesian,Opus 5.5,-8.88,-16.88,-0.95
+E,Vietnamese,Sonnet 5.5,-6.54,-13.98,1.01
+E,Vietnamese,Opus 5.5,-7.39,-14.84,-0.62
+E,Marathi,Sonnet 5.5,-1.37,-7.62,5.24
+E,Marathi,Opus 5.5,-2.38,-8.29,4.15
+E,Tamil,Sonnet 5.5,-0.73,-6.96,4.82
+E,Tamil,Opus 5.5,-0.37,-4.89,4.00
+E,Telugu,Sonnet 5.5,1.32,-6.22,8.33
+E,Telugu,Opus 5.5,-0.09,-8.06,7.53
+E,Malayalam,Sonnet 5.5,0.24,-5.23,5.69
+E,Malayalam,Opus 5.5,-1.39,-8.71,4.99
+I,Indonesian,Sonnet 5.5,0.33,-4.92,5.88
+I,Indonesian,Opus 5.5,0.33,-4.91,5.46
+I,Vietnamese,Sonnet 5.5,4.06,-0.27,8.99
+I,Vietnamese,Opus 5.5,1.84,-2.49,6.64
+I,Marathi,Sonnet 5.5,-4.84,-8.96,-1.38
+I,Marathi,Opus 5.5,-3.45,-7.28,0.07
+I,Tamil,Sonnet 5.5,0.33,-4.87,5.81
+I,Tamil,Opus 5.5,2.07,-2.55,6.52
+I,Telugu,Sonnet 5.5,2.89,-2.76,8.15
+I,Telugu,Opus 5.5,3.80,-2.06,9.94
+I,Malayalam,Sonnet 5.5,-3.39,-9.42,0.38
+I,Malayalam,Opus 5.5,-0.77,-4.72,3.30

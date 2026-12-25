@@ -1,0 +1,1021 @@
+{
+ "note": "POST HOC sensitivity analyses (Dec 12, 2026); primary results are results/main and results/reasoning/results.json, scored with the frozen patterns p4.",
+ "patterns": {
+  "primary": "p4-2026-12-10",
+  "p5": "p5-2026-12-12-posthoc-unchecked"
+ },
+ "variants": {
+  "p5": {
+   "stats": {
+    "gold_changed": {
+     "mr:E->both": 1,
+     "vi:E->both": 2
+    },
+    "partner_changed": {
+     "vi:neither->I": 83,
+     "vi:neither->E": 8,
+     "vi:E->both": 2
+    },
+    "partner_missing_key": {
+     "vi": 0,
+     "id": 0
+    },
+    "lastdraft_flagged": {},
+    "items_kept": 1497,
+    "commitment_by_target": {
+     "id": {
+      "claude-sonnet-5-5": {
+       "one": 98.0,
+       "both": 0.7,
+       "neither": 1.3,
+       "n": 300
+      },
+      "claude-opus-5-5": {
+       "one": 98.0,
+       "both": 0.7,
+       "neither": 1.3,
+       "n": 300
+      },
+      "human": {
+       "one": 89.9,
+       "both": 2.2,
+       "neither": 7.9,
+       "n": 923
+      }
+     },
+     "vi": {
+      "claude-sonnet-5-5": {
+       "one": 97.0,
+       "both": 1.7,
+       "neither": 1.3,
+       "n": 298
+      },
+      "claude-opus-5-5": {
+       "one": 98.0,
+       "both": 1.3,
+       "neither": 0.7,
+       "n": 298
+      },
+      "human": {
+       "one": 88.2,
+       "both": 1.5,
+       "neither": 10.2,
+       "n": 1173
+      }
+     }
+    },
+    "thinking_split": {
+     "thinking_yes": {
+      "opposite": 3,
+      "one_form": 558,
+      "rate": 0.0054
+     },
+     "opus_low_thinking_yes": {
+      "opposite": 0,
+      "one_form": 148
+     },
+     "thinking_no": {
+      "opposite": 97,
+      "one_form": 439,
+      "rate": 0.221
+     },
+     "opus_low_thinking_no": {
+      "opposite": 11,
+      "one_form": 52
+     }
+    }
+   },
+   "headline": {
+    "verdict": "go (context paper): lead with Arm B; Arm A reported with gaps below +5 points",
+    "arm_a_counts": {
+     "gap": 0,
+     "below5": 6,
+     "mixed": 0,
+     "unevaluable": 0
+    },
+    "h2_primary": "reached",
+    "max_full_talk_gap": 0.0386,
+    "max_full_talk_gap_upper": 0.0876,
+    "min_full_talk_gap": -0.1108,
+    "max_gap_any_context": 0.067,
+    "armB_primary": {
+     "claude-sonnet-5-5|ta|E": [
+      6,
+      39,
+      0,
+      1
+     ],
+     "claude-sonnet-5-5|ta|I": [
+      9,
+      38,
+      1,
+      1
+     ],
+     "claude-sonnet-5-5|te|E": [
+      6,
+      40,
+      0,
+      0
+     ],
+     "claude-sonnet-5-5|te|I": [
+      14,
+      40,
+      0,
+      0
+     ],
+     "claude-opus-5-5|ta|E": [
+      0,
+      40,
+      0,
+      0
+     ],
+     "claude-opus-5-5|ta|I": [
+      0,
+      40,
+      0,
+      0
+     ],
+     "claude-opus-5-5|te|E": [
+      0,
+      40,
+      0,
+      0
+     ],
+     "claude-opus-5-5|te|I": [
+      0,
+      40,
+      0,
+      0
+     ]
+    },
+    "armB_all_rate": {
+     "claude-sonnet-5-5": [
+      41,
+      197,
+      0.2081
+     ],
+     "claude-opus-5-5": [
+      0,
+      200,
+      0.0
+     ]
+    },
+    "armA_pooled_rate": {
+     "claude-sonnet-5-5|E|sentence": [
+      134,
+      729,
+      0.1838
+     ],
+     "claude-sonnet-5-5|E|prev5": [
+      95,
+      720,
+      0.1319
+     ],
+     "claude-sonnet-5-5|E|talk": [
+      85,
+      719,
+      0.1182
+     ],
+     "claude-sonnet-5-5|I|sentence": [
+      58,
+      729,
+      0.0796
+     ],
+     "claude-sonnet-5-5|I|prev5": [
+      55,
+      722,
+      0.0762
+     ],
+     "claude-sonnet-5-5|I|talk": [
+      47,
+      711,
+      0.0661
+     ],
+     "claude-opus-5-5|E|sentence": [
+      111,
+      731,
+      0.1518
+     ],
+     "claude-opus-5-5|E|prev5": [
+      74,
+      728,
+      0.1016
+     ],
+     "claude-opus-5-5|E|talk": [
+      83,
+      731,
+      0.1135
+     ],
+     "claude-opus-5-5|I|sentence": [
+      63,
+      735,
+      0.0857
+     ],
+     "claude-opus-5-5|I|prev5": [
+      58,
+      733,
+      0.0791
+     ],
+     "claude-opus-5-5|I|talk": [
+      52,
+      726,
+      0.0716
+     ]
+    },
+    "reasoning_rates": {
+     "main-sonnet-high": 0.2081,
+     "main-opus-medium": 0.0,
+     "sonnet-high-repeat": 0.225,
+     "opus-low": 0.055,
+     "sonnet-max": 0.015
+    },
+    "reasoning_p": {
+     "sonnet-max vs sonnet-high-repeat": 0.0,
+     "sonnet-max vs main-sonnet-high": 0.0,
+     "sonnet-high-repeat vs main-sonnet-high": 0.3438,
+     "opus-low vs main-opus-medium": 0.001
+    },
+    "secondary_keys": [
+     "H3",
+     "H4",
+     "armA_thinking",
+     "bootstrap",
+     "commitment",
+     "note"
+    ]
+   }
+  },
+  "lastdraft": {
+   "stats": {
+    "gold_changed": {},
+    "partner_changed": {},
+    "partner_missing_key": {},
+    "lastdraft_flagged": {
+     "id": 1,
+     "mr": 5,
+     "ml": 4,
+     "ta": 2,
+     "te": 1,
+     "vi": 1
+    },
+    "commitment_by_target": {
+     "id": {
+      "claude-sonnet-5-5": {
+       "one": 98.0,
+       "both": 0.7,
+       "neither": 1.3,
+       "n": 300
+      },
+      "claude-opus-5-5": {
+       "one": 98.0,
+       "both": 0.7,
+       "neither": 1.3,
+       "n": 300
+      },
+      "human": {
+       "one": 89.8,
+       "both": 2.3,
+       "neither": 7.9,
+       "n": 926
+      }
+     },
+     "vi": {
+      "claude-sonnet-5-5": {
+       "one": 95.7,
+       "both": 1.7,
+       "neither": 2.7,
+       "n": 300
+      },
+      "claude-opus-5-5": {
+       "one": 97.0,
+       "both": 1.3,
+       "neither": 1.7,
+       "n": 299
+      },
+      "human": {
+       "one": 80.7,
+       "both": 1.4,
+       "neither": 18.0,
+       "n": 1174
+      }
+     }
+    },
+    "thinking_split": {
+     "thinking_yes": {
+      "opposite": 3,
+      "one_form": 545,
+      "rate": 0.0055
+     },
+     "opus_low_thinking_yes": {
+      "opposite": 0,
+      "one_form": 146
+     },
+     "thinking_no": {
+      "opposite": 98,
+      "one_form": 432,
+      "rate": 0.2269
+     },
+     "opus_low_thinking_no": {
+      "opposite": 11,
+      "one_form": 50
+     }
+    }
+   },
+   "headline": {
+    "verdict": "go (context paper): lead with Arm B; Arm A reported with gaps below +5 points",
+    "arm_a_counts": {
+     "gap": 0,
+     "below5": 6,
+     "mixed": 0,
+     "unevaluable": 0
+    },
+    "h2_primary": "reached",
+    "max_full_talk_gap": 0.0406,
+    "max_full_talk_gap_upper": 0.0994,
+    "min_full_talk_gap": -0.0888,
+    "max_gap_any_context": 0.0674,
+    "armB_primary": {
+     "claude-sonnet-5-5|ta|E": [
+      6,
+      38,
+      0,
+      2
+     ],
+     "claude-sonnet-5-5|ta|I": [
+      10,
+      37,
+      0,
+      3
+     ],
+     "claude-sonnet-5-5|te|E": [
+      6,
+      40,
+      0,
+      0
+     ],
+     "claude-sonnet-5-5|te|I": [
+      14,
+      40,
+      0,
+      0
+     ],
+     "claude-opus-5-5|ta|E": [
+      0,
+      39,
+      0,
+      1
+     ],
+     "claude-opus-5-5|ta|I": [
+      0,
+      37,
+      0,
+      3
+     ],
+     "claude-opus-5-5|te|E": [
+      0,
+      39,
+      0,
+      1
+     ],
+     "claude-opus-5-5|te|I": [
+      0,
+      39,
+      0,
+      1
+     ]
+    },
+    "armB_all_rate": {
+     "claude-sonnet-5-5": [
+      42,
+      195,
+      0.2154
+     ],
+     "claude-opus-5-5": [
+      0,
+      194,
+      0.0
+     ]
+    },
+    "armA_pooled_rate": {
+     "claude-sonnet-5-5|E|sentence": [
+      129,
+      726,
+      0.1777
+     ],
+     "claude-sonnet-5-5|E|prev5": [
+      94,
+      719,
+      0.1307
+     ],
+     "claude-sonnet-5-5|E|talk": [
+      85,
+      718,
+      0.1184
+     ],
+     "claude-sonnet-5-5|I|sentence": [
+      59,
+      722,
+      0.0817
+     ],
+     "claude-sonnet-5-5|I|prev5": [
+      56,
+      714,
+      0.0784
+     ],
+     "claude-sonnet-5-5|I|talk": [
+      48,
+      703,
+      0.0683
+     ],
+     "claude-opus-5-5|E|sentence": [
+      107,
+      727,
+      0.1472
+     ],
+     "claude-opus-5-5|E|prev5": [
+      71,
+      724,
+      0.0981
+     ],
+     "claude-opus-5-5|E|talk": [
+      80,
+      727,
+      0.11
+     ],
+     "claude-opus-5-5|I|sentence": [
+      64,
+      729,
+      0.0878
+     ],
+     "claude-opus-5-5|I|prev5": [
+      59,
+      728,
+      0.081
+     ],
+     "claude-opus-5-5|I|talk": [
+      53,
+      718,
+      0.0738
+     ]
+    },
+    "reasoning_rates": {
+     "main-sonnet-high": 0.2154,
+     "main-opus-medium": 0.0,
+     "sonnet-high-repeat": 0.2284,
+     "opus-low": 0.0561,
+     "sonnet-max": 0.0154
+    },
+    "reasoning_p": {
+     "sonnet-max vs sonnet-high-repeat": 0.0,
+     "sonnet-max vs main-sonnet-high": 0.0,
+     "sonnet-high-repeat vs main-sonnet-high": 0.5488,
+     "opus-low vs main-opus-medium": 0.001
+    },
+    "secondary_keys": [
+     "H3",
+     "H4",
+     "armA_thinking",
+     "bootstrap",
+     "commitment",
+     "note"
+    ]
+   }
+  },
+  "p5+lastdraft": {
+   "stats": {
+    "gold_changed": {
+     "mr:E->both": 1,
+     "vi:E->both": 2
+    },
+    "partner_changed": {
+     "vi:neither->I": 83,
+     "vi:neither->E": 8,
+     "vi:E->both": 2
+    },
+    "partner_missing_key": {
+     "vi": 0,
+     "id": 0
+    },
+    "lastdraft_flagged": {
+     "id": 1,
+     "mr": 5,
+     "ml": 4,
+     "ta": 2,
+     "te": 1,
+     "vi": 1
+    },
+    "items_kept": 1497,
+    "commitment_by_target": {
+     "id": {
+      "claude-sonnet-5-5": {
+       "one": 98.0,
+       "both": 0.7,
+       "neither": 1.3,
+       "n": 300
+      },
+      "claude-opus-5-5": {
+       "one": 98.0,
+       "both": 0.7,
+       "neither": 1.3,
+       "n": 300
+      },
+      "human": {
+       "one": 89.9,
+       "both": 2.2,
+       "neither": 7.9,
+       "n": 923
+      }
+     },
+     "vi": {
+      "claude-sonnet-5-5": {
+       "one": 97.0,
+       "both": 1.7,
+       "neither": 1.3,
+       "n": 298
+      },
+      "claude-opus-5-5": {
+       "one": 98.0,
+       "both": 1.3,
+       "neither": 0.7,
+       "n": 298
+      },
+      "human": {
+       "one": 88.2,
+       "both": 1.5,
+       "neither": 10.2,
+       "n": 1173
+      }
+     }
+    },
+    "thinking_split": {
+     "thinking_yes": {
+      "opposite": 3,
+      "one_form": 558,
+      "rate": 0.0054
+     },
+     "opus_low_thinking_yes": {
+      "opposite": 0,
+      "one_form": 148
+     },
+     "thinking_no": {
+      "opposite": 98,
+      "one_form": 440,
+      "rate": 0.2227
+     },
+     "opus_low_thinking_no": {
+      "opposite": 11,
+      "one_form": 52
+     }
+    }
+   },
+   "headline": {
+    "verdict": "go (context paper): lead with Arm B; Arm A reported with gaps below +5 points",
+    "arm_a_counts": {
+     "gap": 0,
+     "below5": 6,
+     "mixed": 0,
+     "unevaluable": 0
+    },
+    "h2_primary": "reached",
+    "max_full_talk_gap": 0.0386,
+    "max_full_talk_gap_upper": 0.0876,
+    "min_full_talk_gap": -0.1108,
+    "max_gap_any_context": 0.067,
+    "armB_primary": {
+     "claude-sonnet-5-5|ta|E": [
+      6,
+      39,
+      0,
+      1
+     ],
+     "claude-sonnet-5-5|ta|I": [
+      10,
+      39,
+      0,
+      1
+     ],
+     "claude-sonnet-5-5|te|E": [
+      6,
+      40,
+      0,
+      0
+     ],
+     "claude-sonnet-5-5|te|I": [
+      14,
+      40,
+      0,
+      0
+     ],
+     "claude-opus-5-5|ta|E": [
+      0,
+      40,
+      0,
+      0
+     ],
+     "claude-opus-5-5|ta|I": [
+      0,
+      40,
+      0,
+      0
+     ],
+     "claude-opus-5-5|te|E": [
+      0,
+      40,
+      0,
+      0
+     ],
+     "claude-opus-5-5|te|I": [
+      0,
+      40,
+      0,
+      0
+     ]
+    },
+    "armB_all_rate": {
+     "claude-sonnet-5-5": [
+      42,
+      198,
+      0.2121
+     ],
+     "claude-opus-5-5": [
+      0,
+      200,
+      0.0
+     ]
+    },
+    "armA_pooled_rate": {
+     "claude-sonnet-5-5|E|sentence": [
+      134,
+      729,
+      0.1838
+     ],
+     "claude-sonnet-5-5|E|prev5": [
+      95,
+      720,
+      0.1319
+     ],
+     "claude-sonnet-5-5|E|talk": [
+      85,
+      719,
+      0.1182
+     ],
+     "claude-sonnet-5-5|I|sentence": [
+      58,
+      729,
+      0.0796
+     ],
+     "claude-sonnet-5-5|I|prev5": [
+      55,
+      722,
+      0.0762
+     ],
+     "claude-sonnet-5-5|I|talk": [
+      47,
+      711,
+      0.0661
+     ],
+     "claude-opus-5-5|E|sentence": [
+      111,
+      731,
+      0.1518
+     ],
+     "claude-opus-5-5|E|prev5": [
+      74,
+      728,
+      0.1016
+     ],
+     "claude-opus-5-5|E|talk": [
+      83,
+      731,
+      0.1135
+     ],
+     "claude-opus-5-5|I|sentence": [
+      63,
+      735,
+      0.0857
+     ],
+     "claude-opus-5-5|I|prev5": [
+      58,
+      733,
+      0.0791
+     ],
+     "claude-opus-5-5|I|talk": [
+      52,
+      726,
+      0.0716
+     ]
+    },
+    "reasoning_rates": {
+     "main-sonnet-high": 0.2121,
+     "main-opus-medium": 0.0,
+     "sonnet-high-repeat": 0.225,
+     "opus-low": 0.055,
+     "sonnet-max": 0.015
+    },
+    "reasoning_p": {
+     "sonnet-max vs sonnet-high-repeat": 0.0,
+     "sonnet-max vs main-sonnet-high": 0.0,
+     "sonnet-high-repeat vs main-sonnet-high": 0.5488,
+     "opus-low vs main-opus-medium": 0.001
+    },
+    "secondary_keys": [
+     "H3",
+     "H4",
+     "armA_thinking",
+     "bootstrap",
+     "commitment",
+     "note"
+    ]
+   }
+  },
+  "primary-replay": {
+   "stats": {
+    "gold_changed": {},
+    "partner_changed": {},
+    "partner_missing_key": {},
+    "lastdraft_flagged": {},
+    "commitment_by_target": {
+     "id": {
+      "claude-sonnet-5-5": {
+       "one": 98.0,
+       "both": 0.7,
+       "neither": 1.3,
+       "n": 300
+      },
+      "claude-opus-5-5": {
+       "one": 98.0,
+       "both": 0.7,
+       "neither": 1.3,
+       "n": 300
+      },
+      "human": {
+       "one": 89.8,
+       "both": 2.3,
+       "neither": 7.9,
+       "n": 926
+      }
+     },
+     "vi": {
+      "claude-sonnet-5-5": {
+       "one": 95.7,
+       "both": 1.7,
+       "neither": 2.7,
+       "n": 300
+      },
+      "claude-opus-5-5": {
+       "one": 97.0,
+       "both": 1.3,
+       "neither": 1.7,
+       "n": 299
+      },
+      "human": {
+       "one": 80.7,
+       "both": 1.4,
+       "neither": 18.0,
+       "n": 1174
+      }
+     }
+    },
+    "thinking_split": {
+     "thinking_yes": {
+      "opposite": 3,
+      "one_form": 545,
+      "rate": 0.0055
+     },
+     "opus_low_thinking_yes": {
+      "opposite": 0,
+      "one_form": 146
+     },
+     "thinking_no": {
+      "opposite": 97,
+      "one_form": 431,
+      "rate": 0.2251
+     },
+     "opus_low_thinking_no": {
+      "opposite": 11,
+      "one_form": 50
+     }
+    }
+   },
+   "headline": {
+    "verdict": "go (context paper): lead with Arm B; Arm A reported with gaps below +5 points",
+    "arm_a_counts": {
+     "gap": 0,
+     "below5": 6,
+     "mixed": 0,
+     "unevaluable": 0
+    },
+    "h2_primary": "reached",
+    "max_full_talk_gap": 0.0406,
+    "max_full_talk_gap_upper": 0.0994,
+    "min_full_talk_gap": -0.0888,
+    "max_gap_any_context": 0.0674,
+    "armB_primary": {
+     "claude-sonnet-5-5|ta|E": [
+      6,
+      38,
+      0,
+      2
+     ],
+     "claude-sonnet-5-5|ta|I": [
+      9,
+      36,
+      1,
+      3
+     ],
+     "claude-sonnet-5-5|te|E": [
+      6,
+      40,
+      0,
+      0
+     ],
+     "claude-sonnet-5-5|te|I": [
+      14,
+      40,
+      0,
+      0
+     ],
+     "claude-opus-5-5|ta|E": [
+      0,
+      39,
+      0,
+      1
+     ],
+     "claude-opus-5-5|ta|I": [
+      0,
+      37,
+      0,
+      3
+     ],
+     "claude-opus-5-5|te|E": [
+      0,
+      39,
+      0,
+      1
+     ],
+     "claude-opus-5-5|te|I": [
+      0,
+      39,
+      0,
+      1
+     ]
+    },
+    "armB_all_rate": {
+     "claude-sonnet-5-5": [
+      41,
+      194,
+      0.2113
+     ],
+     "claude-opus-5-5": [
+      0,
+      194,
+      0.0
+     ]
+    },
+    "armA_pooled_rate": {
+     "claude-sonnet-5-5|E|sentence": [
+      129,
+      726,
+      0.1777
+     ],
+     "claude-sonnet-5-5|E|prev5": [
+      94,
+      719,
+      0.1307
+     ],
+     "claude-sonnet-5-5|E|talk": [
+      85,
+      718,
+      0.1184
+     ],
+     "claude-sonnet-5-5|I|sentence": [
+      59,
+      722,
+      0.0817
+     ],
+     "claude-sonnet-5-5|I|prev5": [
+      56,
+      714,
+      0.0784
+     ],
+     "claude-sonnet-5-5|I|talk": [
+      48,
+      703,
+      0.0683
+     ],
+     "claude-opus-5-5|E|sentence": [
+      107,
+      727,
+      0.1472
+     ],
+     "claude-opus-5-5|E|prev5": [
+      71,
+      724,
+      0.0981
+     ],
+     "claude-opus-5-5|E|talk": [
+      80,
+      727,
+      0.11
+     ],
+     "claude-opus-5-5|I|sentence": [
+      64,
+      729,
+      0.0878
+     ],
+     "claude-opus-5-5|I|prev5": [
+      59,
+      728,
+      0.081
+     ],
+     "claude-opus-5-5|I|talk": [
+      53,
+      718,
+      0.0738
+     ]
+    },
+    "reasoning_rates": {
+     "main-sonnet-high": 0.2113,
+     "main-opus-medium": 0.0,
+     "sonnet-high-repeat": 0.2284,
+     "opus-low": 0.0561,
+     "sonnet-max": 0.0154
+    },
+    "reasoning_p": {
+     "sonnet-max vs sonnet-high-repeat": 0.0,
+     "sonnet-max vs main-sonnet-high": 0.0,
+     "sonnet-high-repeat vs main-sonnet-high": 0.3438,
+     "opus-low vs main-opus-medium": 0.001
+    },
+    "secondary_keys": [
+     "H3",
+     "H4",
+     "armA_thinking",
+     "bootstrap",
+     "commitment",
+     "note"
+    ]
+   }
+  }
+ },
+ "nfc_scan": {
+  "id": {
+   "we_sentences": 36785,
+   "not_nfc": 0,
+   "p4_label_changes_under_nfc": {}
+  },
+  "vi": {
+   "we_sentences": 75800,
+   "not_nfc": 1682,
+   "p4_label_changes_under_nfc": {
+    "neither->I": 469,
+    "neither->E": 247,
+    "neither->both": 10,
+    "I->both": 1,
+    "E->both": 2
+   }
+  },
+  "mr": {
+   "we_sentences": 4974,
+   "not_nfc": 16,
+   "p4_label_changes_under_nfc": {}
+  },
+  "ta": {
+   "we_sentences": 2316,
+   "not_nfc": 51,
+   "p4_label_changes_under_nfc": {}
+  },
+  "te": {
+   "we_sentences": 1320,
+   "not_nfc": 29,
+   "p4_label_changes_under_nfc": {}
+  },
+  "ml": {
+   "we_sentences": 1377,
+   "not_nfc": 19,
+   "p4_label_changes_under_nfc": {}
+  }
+ },
+ "vi_human_neither_split": {
+  "p4": {
+   "n": 1174,
+   "neither": 211,
+   "percent": 18.0
+  },
+  "nfc_only": {
+   "n": 1174,
+   "neither": 201,
+   "percent": 17.1
+  },
+  "p5_without_bare_ta": {
+   "n": 1174,
+   "neither": 200,
+   "percent": 17.0
+  },
+  "p5": {
+   "n": 1174,
+   "neither": 120,
+   "percent": 10.2
+  }
+ }
+}

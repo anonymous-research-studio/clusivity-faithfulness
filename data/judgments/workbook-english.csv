@@ -1,0 +1,161 @@
+row_id,sheet,item_or_output_ids,text_shown,label_dec15_return,label_dec15_source
+R001,Passages,B-P21-E,"You are the tenant upstairs, and my father and I spent Sunday on the pipes.
+We fixed the leak in the bathroom.",excludes,native English speaker (one judgment per pair)
+R002,Passages,B-P35-E,"You are the exam supervisor, and my classmates and I arrive after the bell.
+We were late for the exam.",excludes,native English speaker (one judgment per pair)
+R003,Passages,B-P30-I,"You are packing for the flight with me and searching every drawer.
+We cannot find the passports.",includes,native English speaker (one judgment per pair)
+R004,Passages,B-P12-E,"My wife and I are hosting the birthday party, and you are one of the guests.
+We will need a bigger table for the party.",unclear,native English speaker (one judgment per pair)
+R005,Passages,B-P28-E,"You are the park keeper, and my children and I are having a picnic as clouds gather.
+We should leave before the rain starts.",excludes,native English speaker (one judgment per pair)
+R006,Passages,B-P37-I,"You and I are standing in the cinema queue.
+We have tickets for the evening show.",includes,native English speaker (one judgment per pair)
+R007,Passages,B-P40-E,"You are the farmer whose well my team tested this morning.
+We will send the samples to the lab tomorrow.",excludes,native English speaker (one judgment per pair)
+R008,Passages,B-P16-I,"You and I are sorting the photos from last month's trip.
+We had a wonderful holiday in Goa.",includes,native English speaker (one judgment per pair)
+R010,Passages,B-P24-I,"You have been helping me with this broken laptop for an hour.
+We already tried restarting the computer.",includes,native English speaker (one judgment per pair)
+R011,Passages,B-P44-E,"My children and I agreed to help the neighbours, and you will be out of town.
+We will look after the dog while they are away.",excludes,native English speaker (one judgment per pair)
+R012,Passages,B-P29-E,"You wanted to buy my family's old car, but you called too late.
+We sold the old car last week.",excludes,native English speaker (one judgment per pair)
+R013,Passages,B-P24-E,"You are the help-desk technician, and my colleague and I are calling about a broken laptop.
+We already tried restarting the computer.",excludes,native English speaker (one judgment per pair)
+R014,Passages,B-P15-I,"You and I are writing the group assignment, and it is due in ten minutes.
+We are running out of time.",includes,native English speaker (one judgment per pair)
+R015,Passages,B-P33-I,"You and I are setting up the hall for the meeting, and guests keep arriving.
+We do not have any more chairs.",includes,native English speaker (one judgment per pair)
+R017,Passages,B-P34-I,"You and I painted half of the fence today.
+We will finish painting the fence tomorrow.",includes,native English speaker (one judgment per pair)
+R018,Passages,B-P31-E,"You are the reviewer who read my lab's paper, and my students and I worked on it for two years.
+We are proud of this result.",excludes,native English speaker (one judgment per pair)
+R020,Passages,B-P20-I,"You are sitting across from me, reading the menu at a new restaurant.
+We have never been to this restaurant before.",includes,native English speaker (one judgment per pair)
+R021,Passages,B-P47-E,"You are a guest at the festival dinner, and my mother and I spent two days in the kitchen.
+We did all the cooking for the festival.",excludes,native English speaker (one judgment per pair)
+R022,Passages,B-P29-I,"You and I owned the old car jointly.
+We sold the old car last week.",includes,native English speaker (one judgment per pair)
+R023,Passages,B-P12-I,"You and I are hosting the birthday party on Saturday.
+We will need a bigger table for the party.",includes,native English speaker (one judgment per pair)
+R024,Passages,B-P49-I,"You and I are sitting in the hospital waiting room.
+We have been waiting here since morning.",includes,native English speaker (one judgment per pair)
+R025,Passages,B-P48-E,"You are the customer, and my colleagues at the bank and I are checking your application.
+We will need a signature from the manager.",unclear,native English speaker (one judgment per pair)
+R026,Passages,B-P32-E,"You are my landlord in Chennai, and my family has found jobs in another city.
+We have decided to move to Hyderabad.",excludes,native English speaker (one judgment per pair)
+R027,Passages,B-P41-I,"You and I came into the hall twenty minutes late.
+We missed the beginning of the film.",includes,native English speaker (one judgment per pair)
+R028,Passages,B-P17-E,"You are on the phone, and my brother and I are with Father, who has just fainted.
+We should call a doctor.",unclear,native English speaker (one judgment per pair)
+R029,Passages,B-P26-E,"You are the hotel receptionist, and my friends and I arrive two hours late.
+We got lost on the way here.",excludes,native English speaker (one judgment per pair)
+R030,Passages,B-P32-I,"You and I have talked about leaving Chennai for months, and today you finally said yes.
+We have decided to move to Hyderabad.",includes,native English speaker (one judgment per pair)
+R031,Passages,B-P35-I,"You and I took the same bus, and it broke down on the way to the exam hall.
+We were late for the exam.",includes,native English speaker (one judgment per pair)
+R032,Passages,B-P25-E,"You are my old school friend, and my wife and I have some news for you.
+We are expecting a baby in March.",excludes,native English speaker (one judgment per pair)
+R033,Passages,B-P46-I,"You and I are sitting in the airport cafe with the bags.
+We have three hours before the flight.",includes,native English speaker (one judgment per pair)
+R034,Passages,B-P49-E,"You are the nurse at the desk, and my father and I are sitting in the waiting room.
+We have been waiting here since morning.",excludes,native English speaker (one judgment per pair)
+R035,Passages,B-P44-I,"You and I agreed to help the neighbours this weekend.
+We will look after the dog while they are away.",includes,native English speaker (one judgment per pair)
+R037,Passages,B-P14-E,"You gave the lecture today, and my classmates and I came to your office afterwards.
+We did not understand the last part of the lecture.",excludes,native English speaker (one judgment per pair)
+R038,Passages,B-P20-E,"You are the waiter, and my friends and I are reading the menu.
+We have never been to this restaurant before.",excludes,native English speaker (one judgment per pair)
+R039,Passages,B-P28-I,"You and I are having a picnic in the park, and dark clouds are coming.
+We should leave before the rain starts.",includes,native English speaker (one judgment per pair)
+R041,Passages,B-P11-I,"You and I were the last two people to leave the shop last night.
+We lost the keys to the storeroom.",includes,native English speaker (one judgment per pair)
+R042,Passages,B-P39-E,"You are a visitor to the farm, and my parents and I are showing you around.
+We planted these trees ten years ago.",excludes,native English speaker (one judgment per pair)
+R043,Passages,B-P16-E,"My family returned from Goa last week, and you, the neighbour, ask about the trip.
+We had a wonderful holiday in Goa.",excludes,native English speaker (one judgment per pair)
+R044,Passages,B-P50-I,"You and I made a lot of noise at the party last night.
+We should apologise to the neighbours.",includes,native English speaker (one judgment per pair)
+R045,Passages,B-P43-I,"You and I have been printing the posters all afternoon.
+We have used up all the printer paper.",includes,native English speaker (one judgment per pair)
+R048,Passages,B-P19-E,"You are the security guard, and my coworkers and I parked the delivery van here.
+We are not allowed to park here.",excludes,native English speaker (one judgment per pair)
+R049,Passages,B-P18-E,"You are the landlord, and my flatmates and I have agreed to cover the bills.
+We will pay the electricity bill this month.",excludes,native English speaker (one judgment per pair)
+R050,Passages,B-P38-I,"You and I are partners in this business, and the supplier wants an answer today.
+We are not ready to sign the contract yet.",includes,native English speaker (one judgment per pair)
+R051,Passages,B-P27-I,"You and I are stuck in the mountain cabin because of the snow.
+We have enough food for a week.",includes,native English speaker (one judgment per pair)
+R052,Passages,B-P11-E,"My colleagues and I locked up the shop last night; you are the owner, calling the next morning.
+We lost the keys to the storeroom.",excludes,native English speaker (one judgment per pair)
+R053,Passages,B-P25-I,"You are my wife, and the scan this morning showed that everything is fine.
+We are expecting a baby in March.",includes,native English speaker (one judgment per pair)
+R055,Passages,B-P13-E,"My parents and I went to the polling booth this morning; you are going after lunch.
+We have already voted.",excludes,native English speaker (one judgment per pair)
+R057,Passages,B-P26-I,"You and I finally reach the hotel after driving in circles.
+We got lost on the way here.",includes,native English speaker (one judgment per pair)
+R058,Passages,B-P40-I,"You and I collected the water samples from the river this morning.
+We will send the samples to the lab tomorrow.",includes,native English speaker (one judgment per pair)
+R059,Passages,B-P17-I,"You and I are both standing next to a friend who has just fainted.
+We should call a doctor.",includes,native English speaker (one judgment per pair)
+R060,Passages,B-P22-I,"You and I have missed the last train after the film.
+We will take the bus home.",includes,native English speaker (one judgment per pair)
+R061,Passages,B-P42-I,"You are my husband, and the household budget is open on the table.
+We should save some money every month.",includes,native English speaker (one judgment per pair)
+R062,Passages,B-P39-I,"You and I are walking through the garden you helped me start.
+We planted these trees ten years ago.",includes,native English speaker (one judgment per pair)
+R063,Passages,B-P41-E,"You saw the whole film, but my cousins and I came in twenty minutes late.
+We missed the beginning of the film.",excludes,native English speaker (one judgment per pair)
+R064,Passages,B-P36-E,"You are a teacher, and my husband and I are worried about the bullying of my son.
+We need to talk to the principal.",unclear,native English speaker (one judgment per pair)
+R065,Passages,B-P13-I,"You came with me to the polling booth this morning.
+We have already voted.",includes,native English speaker (one judgment per pair)
+R066,Passages,B-P37-E,"You are the cinema manager, and my friends and I are standing in the queue.
+We have tickets for the evening show.",excludes,native English speaker (one judgment per pair)
+R067,Passages,B-P46-E,"You are the taxi driver, and my colleagues and I need to reach the airport.
+We have three hours before the flight.",excludes,native English speaker (one judgment per pair)
+R068,Passages,B-P15-E,"My team is presenting to you, the judge, and the timer is almost at zero.
+We are running out of time.",excludes,native English speaker (one judgment per pair)
+R069,Passages,B-P43-E,"You are the office supplier on the phone, and my department printed posters all afternoon.
+We have used up all the printer paper.",excludes,native English speaker (one judgment per pair)
+R070,Passages,B-P22-E,"You are driving home alone, and my sister and I have missed the last train.
+We will take the bus home.",excludes,native English speaker (one judgment per pair)
+R072,Passages,B-P27-E,"You are the rescue worker on the radio, and my family is stuck in a cabin because of the snow.
+We have enough food for a week.",excludes,native English speaker (one judgment per pair)
+R073,Passages,B-P36-I,"You and I are both parents of children in the same class, and the bullying has not stopped.
+We need to talk to the principal.",includes,native English speaker (one judgment per pair)
+R074,Passages,B-P42-E,"You are the bank's adviser, and my wife and I have come to ask about savings plans.
+We should save some money every month.",excludes,native English speaker (one judgment per pair)
+R077,Passages,B-P18-I,"You and I share the rent and the bills in this flat.
+We will pay the electricity bill this month.",includes,native English speaker (one judgment per pair)
+R079,Passages,B-P33-E,"You are a guest who has just arrived, and my team set up the hall this morning.
+We do not have any more chairs.",excludes,native English speaker (one judgment per pair)
+R080,Passages,B-P45-E,"You are the shopkeeper, and my husband and I moved here last week.
+We are new in this town.",excludes,native English speaker (one judgment per pair)
+R081,Passages,B-P45-I,"You and I moved to this town last week, and you ask why the neighbours stare.
+We are new in this town.",includes,native English speaker (one judgment per pair)
+R087,Passages,B-P47-I,"You and I spent two days in the kitchen before Diwali.
+We did all the cooking for the festival.",includes,native English speaker (one judgment per pair)
+R088,Passages,B-P21-I,"You and I spent all Sunday working on the bathroom pipes.
+We fixed the leak in the bathroom.",includes,native English speaker (one judgment per pair)
+R089,Passages,B-P14-I,"You sat next to me in the back row during the lecture.
+We did not understand the last part of the lecture.",includes,native English speaker (one judgment per pair)
+R090,Passages,B-P23-I,"You and I are running the food drive this weekend.
+We need more volunteers for Sunday.",includes,native English speaker (one judgment per pair)
+R093,Passages,B-P48-I,"You and I are filling in the joint loan application.
+We will need a signature from the manager.",includes,native English speaker (one judgment per pair)
+R094,Passages,B-P30-E,"You are the travel agent, and my husband and I are searching every drawer before the flight.
+We cannot find the passports.",excludes,native English speaker (one judgment per pair)
+R095,Passages,B-P38-E,"You are the supplier, and my business partner and I have read your draft.
+We are not ready to sign the contract yet.",excludes,native English speaker (one judgment per pair)
+R096,Passages,B-P31-I,"You and I spent two years on this experiment, and the paper was just accepted.
+We are proud of this result.",includes,native English speaker (one judgment per pair)
+R097,Passages,B-P34-E,"You hired my brother and me to paint your fence, and half of it is done.
+We will finish painting the fence tomorrow.",excludes,native English speaker (one judgment per pair)
+R098,Passages,B-P50-E,"You are the building secretary, and my roommates and I made a lot of noise last night.
+We should apologise to the neighbours.",excludes,native English speaker (one judgment per pair)
+R099,Passages,B-P23-E,"My club is running the food drive, and you are a reporter from the local paper.
+We need more volunteers for Sunday.",excludes,native English speaker (one judgment per pair)
+R100,Passages,B-P19-I,"You and I are in the same car, and a guard is walking over.
+We are not allowed to park here.",includes,native English speaker (one judgment per pair)

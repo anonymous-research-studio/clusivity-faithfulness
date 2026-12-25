@@ -1,0 +1,12 @@
+https://object.pouta.csc.fi/OPUS-TED2020/v1/moses/en-id.txt.zip	moses_en-id.txt.zip
+https://object.pouta.csc.fi/OPUS-TED2020/v1/moses/en-ml.txt.zip	moses_en-ml.txt.zip
+https://object.pouta.csc.fi/OPUS-TED2020/v1/moses/en-mr.txt.zip	moses_en-mr.txt.zip
+https://object.pouta.csc.fi/OPUS-TED2020/v1/moses/en-ta.txt.zip	moses_en-ta.txt.zip
+https://object.pouta.csc.fi/OPUS-TED2020/v1/moses/en-te.txt.zip	moses_en-te.txt.zip
+https://object.pouta.csc.fi/OPUS-TED2020/v1/moses/en-vi.txt.zip	moses_en-vi.txt.zip
+https://object.pouta.csc.fi/OPUS-TED2020/v1/xml/en-id.xml.gz	xml_en-id.xml.gz
+https://object.pouta.csc.fi/OPUS-TED2020/v1/xml/en-ml.xml.gz	xml_en-ml.xml.gz
+https://object.pouta.csc.fi/OPUS-TED2020/v1/xml/en-mr.xml.gz	xml_en-mr.xml.gz
+https://object.pouta.csc.fi/OPUS-TED2020/v1/xml/en-ta.xml.gz	xml_en-ta.xml.gz
+https://object.pouta.csc.fi/OPUS-TED2020/v1/xml/en-te.xml.gz	xml_en-te.xml.gz
+https://object.pouta.csc.fi/OPUS-TED2020/v1/xml/en-vi.xml.gz	xml_en-vi.xml.gz

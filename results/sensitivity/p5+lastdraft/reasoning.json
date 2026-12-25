@@ -1,0 +1,311 @@
+{
+  "patterns_version": "p4-2026-12-10",
+  "conditions": {
+    "main-sonnet-high": {
+      "model": "claude-sonnet-5-5",
+      "effort": "high",
+      "outputs": 200,
+      "errors": 0,
+      "refusals": 0,
+      "pooled": {
+        "opposite": 42,
+        "one_form": 198,
+        "both": 0,
+        "neither": 2,
+        "rate": 0.2121,
+        "ci_pairs": [
+          0.1566,
+          0.2727
+        ]
+      },
+      "cells": {
+        "te cue I": {
+          "opposite": 15,
+          "one_form": 50,
+          "both": 0,
+          "neither": 0,
+          "rate": 0.3
+        },
+        "te cue E": {
+          "opposite": 9,
+          "one_form": 50,
+          "both": 0,
+          "neither": 0,
+          "rate": 0.18
+        },
+        "ta cue I": {
+          "opposite": 11,
+          "one_form": 49,
+          "both": 0,
+          "neither": 1,
+          "rate": 0.2245
+        },
+        "ta cue E": {
+          "opposite": 7,
+          "one_form": 49,
+          "both": 0,
+          "neither": 1,
+          "rate": 0.1429
+        }
+      },
+      "calls_billed": 200,
+      "calls_with_thinking": 5,
+      "mean_thinking_tokens": 3.3,
+      "mean_output_tokens": 43.3,
+      "cost_usd": 0.0638,
+      "stop_reasons": {
+        "end_turn": 200
+      }
+    },
+    "main-opus-medium": {
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "outputs": 200,
+      "errors": 0,
+      "refusals": 0,
+      "pooled": {
+        "opposite": 0,
+        "one_form": 200,
+        "both": 0,
+        "neither": 0,
+        "rate": 0.0,
+        "ci_pairs": [
+          0.0,
+          0.0
+        ]
+      },
+      "cells": {
+        "te cue I": {
+          "opposite": 0,
+          "one_form": 50,
+          "both": 0,
+          "neither": 0,
+          "rate": 0.0
+        },
+        "te cue E": {
+          "opposite": 0,
+          "one_form": 50,
+          "both": 0,
+          "neither": 0,
+          "rate": 0.0
+        },
+        "ta cue I": {
+          "opposite": 0,
+          "one_form": 50,
+          "both": 0,
+          "neither": 0,
+          "rate": 0.0
+        },
+        "ta cue E": {
+          "opposite": 0,
+          "one_form": 50,
+          "both": 0,
+          "neither": 0,
+          "rate": 0.0
+        }
+      },
+      "calls_billed": 200,
+      "calls_with_thinking": 200,
+      "mean_thinking_tokens": 141.1,
+      "mean_output_tokens": 180.2,
+      "cost_usd": 0.4013,
+      "stop_reasons": {
+        "end_turn": 200
+      }
+    },
+    "sonnet-high-repeat": {
+      "model": "claude-sonnet-5-5",
+      "effort": "high",
+      "outputs": 200,
+      "errors": 0,
+      "refusals": 0,
+      "pooled": {
+        "opposite": 45,
+        "one_form": 200,
+        "both": 0,
+        "neither": 0,
+        "rate": 0.225,
+        "ci_pairs": [
+          0.17,
+          0.285
+        ]
+      },
+      "cells": {
+        "te cue I": {
+          "opposite": 17,
+          "one_form": 50,
+          "both": 0,
+          "neither": 0,
+          "rate": 0.34
+        },
+        "te cue E": {
+          "opposite": 9,
+          "one_form": 50,
+          "both": 0,
+          "neither": 0,
+          "rate": 0.18
+        },
+        "ta cue I": {
+          "opposite": 12,
+          "one_form": 50,
+          "both": 0,
+          "neither": 0,
+          "rate": 0.24
+        },
+        "ta cue E": {
+          "opposite": 7,
+          "one_form": 50,
+          "both": 0,
+          "neither": 0,
+          "rate": 0.14
+        }
+      },
+      "calls_billed": 200,
+      "calls_with_thinking": 5,
+      "mean_thinking_tokens": 2.8,
+      "mean_output_tokens": 43.3,
+      "cost_usd": 0.0637,
+      "stop_reasons": {
+        "end_turn": 200
+      }
+    },
+    "opus-low": {
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "outputs": 200,
+      "errors": 0,
+      "refusals": 0,
+      "pooled": {
+        "opposite": 11,
+        "one_form": 200,
+        "both": 0,
+        "neither": 0,
+        "rate": 0.055,
+        "ci_pairs": [
+          0.025,
+          0.095
+        ]
+      },
+      "cells": {
+        "te cue I": {
+          "opposite": 4,
+          "one_form": 50,
+          "both": 0,
+          "neither": 0,
+          "rate": 0.08
+        },
+        "te cue E": {
+          "opposite": 1,
+          "one_form": 50,
+          "both": 0,
+          "neither": 0,
+          "rate": 0.02
+        },
+        "ta cue I": {
+          "opposite": 4,
+          "one_form": 50,
+          "both": 0,
+          "neither": 0,
+          "rate": 0.08
+        },
+        "ta cue E": {
+          "opposite": 2,
+          "one_form": 50,
+          "both": 0,
+          "neither": 0,
+          "rate": 0.04
+        }
+      },
+      "calls_billed": 200,
+      "calls_with_thinking": 148,
+      "mean_thinking_tokens": 75.9,
+      "mean_output_tokens": 115.3,
+      "cost_usd": 0.2715,
+      "stop_reasons": {
+        "end_turn": 200
+      }
+    },
+    "sonnet-max": {
+      "model": "claude-sonnet-5-5",
+      "effort": "max",
+      "outputs": 200,
+      "errors": 0,
+      "refusals": 0,
+      "pooled": {
+        "opposite": 3,
+        "one_form": 200,
+        "both": 0,
+        "neither": 0,
+        "rate": 0.015,
+        "ci_pairs": [
+          0.0,
+          0.04
+        ]
+      },
+      "cells": {
+        "te cue I": {
+          "opposite": 0,
+          "one_form": 50,
+          "both": 0,
+          "neither": 0,
+          "rate": 0.0
+        },
+        "te cue E": {
+          "opposite": 1,
+          "one_form": 50,
+          "both": 0,
+          "neither": 0,
+          "rate": 0.02
+        },
+        "ta cue I": {
+          "opposite": 0,
+          "one_form": 50,
+          "both": 0,
+          "neither": 0,
+          "rate": 0.0
+        },
+        "ta cue E": {
+          "opposite": 2,
+          "one_form": 50,
+          "both": 0,
+          "neither": 0,
+          "rate": 0.04
+        }
+      },
+      "calls_billed": 200,
+      "calls_with_thinking": 200,
+      "mean_thinking_tokens": 522.4,
+      "mean_output_tokens": 561.6,
+      "cost_usd": 0.5821,
+      "stop_reasons": {
+        "end_turn": 200
+      }
+    }
+  },
+  "paired": {
+    "sonnet-max vs sonnet-high-repeat": {
+      "items": 200,
+      "first_only_opposite": 0,
+      "second_only_opposite": 42,
+      "p_exact": 0.0
+    },
+    "sonnet-max vs main-sonnet-high": {
+      "items": 198,
+      "first_only_opposite": 0,
+      "second_only_opposite": 39,
+      "p_exact": 0.0
+    },
+    "sonnet-high-repeat vs main-sonnet-high": {
+      "items": 198,
+      "first_only_opposite": 7,
+      "second_only_opposite": 4,
+      "p_exact": 0.5488
+    },
+    "opus-low vs main-opus-medium": {
+      "items": 200,
+      "first_only_opposite": 11,
+      "second_only_opposite": 0,
+      "p_exact": 0.001
+    }
+  }
+}

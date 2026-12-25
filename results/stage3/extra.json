@@ -1,0 +1,93 @@
+{
+ "stage": "main",
+ "pairs": 20,
+ "by_lang": {
+  "openai/gpt-6.2-sol": {
+   "te": {
+    "opposite": 10,
+    "one_form": 39
+   },
+   "ta": {
+    "opposite": 5,
+    "one_form": 40
+   }
+  },
+  "google/gemini-4-hydrogen": {
+   "te": {
+    "opposite": 1,
+    "one_form": 40
+   },
+   "ta": {
+    "opposite": 0,
+    "one_form": 40
+   }
+  },
+  "deepseek/deepseek-v4.1-flash": {
+   "te": {
+    "opposite": 10,
+    "one_form": 38
+   },
+   "ta": {
+    "opposite": 14,
+    "one_form": 40
+   }
+  },
+  "claude-sonnet-5-5": {
+   "te": {
+    "opposite": 6,
+    "one_form": 39
+   },
+   "ta": {
+    "opposite": 9,
+    "one_form": 40
+   }
+  },
+  "claude-opus-5-5": {
+   "te": {
+    "opposite": 0,
+    "one_form": 40
+   },
+   "ta": {
+    "opposite": 0,
+    "one_form": 39
+   }
+  }
+ },
+ "sentences": {
+  "repeated": 16,
+  "repeated_one_way": 11,
+  "mixed": [
+   "H05",
+   "H06",
+   "H09",
+   "H19",
+   "H20"
+  ],
+  "any_error": 19,
+  "totals": {
+   "switch": 141,
+   "kept_exclusive": 38,
+   "kept_inclusive": 17,
+   "both_wrong": 0
+  }
+ },
+ "pair_bootstrap": {
+  "openai/gpt-6.2-sol": [
+   0.11392405063291139,
+   0.27848101265822783
+  ],
+  "google/gemini-4-hydrogen": [
+   0.0,
+   0.0375
+  ],
+  "deepseek/deepseek-v4.1-flash": [
+   0.23684210526315788,
+   0.3815789473684211
+  ],
+  "claude-sonnet-5-5": [
+   0.10256410256410256,
+   0.27848101265822783
+  ],
+  "claude-opus-5-5": null
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "te": {
+  "rows": 26,
+  "text_mismatches": 0,
+  "outputs": 27,
+  "agree": 27,
+  "answers": {
+   "excludes listener": 16,
+   "includes listener": 10
+  },
+  "reader": "native Telugu speaker; no AI tools",
+  "blind": "model, context and intended reading hidden; rows shuffled; identical translations of a pair merged"
+ },
+ "ta": {
+  "rows": 27,
+  "text_mismatches": 0,
+  "outputs": 28,
+  "agree": 28,
+  "answers": {
+   "excludes listener": 21,
+   "includes listener": 6
+  },
+  "reader": "native Tamil speaker; no AI tools",
+  "blind": "model, context and intended reading hidden; rows shuffled; identical translations of a pair merged"
+ }
+}

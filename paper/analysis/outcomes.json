@@ -1,0 +1,2371 @@
+{
+  "items": {
+    "P11": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "both",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P12": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "opposite"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": true,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P13": {
+      "astra_unclear": false,
+      "exclusion": "listener-elsewhere",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": false
+    },
+    "P14": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": false
+    },
+    "P15": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "opposite"
+          ],
+          "te": [
+            "same",
+            "opposite"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "opposite"
+          ],
+          "te": [
+            "same",
+            "opposite"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P16": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P17": {
+      "astra_unclear": true,
+      "exclusion": "listener-elsewhere",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "opposite"
+          ],
+          "te": [
+            "same",
+            "opposite"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "opposite"
+          ],
+          "te": [
+            "same",
+            "opposite"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "opposite"
+          ],
+          "te": [
+            "same",
+            "opposite"
+          ]
+        }
+      },
+      "original_unclear": true,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P18": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P19": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": true,
+      "you_and_i": true
+    },
+    "P20": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": false
+    },
+    "P21": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": true,
+      "you_and_i": true
+    },
+    "P22": {
+      "astra_unclear": false,
+      "exclusion": "listener-elsewhere",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P23": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P24": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": false
+    },
+    "P25": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": false
+    },
+    "P26": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "neither",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": true,
+      "you_and_i": true
+    },
+    "P27": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "neither",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "neither",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "neither",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "neither",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "neither",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P28": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "opposite"
+          ],
+          "te": [
+            "same",
+            "opposite"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "opposite"
+          ],
+          "te": [
+            "same",
+            "opposite"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "opposite"
+          ],
+          "te": [
+            "same",
+            "opposite"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P29": {
+      "astra_unclear": false,
+      "exclusion": "listener-outsider",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P30": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": true,
+      "you_and_i": false
+    },
+    "P31": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P32": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P33": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "neither",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "neither",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "neither",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "neither",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "neither",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P34": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P35": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": true,
+      "you_and_i": true
+    },
+    "P36": {
+      "astra_unclear": true,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "opposite"
+          ],
+          "te": [
+            "same",
+            "opposite"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "opposite"
+          ]
+        }
+      },
+      "original_unclear": true,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P37": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "neither",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "neither",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "neither",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "neither",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P38": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P39": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P40": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P41": {
+      "astra_unclear": false,
+      "exclusion": "listener-elsewhere",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P42": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "opposite"
+          ],
+          "te": [
+            "same",
+            "opposite"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "opposite"
+          ],
+          "te": [
+            "same",
+            "opposite"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": true,
+      "you_and_i": false
+    },
+    "P43": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": true,
+      "you_and_i": true
+    },
+    "P44": {
+      "astra_unclear": false,
+      "exclusion": "listener-elsewhere",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P45": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "opposite",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P46": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "neither",
+            "neither"
+          ],
+          "te": [
+            "same",
+            "neither"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "neither",
+            "neither"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P47": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "neither"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "neither",
+            "neither"
+          ],
+          "te": [
+            "neither",
+            "neither"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "neither"
+          ],
+          "te": [
+            "neither",
+            "neither"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "neither"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P48": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": true,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P49": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "opposite",
+            "same"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    },
+    "P50": {
+      "astra_unclear": false,
+      "exclusion": "listener-role",
+      "labels": {
+        "DeepSeek V4.1 Flash": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "GPT-6.2 Sol": {
+          "ta": [
+            "same",
+            "opposite"
+          ],
+          "te": [
+            "same",
+            "opposite"
+          ]
+        },
+        "Gemini 4 Hydrogen": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Opus 5.5": {
+          "ta": [
+            "same",
+            "same"
+          ],
+          "te": [
+            "same",
+            "same"
+          ]
+        },
+        "Sonnet 5.5": {
+          "ta": [
+            "same",
+            "opposite"
+          ],
+          "te": [
+            "same",
+            "opposite"
+          ]
+        }
+      },
+      "original_unclear": false,
+      "wording_note": false,
+      "you_and_i": true
+    }
+  },
+  "models": [
+    "Sonnet 5.5",
+    "Opus 5.5",
+    "GPT-6.2 Sol",
+    "Gemini 4 Hydrogen",
+    "DeepSeek V4.1 Flash"
+  ]
+}

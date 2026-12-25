@@ -1,0 +1,6 @@
+# Scoring, statistics and the paper's numbers need only the Python standard library (Python 3.10 or newer;
+# the study used Python 3.13.7). The packages below are optional.
+reportlab==4.4.10   # redraw the figures (make figures)
+pytest==9.0.2       # unit tests (make test)
+numpy               # power simulation only (scripts/power_sim.py)
+anthropic==0.97.0   # sending new requests only (scripts/batchrun.py)

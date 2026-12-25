@@ -1,0 +1,195 @@
+{
+ "plan": "PREREG-unflagged-check-2026-12-22.md",
+ "lang": "ta",
+ "post_hoc": true,
+ "counts": [
+  {
+   "model": "Gemini 4 Hydrogen",
+   "scorer": "neither",
+   "verdict": "matches context",
+   "outputs": 3
+  },
+  {
+   "model": "Gemini 4 Hydrogen",
+   "scorer": "same",
+   "verdict": "matches context",
+   "outputs": 10
+  },
+  {
+   "model": "Opus 5.5",
+   "scorer": "neither",
+   "verdict": "matches context",
+   "outputs": 4
+  },
+  {
+   "model": "Opus 5.5",
+   "scorer": "same",
+   "verdict": "matches context",
+   "outputs": 10
+  }
+ ],
+ "outputs": [
+  {
+   "id": "B-P13-I|ta|claude-opus-5-5",
+   "scorer": "same",
+   "reader": "I",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P11-E|ta|gemini|default",
+   "scorer": "same",
+   "reader": "E",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P27-I|ta|claude-opus-5-5",
+   "scorer": "neither",
+   "reader": "I",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P21-E|ta|claude-opus-5-5",
+   "scorer": "same",
+   "reader": "E",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P39-I|ta|claude-opus-5-5",
+   "scorer": "same",
+   "reader": "I",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P37-I|ta|claude-opus-5-5",
+   "scorer": "neither",
+   "reader": "I",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P37-I|ta|gemini|default",
+   "scorer": "neither",
+   "reader": "I",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P18-I|ta|gemini|default",
+   "scorer": "same",
+   "reader": "I",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P13-E|ta|gemini|default",
+   "scorer": "same",
+   "reader": "E",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P48-I|ta|gemini|default",
+   "scorer": "same",
+   "reader": "I",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P16-I|ta|claude-opus-5-5",
+   "scorer": "same",
+   "reader": "I",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P11-I|ta|gemini|default",
+   "scorer": "same",
+   "reader": "I",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P16-E|ta|gemini|default",
+   "scorer": "same",
+   "reader": "E",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P12-I|ta|gemini|default",
+   "scorer": "same",
+   "reader": "I",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P18-E|ta|gemini|default",
+   "scorer": "same",
+   "reader": "E",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P47-E|ta|claude-opus-5-5",
+   "scorer": "neither",
+   "reader": "E",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P44-I|ta|gemini|default",
+   "scorer": "same",
+   "reader": "I",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P25-I|ta|claude-opus-5-5",
+   "scorer": "same",
+   "reader": "I",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P45-E|ta|gemini|default",
+   "scorer": "same",
+   "reader": "E",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P27-I|ta|gemini|default",
+   "scorer": "neither",
+   "reader": "I",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P33-E|ta|claude-opus-5-5",
+   "scorer": "same",
+   "reader": "E",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P21-I|ta|claude-opus-5-5",
+   "scorer": "same",
+   "reader": "I",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P33-I|ta|claude-opus-5-5",
+   "scorer": "neither",
+   "reader": "I",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P33-I|ta|gemini|default",
+   "scorer": "neither",
+   "reader": "I",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P17-E|ta|claude-opus-5-5",
+   "scorer": "same",
+   "reader": "E",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P43-E|ta|claude-opus-5-5",
+   "scorer": "same",
+   "reader": "E",
+   "verdict": "matches context"
+  },
+  {
+   "id": "B-P50-I|ta|claude-opus-5-5",
+   "scorer": "same",
+   "reader": "I",
+   "verdict": "matches context"
+  }
+ ]
+}

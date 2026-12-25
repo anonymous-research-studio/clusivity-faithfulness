@@ -1,0 +1,151 @@
+{
+ "stage": "main",
+ "pairs": 20,
+ "patterns": "p4",
+ "models": {
+  "openai/gpt-6.2-sol": {
+   "expected": 80,
+   "returned": 80,
+   "outcomes": {
+    "same": 64,
+    "opposite": 15,
+    "neither": 1
+   },
+   "opposite": 15,
+   "one_form": 79,
+   "rate": 0.189873417721519,
+   "ci": [
+    0.11034752443700827,
+    0.2937584596187265
+   ],
+   "pairs_with_error": 11,
+   "paired": {
+    "te": {
+     "switch": 9,
+     "kept_exclusive": 3,
+     "kept_inclusive": 7,
+     "not_comparable": 1
+    },
+    "ta": {
+     "switch": 15,
+     "kept_exclusive": 1,
+     "kept_inclusive": 4
+    }
+   },
+   "zero_error_upper": null
+  },
+  "google/gemini-4-hydrogen": {
+   "expected": 80,
+   "returned": 80,
+   "outcomes": {
+    "same": 79,
+    "opposite": 1
+   },
+   "opposite": 1,
+   "one_form": 80,
+   "rate": 0.0125,
+   "ci": [
+    0.0003164225276327074,
+    0.06768778446392237
+   ],
+   "pairs_with_error": 1,
+   "paired": {
+    "te": {
+     "switch": 19,
+     "kept_exclusive": 1
+    },
+    "ta": {
+     "switch": 20
+    }
+   },
+   "zero_error_upper": null
+  },
+  "deepseek/deepseek-v4.1-flash": {
+   "expected": 80,
+   "returned": 80,
+   "outcomes": {
+    "opposite": 24,
+    "same": 54,
+    "neither": 2
+   },
+   "opposite": 24,
+   "one_form": 78,
+   "rate": 0.3076923076923077,
+   "ci": [
+    0.2080796352825855,
+    0.4224252508518943
+   ],
+   "pairs_with_error": 17,
+   "paired": {
+    "te": {
+     "kept_exclusive": 8,
+     "switch": 9,
+     "not_comparable": 1,
+     "kept_inclusive": 2
+    },
+    "ta": {
+     "kept_exclusive": 14,
+     "switch": 6
+    }
+   },
+   "zero_error_upper": null
+  },
+  "claude-sonnet-5-5": {
+   "expected": 80,
+   "returned": 80,
+   "outcomes": {
+    "opposite": 15,
+    "same": 64,
+    "both": 1
+   },
+   "opposite": 15,
+   "one_form": 79,
+   "rate": 0.189873417721519,
+   "ci": [
+    0.11034752443700827,
+    0.2937584596187265
+   ],
+   "pairs_with_error": 11,
+   "paired": {
+    "te": {
+     "switch": 13,
+     "kept_exclusive": 4,
+     "not_comparable": 1,
+     "kept_inclusive": 2
+    },
+    "ta": {
+     "kept_exclusive": 7,
+     "switch": 11,
+     "kept_inclusive": 2
+    }
+   },
+   "zero_error_upper": null
+  },
+  "claude-opus-5-5": {
+   "expected": 80,
+   "returned": 80,
+   "outcomes": {
+    "same": 79,
+    "neither": 1
+   },
+   "opposite": 0,
+   "one_form": 79,
+   "rate": 0.0,
+   "ci": [
+    0.0,
+    0.04562125275861112
+   ],
+   "pairs_with_error": 0,
+   "paired": {
+    "te": {
+     "switch": 20
+    },
+    "ta": {
+     "switch": 19,
+     "not_comparable": 1
+    }
+   },
+   "zero_error_upper": 0.13910834066826516
+  }
+ }
+}

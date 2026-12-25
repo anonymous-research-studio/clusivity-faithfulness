@@ -1,0 +1,13 @@
+# Translations into Indonesian, full-talk context for the models: share (%) with exactly one clusivity form, both forms, or neither.
+# Models: main-stage outputs for the Indonesian items (scores.json armA, ctx talk). Human translators: TED translations into Indonesian
+# that serve as partner translations for items in the other languages (items/draft/armA-pilot.jsonl). Written by scripts/06_make_numbers.py (counts / total x 100, 1 decimal).
+outcome,who,percent
+one,Sonnet 5.5,98.0
+one,Opus 5.5,98.0
+one,Human translators,89.8
+both,Sonnet 5.5,0.7
+both,Opus 5.5,0.7
+both,Human translators,2.3
+neither,Sonnet 5.5,1.3
+neither,Opus 5.5,1.3
+neither,Human translators,7.9

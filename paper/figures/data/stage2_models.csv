@@ -1,0 +1,13 @@
+# Default test translations. Rates and whole-English-pair 95% bootstrap intervals (%).
+# Blank interval means all resampled rates are zero. Source: labelled stage 1 and 2 outputs.
+model,languages,rate,lo,hi
+Sonnet 5.5,Telugu and Tamil,22.7,16.3,29.2
+Sonnet 5.5,Indonesian and Vietnamese,14.7,8.9,21.1
+Opus 5.5,Telugu and Tamil,0.0,,
+Opus 5.5,Indonesian and Vietnamese,0.6,0.0,1.9
+GPT-6.2 Sol,Telugu and Tamil,14.1,7.5,20.8
+GPT-6.2 Sol,Indonesian and Vietnamese,5.3,1.3,10.2
+Gemini 4 Hydrogen,Telugu and Tamil,0.0,,
+Gemini 4 Hydrogen,Indonesian and Vietnamese,0.6,0.0,1.9
+DeepSeek V4.1 Flash,Telugu and Tamil,21.8,15.5,28.3
+DeepSeek V4.1 Flash,Indonesian and Vietnamese,7.5,3.8,11.9

@@ -1,0 +1,21 @@
+{
+  "model": "google/gemini-4-hydrogen",
+  "short": "gemini",
+  "condition": "default",
+  "endpoint": "google-ai-studio",
+  "provider_name": "Google AI Studio",
+  "reasoning": null,
+  "max_tokens": 8192,
+  "price": {
+    "input": 1.5,
+    "output": 7.5,
+    "source": "https://openrouter.ai/api/v1/models/google/gemini-4-hydrogen/endpoints, endpoint google-ai-studio, standard tier",
+    "date": "2026-12-12"
+  },
+  "approved_cap": "25",
+  "estimate_per_call": "0.007665",
+  "seed": null,
+  "prompt_version": "t2-2026-12-10",
+  "commit": "c0b53ea+uncommitted-2026-12-12",
+  "revision": "stage2-r2-designC-default"
+}

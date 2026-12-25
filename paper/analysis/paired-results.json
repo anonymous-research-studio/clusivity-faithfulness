@@ -1,0 +1,782 @@
+{
+  "by_model": {
+    "DeepSeek V4.1 Flash": {
+      "all": {
+        "eligible": 76,
+        "exclusive": 29,
+        "inclusive": 4,
+        "ineligible": 4,
+        "reversal": 0,
+        "switch": 43
+      },
+      "explicit": {
+        "eligible": 62,
+        "exclusive": 21,
+        "inclusive": 4,
+        "ineligible": 4,
+        "reversal": 0,
+        "switch": 37
+      },
+      "other": {
+        "eligible": 14,
+        "exclusive": 8,
+        "inclusive": 0,
+        "ineligible": 0,
+        "reversal": 0,
+        "switch": 6
+      },
+      "ta": {
+        "eligible": 37,
+        "exclusive": 11,
+        "inclusive": 2,
+        "ineligible": 3,
+        "reversal": 0,
+        "switch": 24
+      },
+      "te": {
+        "eligible": 39,
+        "exclusive": 18,
+        "inclusive": 2,
+        "ineligible": 1,
+        "reversal": 0,
+        "switch": 19
+      }
+    },
+    "GPT-6.2 Sol": {
+      "all": {
+        "eligible": 72,
+        "exclusive": 9,
+        "inclusive": 12,
+        "ineligible": 8,
+        "reversal": 0,
+        "switch": 51
+      },
+      "explicit": {
+        "eligible": 58,
+        "exclusive": 3,
+        "inclusive": 10,
+        "ineligible": 8,
+        "reversal": 0,
+        "switch": 45
+      },
+      "other": {
+        "eligible": 14,
+        "exclusive": 6,
+        "inclusive": 2,
+        "ineligible": 0,
+        "reversal": 0,
+        "switch": 6
+      },
+      "ta": {
+        "eligible": 35,
+        "exclusive": 5,
+        "inclusive": 6,
+        "ineligible": 5,
+        "reversal": 0,
+        "switch": 24
+      },
+      "te": {
+        "eligible": 37,
+        "exclusive": 4,
+        "inclusive": 6,
+        "ineligible": 3,
+        "reversal": 0,
+        "switch": 27
+      }
+    },
+    "Gemini 4 Hydrogen": {
+      "all": {
+        "eligible": 77,
+        "exclusive": 0,
+        "inclusive": 0,
+        "ineligible": 3,
+        "reversal": 0,
+        "switch": 77
+      },
+      "explicit": {
+        "eligible": 63,
+        "exclusive": 0,
+        "inclusive": 0,
+        "ineligible": 3,
+        "reversal": 0,
+        "switch": 63
+      },
+      "other": {
+        "eligible": 14,
+        "exclusive": 0,
+        "inclusive": 0,
+        "ineligible": 0,
+        "reversal": 0,
+        "switch": 14
+      },
+      "ta": {
+        "eligible": 37,
+        "exclusive": 0,
+        "inclusive": 0,
+        "ineligible": 3,
+        "reversal": 0,
+        "switch": 37
+      },
+      "te": {
+        "eligible": 40,
+        "exclusive": 0,
+        "inclusive": 0,
+        "ineligible": 0,
+        "reversal": 0,
+        "switch": 40
+      }
+    },
+    "Opus 5.5": {
+      "all": {
+        "eligible": 75,
+        "exclusive": 0,
+        "inclusive": 0,
+        "ineligible": 5,
+        "reversal": 0,
+        "switch": 75
+      },
+      "explicit": {
+        "eligible": 61,
+        "exclusive": 0,
+        "inclusive": 0,
+        "ineligible": 5,
+        "reversal": 0,
+        "switch": 61
+      },
+      "other": {
+        "eligible": 14,
+        "exclusive": 0,
+        "inclusive": 0,
+        "ineligible": 0,
+        "reversal": 0,
+        "switch": 14
+      },
+      "ta": {
+        "eligible": 36,
+        "exclusive": 0,
+        "inclusive": 0,
+        "ineligible": 4,
+        "reversal": 0,
+        "switch": 36
+      },
+      "te": {
+        "eligible": 39,
+        "exclusive": 0,
+        "inclusive": 0,
+        "ineligible": 1,
+        "reversal": 0,
+        "switch": 39
+      }
+    },
+    "Sonnet 5.5": {
+      "all": {
+        "eligible": 75,
+        "exclusive": 23,
+        "inclusive": 12,
+        "ineligible": 5,
+        "reversal": 0,
+        "switch": 40
+      },
+      "explicit": {
+        "eligible": 61,
+        "exclusive": 19,
+        "inclusive": 10,
+        "ineligible": 5,
+        "reversal": 0,
+        "switch": 32
+      },
+      "other": {
+        "eligible": 14,
+        "exclusive": 4,
+        "inclusive": 2,
+        "ineligible": 0,
+        "reversal": 0,
+        "switch": 8
+      },
+      "ta": {
+        "eligible": 35,
+        "exclusive": 9,
+        "inclusive": 6,
+        "ineligible": 5,
+        "reversal": 0,
+        "switch": 20
+      },
+      "te": {
+        "eligible": 40,
+        "exclusive": 14,
+        "inclusive": 6,
+        "ineligible": 0,
+        "reversal": 0,
+        "switch": 20
+      }
+    }
+  },
+  "directions": {
+    "any": {
+      "astra_errors": 9,
+      "astra_items": 2,
+      "both_criteria": 16,
+      "both_languages": 21,
+      "failures": 89,
+      "items": 32,
+      "multiple_bilingual_models": 10,
+      "multiple_models": 19,
+      "questioned_wording": 6,
+      "repeated": 24,
+      "same_model_both": 20,
+      "singleton": 8,
+      "unclear_errors": 11,
+      "unclear_items": 4
+    },
+    "exclusive": {
+      "astra_errors": 0,
+      "astra_items": 0,
+      "both_criteria": 10,
+      "both_languages": 15,
+      "failures": 61,
+      "items": 25,
+      "multiple_bilingual_models": 5,
+      "multiple_models": 13,
+      "questioned_wording": 5,
+      "repeated": 18,
+      "same_model_both": 14,
+      "singleton": 7,
+      "unclear_errors": 1,
+      "unclear_items": 1
+    },
+    "inclusive": {
+      "astra_errors": 9,
+      "astra_items": 2,
+      "both_criteria": 6,
+      "both_languages": 6,
+      "failures": 28,
+      "items": 7,
+      "multiple_bilingual_models": 5,
+      "multiple_models": 6,
+      "questioned_wording": 1,
+      "repeated": 6,
+      "same_model_both": 6,
+      "singleton": 1,
+      "unclear_errors": 10,
+      "unclear_items": 3
+    }
+  },
+  "excluding_unclear": {
+    "astra": {
+      "excluded": [
+        "P17",
+        "P36"
+      ],
+      "pairs": 38,
+      "permutations": {
+        "both_types": {
+          "assignments": 697680,
+          "counts": {
+            "0": 8640,
+            "1": 30120,
+            "10": 16300,
+            "11": 6586,
+            "12": 2178,
+            "13": 602,
+            "14": 54,
+            "2": 63424,
+            "3": 86502,
+            "4": 110002,
+            "5": 108814,
+            "6": 102446,
+            "7": 76760,
+            "8": 55068,
+            "9": 30184
+          },
+          "exact_tail": "4/323",
+          "expected": 5.066666666666666,
+          "expected_fraction": "76/15",
+          "group_sizes": [
+            20,
+            6,
+            3,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "high": 10,
+          "low": 1,
+          "lower_tail": 0.01238390092879257,
+          "observed": 0,
+          "varying_items": 26
+        },
+        "eligibility": {
+          "assignments": 20389320,
+          "counts": {
+            "0": 456456,
+            "1": 1053234,
+            "10": 418566,
+            "11": 179262,
+            "12": 62244,
+            "13": 15474,
+            "14": 1512,
+            "2": 2127720,
+            "3": 2755884,
+            "4": 3297846,
+            "5": 3110856,
+            "6": 2756958,
+            "7": 1999710,
+            "8": 1370610,
+            "9": 782988
+          },
+          "exact_tail": "2717/121365",
+          "expected": 4.806451612903226,
+          "expected_fraction": "149/31",
+          "group_sizes": [
+            31,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "high": 10,
+          "low": 1,
+          "lower_tail": 0.0223870143781156,
+          "observed": 0,
+          "varying_items": 31
+        },
+        "opening": {
+          "assignments": 1785168,
+          "counts": {
+            "0": 35640,
+            "1": 92376,
+            "10": 31892,
+            "11": 12480,
+            "12": 4068,
+            "13": 1024,
+            "14": 96,
+            "2": 187932,
+            "3": 243868,
+            "4": 297236,
+            "5": 276212,
+            "6": 247846,
+            "7": 174052,
+            "8": 118174,
+            "9": 62272
+          },
+          "exact_tail": "45/2254",
+          "expected": 4.761904761904762,
+          "expected_fraction": "100/21",
+          "group_sizes": [
+            24,
+            7,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "high": 10,
+          "low": 1,
+          "lower_tail": 0.019964507542147295,
+          "observed": 0,
+          "varying_items": 31
+        }
+      },
+      "repeated": 22,
+      "repeated_one_way": 22,
+      "totals": {
+        "exclusive": 61,
+        "inclusive": 19,
+        "reversal": 0,
+        "switch": 275
+      }
+    },
+    "original": {
+      "excluded": [
+        "P12",
+        "P17",
+        "P36",
+        "P48"
+      ],
+      "pairs": 36,
+      "permutations": {
+        "both_types": {
+          "assignments": 29376,
+          "counts": {
+            "0": 392,
+            "1": 1248,
+            "10": 730,
+            "11": 274,
+            "12": 92,
+            "13": 24,
+            "2": 2598,
+            "3": 3482,
+            "4": 4628,
+            "5": 4460,
+            "6": 4448,
+            "7": 3268,
+            "8": 2440,
+            "9": 1292
+          },
+          "exact_tail": "49/3672",
+          "expected": 5.111111111111111,
+          "expected_fraction": "46/9",
+          "group_sizes": [
+            18,
+            6,
+            3,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "high": 10,
+          "low": 1,
+          "lower_tail": 0.013344226579520698,
+          "observed": 0,
+          "varying_items": 24
+        },
+        "eligibility": {
+          "assignments": 570024,
+          "counts": {
+            "0": 13200,
+            "1": 28116,
+            "10": 11964,
+            "11": 4830,
+            "12": 1620,
+            "13": 336,
+            "2": 59472,
+            "3": 74616,
+            "4": 92820,
+            "5": 86334,
+            "6": 79002,
+            "7": 56268,
+            "8": 39498,
+            "9": 21948
+          },
+          "exact_tail": "550/23751",
+          "expected": 4.827586206896552,
+          "expected_fraction": "140/29",
+          "group_sizes": [
+            29,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "high": 10,
+          "low": 1,
+          "lower_tail": 0.023156919708643846,
+          "observed": 0,
+          "varying_items": 29
+        },
+        "opening": {
+          "assignments": 64680,
+          "counts": {
+            "0": 1440,
+            "1": 3300,
+            "10": 1164,
+            "11": 414,
+            "12": 136,
+            "13": 30,
+            "2": 6924,
+            "3": 8592,
+            "4": 10940,
+            "5": 9782,
+            "6": 9220,
+            "7": 6182,
+            "8": 4388,
+            "9": 2168
+          },
+          "exact_tail": "12/539",
+          "expected": 4.746753246753247,
+          "expected_fraction": "731/154",
+          "group_sizes": [
+            22,
+            7,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "high": 10,
+          "low": 1,
+          "lower_tail": 0.022263450834879406,
+          "observed": 0,
+          "varying_items": 29
+        }
+      },
+      "repeated": 22,
+      "repeated_one_way": 22,
+      "totals": {
+        "exclusive": 60,
+        "inclusive": 18,
+        "reversal": 0,
+        "switch": 257
+      }
+    }
+  },
+  "items": {
+    "P11": {
+      "exclusive": 2
+    },
+    "P12": {
+      "inclusive": 1
+    },
+    "P13": {},
+    "P14": {
+      "exclusive": 6
+    },
+    "P15": {
+      "inclusive": 4
+    },
+    "P16": {
+      "exclusive": 3
+    },
+    "P17": {
+      "inclusive": 6
+    },
+    "P18": {},
+    "P19": {},
+    "P20": {
+      "exclusive": 2
+    },
+    "P21": {
+      "exclusive": 4
+    },
+    "P22": {},
+    "P23": {
+      "exclusive": 2
+    },
+    "P24": {
+      "exclusive": 4
+    },
+    "P25": {
+      "exclusive": 3
+    },
+    "P26": {
+      "exclusive": 2
+    },
+    "P27": {
+      "exclusive": 1
+    },
+    "P28": {
+      "inclusive": 6
+    },
+    "P29": {
+      "exclusive": 1
+    },
+    "P30": {
+      "exclusive": 3
+    },
+    "P31": {
+      "exclusive": 2
+    },
+    "P32": {
+      "exclusive": 4
+    },
+    "P33": {},
+    "P34": {},
+    "P35": {
+      "exclusive": 4
+    },
+    "P36": {
+      "inclusive": 3
+    },
+    "P37": {
+      "exclusive": 1
+    },
+    "P38": {
+      "exclusive": 4
+    },
+    "P39": {},
+    "P40": {
+      "exclusive": 1
+    },
+    "P41": {
+      "exclusive": 2
+    },
+    "P42": {
+      "inclusive": 4
+    },
+    "P43": {
+      "exclusive": 1
+    },
+    "P44": {
+      "exclusive": 2
+    },
+    "P45": {
+      "exclusive": 3
+    },
+    "P46": {},
+    "P47": {
+      "exclusive": 1
+    },
+    "P48": {
+      "exclusive": 1
+    },
+    "P49": {
+      "exclusive": 2
+    },
+    "P50": {
+      "inclusive": 4
+    }
+  },
+  "permutations": {
+    "both_types": {
+      "assignments": 58605120,
+      "counts": {
+        "0": 213840,
+        "1": 912780,
+        "10": 3528064,
+        "11": 2047716,
+        "12": 1061512,
+        "13": 469928,
+        "14": 175304,
+        "15": 51988,
+        "16": 11760,
+        "17": 1392,
+        "18": 72,
+        "2": 2365880,
+        "3": 4239964,
+        "4": 6433648,
+        "5": 7940192,
+        "6": 8688360,
+        "7": 8205212,
+        "8": 7036920,
+        "9": 5220588
+      },
+      "exact_tail": "33/9044",
+      "expected": 6.428571428571429,
+      "expected_fraction": "45/7",
+      "group_sizes": [
+        21,
+        6,
+        4,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "high": 12,
+      "low": 2,
+      "lower_tail": 0.003648827952233525,
+      "observed": 0,
+      "varying_items": 31
+    },
+    "eligibility": {
+      "assignments": 21531121920,
+      "counts": {
+        "0": 97100640,
+        "1": 356319600,
+        "10": 1511224416,
+        "11": 1024878012,
+        "12": 634077312,
+        "13": 355305060,
+        "14": 176872992,
+        "15": 75998964,
+        "16": 26865264,
+        "17": 7355616,
+        "18": 1410012,
+        "19": 147264,
+        "2": 839944560,
+        "20": 6192,
+        "3": 1456464240,
+        "4": 2106955380,
+        "5": 2614501776,
+        "6": 2874246132,
+        "7": 2822451480,
+        "8": 2512090236,
+        "9": 2036906772
+      },
+      "exact_tail": "3211/712008",
+      "expected": 6.787878787878788,
+      "expected_fraction": "224/33",
+      "group_sizes": [
+        33,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "high": 13,
+      "low": 2,
+      "lower_tail": 0.004509780788979899,
+      "observed": 0,
+      "varying_items": 33
+    },
+    "opening": {
+      "assignments": 1160359200,
+      "counts": {
+        "0": 5662800,
+        "1": 21690240,
+        "10": 68831196,
+        "11": 42078172,
+        "12": 23237268,
+        "13": 11283704,
+        "14": 4854308,
+        "15": 1789868,
+        "16": 544460,
+        "17": 129744,
+        "18": 21216,
+        "19": 1872,
+        "2": 52782600,
+        "20": 72,
+        "3": 89921168,
+        "4": 128454688,
+        "5": 154576064,
+        "6": 165998028,
+        "7": 155853460,
+        "8": 132543508,
+        "9": 100104764
+      },
+      "exact_tail": "11/2254",
+      "expected": 6.3901098901098905,
+      "expected_fraction": "1163/182",
+      "group_sizes": [
+        26,
+        7,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "high": 12,
+      "low": 2,
+      "lower_tail": 0.0048802129547471165,
+      "observed": 0,
+      "varying_items": 33
+    }
+  },
+  "totals": {
+    "exclusive": 61,
+    "explicit_items": 33,
+    "inclusive": 28,
+    "ineligible": 25,
+    "no_failure_items": 8,
+    "other_items": 7,
+    "reversal": 0,
+    "switch": 286
+  },
+  "zero_pair_upper": 0.0721575245055146
+}

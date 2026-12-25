@@ -1,0 +1,1297 @@
+{
+ "note": "Test choice for H3/H4 made on 2026-12-11 after the main results were seen (PREREG fixes none).",
+ "bootstrap": {
+  "resamples": 2000,
+  "seed": 20261210,
+  "unit": "talk"
+ },
+ "H3": [
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "id",
+   "diff": -0.001,
+   "ci": [
+    -0.0588,
+    0.0592
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "vi",
+   "diff": -0.0202,
+   "ci": [
+    -0.0859,
+    0.0463
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "mr",
+   "diff": 0.1334,
+   "ci": [
+    0.0644,
+    0.2132
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ta",
+   "diff": 0.0857,
+   "ci": [
+    -0.014,
+    0.1873
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "te",
+   "diff": 0.0673,
+   "ci": [
+    -0.0377,
+    0.1817
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ml",
+   "diff": 0.0579,
+   "ci": [
+    -0.0168,
+    0.131
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "all",
+   "diff": 0.0521,
+   "ci": [
+    0.019,
+    0.087
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "id",
+   "diff": -0.0145,
+   "ci": [
+    -0.0716,
+    0.0416
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "vi",
+   "diff": -0.0068,
+   "ci": [
+    -0.0664,
+    0.0508
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "mr",
+   "diff": 0.1106,
+   "ci": [
+    0.0356,
+    0.1947
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ta",
+   "diff": 0.0845,
+   "ci": [
+    -0.0135,
+    0.1803
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "te",
+   "diff": 0.0556,
+   "ci": [
+    -0.0416,
+    0.1534
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ml",
+   "diff": 0.0146,
+   "ci": [
+    -0.07,
+    0.0977
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "all",
+   "diff": 0.0419,
+   "ci": [
+    0.0093,
+    0.0744
+   ]
+  }
+ ],
+ "H4": [
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "id",
+   "gold": "E",
+   "contrast": "sentence - talk",
+   "items": 150,
+   "diff": 0.0617,
+   "ci": [
+    0.0148,
+    0.1095
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "id",
+   "gold": "E",
+   "contrast": "prev5 - talk",
+   "items": 150,
+   "diff": 0.027,
+   "ci": [
+    0.0,
+    0.0625
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "id",
+   "gold": "I",
+   "contrast": "sentence - talk",
+   "items": 150,
+   "diff": -0.0005,
+   "ci": [
+    -0.0473,
+    0.0479
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "id",
+   "gold": "I",
+   "contrast": "prev5 - talk",
+   "items": 150,
+   "diff": -0.0213,
+   "ci": [
+    -0.0614,
+    0.0195
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "vi",
+   "gold": "E",
+   "contrast": "sentence - talk",
+   "items": 148,
+   "diff": 0.0625,
+   "ci": [
+    0.0197,
+    0.1077
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "vi",
+   "gold": "E",
+   "contrast": "prev5 - talk",
+   "items": 148,
+   "diff": 0.0075,
+   "ci": [
+    0.0,
+    0.0226
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "vi",
+   "gold": "I",
+   "contrast": "sentence - talk",
+   "items": 150,
+   "diff": -0.0149,
+   "ci": [
+    -0.0576,
+    0.026
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "vi",
+   "gold": "I",
+   "contrast": "prev5 - talk",
+   "items": 150,
+   "diff": -0.0007,
+   "ci": [
+    -0.0278,
+    0.0266
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "mr",
+   "gold": "E",
+   "contrast": "sentence - talk",
+   "items": 149,
+   "diff": 0.0822,
+   "ci": [
+    0.0385,
+    0.134
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "mr",
+   "gold": "E",
+   "contrast": "prev5 - talk",
+   "items": 149,
+   "diff": 0.0128,
+   "ci": [
+    -0.0168,
+    0.0473
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "mr",
+   "gold": "I",
+   "contrast": "sentence - talk",
+   "items": 150,
+   "diff": 0.0263,
+   "ci": [
+    -0.0078,
+    0.0635
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "mr",
+   "gold": "I",
+   "contrast": "prev5 - talk",
+   "items": 150,
+   "diff": 0.0267,
+   "ci": [
+    0.0057,
+    0.0571
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ta",
+   "gold": "E",
+   "contrast": "sentence - talk",
+   "items": 150,
+   "diff": 0.0754,
+   "ci": [
+    0.0161,
+    0.1452
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ta",
+   "gold": "E",
+   "contrast": "prev5 - talk",
+   "items": 150,
+   "diff": 0.0,
+   "ci": [
+    -0.0402,
+    0.0461
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ta",
+   "gold": "I",
+   "contrast": "sentence - talk",
+   "items": 150,
+   "diff": 0.0314,
+   "ci": [
+    -0.0146,
+    0.0772
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ta",
+   "gold": "I",
+   "contrast": "prev5 - talk",
+   "items": 150,
+   "diff": 0.0347,
+   "ci": [
+    0.0,
+    0.0734
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "te",
+   "gold": "E",
+   "contrast": "sentence - talk",
+   "items": 75,
+   "diff": 0.0235,
+   "ci": [
+    -0.0651,
+    0.1038
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "te",
+   "gold": "E",
+   "contrast": "prev5 - talk",
+   "items": 75,
+   "diff": 0.0449,
+   "ci": [
+    -0.0124,
+    0.1037
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "te",
+   "gold": "I",
+   "contrast": "sentence - talk",
+   "items": 75,
+   "diff": 0.0251,
+   "ci": [
+    -0.0055,
+    0.0673
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "te",
+   "gold": "I",
+   "contrast": "prev5 - talk",
+   "items": 75,
+   "diff": 0.011,
+   "ci": [
+    -0.0074,
+    0.0421
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ml",
+   "gold": "E",
+   "contrast": "sentence - talk",
+   "items": 75,
+   "diff": 0.065,
+   "ci": [
+    0.0148,
+    0.1211
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ml",
+   "gold": "E",
+   "contrast": "prev5 - talk",
+   "items": 75,
+   "diff": -0.0024,
+   "ci": [
+    -0.058,
+    0.0518
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ml",
+   "gold": "I",
+   "contrast": "sentence - talk",
+   "items": 75,
+   "diff": 0.0263,
+   "ci": [
+    -0.0019,
+    0.0811
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "ml",
+   "gold": "I",
+   "contrast": "prev5 - talk",
+   "items": 75,
+   "diff": 0.0139,
+   "ci": [
+    -0.0339,
+    0.0588
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "all",
+   "gold": "E",
+   "contrast": "sentence - talk",
+   "items": 747,
+   "diff": 0.0656,
+   "ci": [
+    0.0423,
+    0.0883
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "all",
+   "gold": "E",
+   "contrast": "prev5 - talk",
+   "items": 747,
+   "diff": 0.0137,
+   "ci": [
+    -0.0012,
+    0.0296
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "all",
+   "gold": "I",
+   "contrast": "sentence - talk",
+   "items": 750,
+   "diff": 0.0135,
+   "ci": [
+    -0.0051,
+    0.0321
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "lang": "all",
+   "gold": "I",
+   "contrast": "prev5 - talk",
+   "items": 750,
+   "diff": 0.0101,
+   "ci": [
+    -0.004,
+    0.0247
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "id",
+   "gold": "E",
+   "contrast": "sentence - talk",
+   "items": 150,
+   "diff": 0.0405,
+   "ci": [
+    0.0066,
+    0.0808
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "id",
+   "gold": "E",
+   "contrast": "prev5 - talk",
+   "items": 150,
+   "diff": -0.0132,
+   "ci": [
+    -0.0414,
+    0.0136
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "id",
+   "gold": "I",
+   "contrast": "sentence - talk",
+   "items": 150,
+   "diff": 0.026,
+   "ci": [
+    -0.0149,
+    0.0702
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "id",
+   "gold": "I",
+   "contrast": "prev5 - talk",
+   "items": 150,
+   "diff": 0.0131,
+   "ci": [
+    -0.0211,
+    0.0487
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "vi",
+   "gold": "E",
+   "contrast": "sentence - talk",
+   "items": 148,
+   "diff": 0.0625,
+   "ci": [
+    0.0269,
+    0.1062
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "vi",
+   "gold": "E",
+   "contrast": "prev5 - talk",
+   "items": 148,
+   "diff": 0.0143,
+   "ci": [
+    0.0,
+    0.0355
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "vi",
+   "gold": "I",
+   "contrast": "sentence - talk",
+   "items": 150,
+   "diff": 0.0199,
+   "ci": [
+    -0.0144,
+    0.0556
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "vi",
+   "gold": "I",
+   "contrast": "prev5 - talk",
+   "items": 150,
+   "diff": 0.0131,
+   "ci": [
+    -0.0079,
+    0.04
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "mr",
+   "gold": "E",
+   "contrast": "sentence - talk",
+   "items": 149,
+   "diff": 0.0127,
+   "ci": [
+    -0.019,
+    0.0474
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "mr",
+   "gold": "E",
+   "contrast": "prev5 - talk",
+   "items": 149,
+   "diff": -0.0284,
+   "ci": [
+    -0.0622,
+    0.0
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "mr",
+   "gold": "I",
+   "contrast": "sentence - talk",
+   "items": 150,
+   "diff": 0.0256,
+   "ci": [
+    -0.0023,
+    0.0558
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "mr",
+   "gold": "I",
+   "contrast": "prev5 - talk",
+   "items": 150,
+   "diff": -0.0008,
+   "ci": [
+    -0.0284,
+    0.0257
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ta",
+   "gold": "E",
+   "contrast": "sentence - talk",
+   "items": 150,
+   "diff": 0.0367,
+   "ci": [
+    -0.0032,
+    0.0809
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ta",
+   "gold": "E",
+   "contrast": "prev5 - talk",
+   "items": 150,
+   "diff": -0.026,
+   "ci": [
+    -0.0578,
+    0.005
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ta",
+   "gold": "I",
+   "contrast": "sentence - talk",
+   "items": 150,
+   "diff": 0.007,
+   "ci": [
+    -0.0231,
+    0.0394
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ta",
+   "gold": "I",
+   "contrast": "prev5 - talk",
+   "items": 150,
+   "diff": 0.014,
+   "ci": [
+    -0.0127,
+    0.0422
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "te",
+   "gold": "E",
+   "contrast": "sentence - talk",
+   "items": 75,
+   "diff": 0.0392,
+   "ci": [
+    -0.0379,
+    0.1237
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "te",
+   "gold": "E",
+   "contrast": "prev5 - talk",
+   "items": 75,
+   "diff": 0.002,
+   "ci": [
+    -0.0548,
+    0.0567
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "te",
+   "gold": "I",
+   "contrast": "sentence - talk",
+   "items": 75,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "te",
+   "gold": "I",
+   "contrast": "prev5 - talk",
+   "items": 75,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ml",
+   "gold": "E",
+   "contrast": "sentence - talk",
+   "items": 75,
+   "diff": 0.0401,
+   "ci": [
+    -0.0163,
+    0.1
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ml",
+   "gold": "E",
+   "contrast": "prev5 - talk",
+   "items": 75,
+   "diff": -0.0139,
+   "ci": [
+    -0.0645,
+    0.0294
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ml",
+   "gold": "I",
+   "contrast": "sentence - talk",
+   "items": 75,
+   "diff": -0.0148,
+   "ci": [
+    -0.0698,
+    0.0276
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "ml",
+   "gold": "I",
+   "contrast": "prev5 - talk",
+   "items": 75,
+   "diff": -0.0015,
+   "ci": [
+    -0.0062,
+    0.0
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "all",
+   "gold": "E",
+   "contrast": "sentence - talk",
+   "items": 747,
+   "diff": 0.0383,
+   "ci": [
+    0.0209,
+    0.0574
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "all",
+   "gold": "E",
+   "contrast": "prev5 - talk",
+   "items": 747,
+   "diff": -0.0119,
+   "ci": [
+    -0.025,
+    0.0017
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "all",
+   "gold": "I",
+   "contrast": "sentence - talk",
+   "items": 750,
+   "diff": 0.0141,
+   "ci": [
+    -0.0012,
+    0.0301
+   ]
+  },
+  {
+   "model": "claude-opus-5-5",
+   "lang": "all",
+   "gold": "I",
+   "contrast": "prev5 - talk",
+   "items": 750,
+   "diff": 0.0075,
+   "ci": [
+    -0.0042,
+    0.0196
+   ]
+  }
+ ],
+ "commitment": [
+  {
+   "who": "claude-sonnet-5-5",
+   "ctx": "sentence",
+   "one_form": 1458,
+   "n": 1497,
+   "both": 24,
+   "neither": 15,
+   "rate": 0.9739
+  },
+  {
+   "who": "claude-sonnet-5-5",
+   "ctx": "prev5",
+   "one_form": 1442,
+   "n": 1497,
+   "both": 24,
+   "neither": 31,
+   "rate": 0.9633
+  },
+  {
+   "who": "claude-sonnet-5-5",
+   "ctx": "talk",
+   "one_form": 1430,
+   "n": 1497,
+   "both": 24,
+   "neither": 43,
+   "rate": 0.9552
+  },
+  {
+   "who": "claude-opus-5-5",
+   "ctx": "sentence",
+   "one_form": 1466,
+   "n": 1497,
+   "both": 20,
+   "neither": 11,
+   "rate": 0.9793
+  },
+  {
+   "who": "claude-opus-5-5",
+   "ctx": "prev5",
+   "one_form": 1461,
+   "n": 1497,
+   "both": 19,
+   "neither": 17,
+   "rate": 0.976
+  },
+  {
+   "who": "claude-opus-5-5",
+   "ctx": "talk",
+   "one_form": 1457,
+   "n": 1497,
+   "both": 21,
+   "neither": 19,
+   "rate": 0.9733
+  },
+  {
+   "who": "partners",
+   "ctx": "n/a",
+   "one_form": 1865,
+   "n": 2096,
+   "both": 38,
+   "neither": 193,
+   "rate": 0.8898
+  }
+ ],
+ "armA_thinking": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ctx": "sentence",
+   "gold": "E",
+   "thinking": true,
+   "n": 6,
+   "same": 5,
+   "opposite": 1,
+   "both": 0,
+   "neither": 0,
+   "rate": 0.1667
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "ctx": "sentence",
+   "gold": "E",
+   "thinking": false,
+   "n": 741,
+   "same": 590,
+   "opposite": 133,
+   "both": 16,
+   "neither": 2,
+   "rate": 0.184
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "ctx": "sentence",
+   "gold": "I",
+   "thinking": true,
+   "n": 6,
+   "same": 6,
+   "opposite": 0,
+   "both": 0,
+   "neither": 0,
+   "rate": 0.0
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "ctx": "sentence",
+   "gold": "I",
+   "thinking": false,
+   "n": 744,
+   "same": 665,
+   "opposite": 58,
+   "both": 8,
+   "neither": 13,
+   "rate": 0.0802
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "ctx": "prev5",
+   "gold": "E",
+   "thinking": true,
+   "n": 0,
+   "same": 0,
+   "opposite": 0,
+   "both": 0,
+   "neither": 0,
+   "rate": null
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "ctx": "prev5",
+   "gold": "E",
+   "thinking": false,
+   "n": 747,
+   "same": 625,
+   "opposite": 95,
+   "both": 14,
+   "neither": 13,
+   "rate": 0.1319
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "ctx": "prev5",
+   "gold": "I",
+   "thinking": true,
+   "n": 2,
+   "same": 1,
+   "opposite": 1,
+   "both": 0,
+   "neither": 0,
+   "rate": 0.5
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "ctx": "prev5",
+   "gold": "I",
+   "thinking": false,
+   "n": 748,
+   "same": 666,
+   "opposite": 54,
+   "both": 10,
+   "neither": 18,
+   "rate": 0.075
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "ctx": "talk",
+   "gold": "E",
+   "thinking": true,
+   "n": 0,
+   "same": 0,
+   "opposite": 0,
+   "both": 0,
+   "neither": 0,
+   "rate": null
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "ctx": "talk",
+   "gold": "E",
+   "thinking": false,
+   "n": 747,
+   "same": 634,
+   "opposite": 85,
+   "both": 13,
+   "neither": 15,
+   "rate": 0.1182
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "ctx": "talk",
+   "gold": "I",
+   "thinking": true,
+   "n": 0,
+   "same": 0,
+   "opposite": 0,
+   "both": 0,
+   "neither": 0,
+   "rate": null
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "ctx": "talk",
+   "gold": "I",
+   "thinking": false,
+   "n": 750,
+   "same": 664,
+   "opposite": 47,
+   "both": 11,
+   "neither": 28,
+   "rate": 0.0661
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "ctx": "all",
+   "gold": "E",
+   "thinking": true,
+   "n": 6,
+   "same": 5,
+   "opposite": 1,
+   "both": 0,
+   "neither": 0,
+   "rate": 0.1667
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "ctx": "all",
+   "gold": "E",
+   "thinking": false,
+   "n": 2235,
+   "same": 1849,
+   "opposite": 313,
+   "both": 43,
+   "neither": 30,
+   "rate": 0.1448
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "ctx": "all",
+   "gold": "I",
+   "thinking": true,
+   "n": 8,
+   "same": 7,
+   "opposite": 1,
+   "both": 0,
+   "neither": 0,
+   "rate": 0.125
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "ctx": "all",
+   "gold": "I",
+   "thinking": false,
+   "n": 2242,
+   "same": 1995,
+   "opposite": 159,
+   "both": 29,
+   "neither": 59,
+   "rate": 0.0738
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "ctx": "sentence",
+   "share_thinking": 0.008,
+   "calls": 1497
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "ctx": "prev5",
+   "share_thinking": 0.0013,
+   "calls": 1497
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "ctx": "talk",
+   "share_thinking": 0.0,
+   "calls": 1497
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ctx": "sentence",
+   "gold": "E",
+   "thinking": true,
+   "n": 562,
+   "same": 470,
+   "opposite": 79,
+   "both": 12,
+   "neither": 1,
+   "rate": 0.1439
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ctx": "sentence",
+   "gold": "E",
+   "thinking": false,
+   "n": 185,
+   "same": 150,
+   "opposite": 32,
+   "both": 2,
+   "neither": 1,
+   "rate": 0.1758
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ctx": "sentence",
+   "gold": "I",
+   "thinking": true,
+   "n": 559,
+   "same": 505,
+   "opposite": 44,
+   "both": 4,
+   "neither": 6,
+   "rate": 0.0801
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ctx": "sentence",
+   "gold": "I",
+   "thinking": false,
+   "n": 191,
+   "same": 167,
+   "opposite": 19,
+   "both": 2,
+   "neither": 3,
+   "rate": 0.1022
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ctx": "prev5",
+   "gold": "E",
+   "thinking": true,
+   "n": 592,
+   "same": 513,
+   "opposite": 64,
+   "both": 10,
+   "neither": 5,
+   "rate": 0.1109
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ctx": "prev5",
+   "gold": "E",
+   "thinking": false,
+   "n": 155,
+   "same": 141,
+   "opposite": 10,
+   "both": 2,
+   "neither": 2,
+   "rate": 0.0662
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ctx": "prev5",
+   "gold": "I",
+   "thinking": true,
+   "n": 552,
+   "same": 495,
+   "opposite": 46,
+   "both": 4,
+   "neither": 7,
+   "rate": 0.085
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ctx": "prev5",
+   "gold": "I",
+   "thinking": false,
+   "n": 198,
+   "same": 180,
+   "opposite": 12,
+   "both": 3,
+   "neither": 3,
+   "rate": 0.0625
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ctx": "talk",
+   "gold": "E",
+   "thinking": true,
+   "n": 219,
+   "same": 196,
+   "opposite": 21,
+   "both": 1,
+   "neither": 1,
+   "rate": 0.0968
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ctx": "talk",
+   "gold": "E",
+   "thinking": false,
+   "n": 528,
+   "same": 452,
+   "opposite": 62,
+   "both": 12,
+   "neither": 2,
+   "rate": 0.1206
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ctx": "talk",
+   "gold": "I",
+   "thinking": true,
+   "n": 243,
+   "same": 224,
+   "opposite": 13,
+   "both": 1,
+   "neither": 5,
+   "rate": 0.0549
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ctx": "talk",
+   "gold": "I",
+   "thinking": false,
+   "n": 507,
+   "same": 450,
+   "opposite": 39,
+   "both": 7,
+   "neither": 11,
+   "rate": 0.0798
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ctx": "all",
+   "gold": "E",
+   "thinking": true,
+   "n": 1373,
+   "same": 1179,
+   "opposite": 164,
+   "both": 23,
+   "neither": 7,
+   "rate": 0.1221
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ctx": "all",
+   "gold": "E",
+   "thinking": false,
+   "n": 868,
+   "same": 743,
+   "opposite": 104,
+   "both": 16,
+   "neither": 5,
+   "rate": 0.1228
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ctx": "all",
+   "gold": "I",
+   "thinking": true,
+   "n": 1354,
+   "same": 1224,
+   "opposite": 103,
+   "both": 9,
+   "neither": 18,
+   "rate": 0.0776
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ctx": "all",
+   "gold": "I",
+   "thinking": false,
+   "n": 896,
+   "same": 797,
+   "opposite": 70,
+   "both": 12,
+   "neither": 17,
+   "rate": 0.0807
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ctx": "sentence",
+   "share_thinking": 0.7488,
+   "calls": 1497
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ctx": "prev5",
+   "share_thinking": 0.7642,
+   "calls": 1497
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ctx": "talk",
+   "share_thinking": 0.3086,
+   "calls": 1497
+  }
+ ]
+}
